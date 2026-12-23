@@ -1,11 +1,18 @@
 # Histórico de alterações
 
-## EDU-004 — Proposta para revisão (23/12/2026)
+## EDU-005 — Proposta para revisão (23/12/2026)
+
+- Processo incremental obrigatório: entradas, saídas, papéis rotativos, estados, gates G1–G3, DoR/DoD e conferência pós-merge.
+- Colaboração Git/GitHub, testes e evidências, gestão de mudanças e exceções; portabilidade entre agentes e execução manual.
+- Exemplo sintético de rastreabilidade, evolução, correção e mesa de decisão; preservação dos 15 encontros e cinco marcos.
+- Revisão e integração dependem de aprovação docente explícita (Issue #4); sem definir projeto, rubricas, adaptadores ou enforcement técnico.
+
+## EDU-004 — Modelo aprovado e integrado (23/12/2026)
 
 - Modelo de referência acadêmico original, diagramado, com ciclo iterativo, controles humanos e rastreabilidade.
 - Catálogo inicial de 15 referências com distinção entre corpos de conhecimento/normas/guias, literatura publicada, preprints e documentação técnica.
 - Independência de fornecedor de IA, alternativa manual, hipóteses/limitações e alinhamento aos 15 encontros e cinco marcos; processo obrigatório e atividades detalhadas preservados para etapas dependentes.
-- Revisão e integração dependem de aprovação docente explícita (Issue #3).
+- [PR #18](https://github.com/glaucotodesco/engenharia_software/pull/18), merge [819b7b5](https://github.com/glaucotodesco/engenharia_software/commit/819b7b59d217099bc99133b4c3602460afb43cad).
 
 ## EDU-003 — Plano aprovado e integrado (23/12/2026)
 
