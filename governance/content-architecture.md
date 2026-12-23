@@ -14,8 +14,9 @@ A fonte de verdade é o Markdown da revisão aprovada da main. Branches e PRs s�
 | [examples/](../examples/README.md) | Exemplos em outro domínio, sem resolver o projeto avaliado |
 | [assessment/](../assessment/README.md) | Rubricas e critérios de avaliação públicos |
 | [references/](../references/README.md) | Catálogo bibliográfico verificado |
-| governance/ | Regras editoriais do repositório e roadmap |
+| governance/ | [Política editorial](editorial-policy.md), [governança de instruções](instruction-governance.md), [manutenção de adaptadores](adapter-maintenance.md) e [roadmap](roadmap.md) |
 | [AGENTS.md](../AGENTS.md) | Instruções comuns; adaptadores por fornecedor apenas apontam para elas |
 | .github/ | Templates de colaboração e, futuramente, automação |
+| tools/ e tests/ | Validações locais da disciplina, como o contrato textual dos adaptadores (EDU-002); não são implementação do projeto dos alunos |
 
 Slides, PDFs, portal e repositório template das equipes serão derivados de uma revisão aprovada. Não manter cópias divergentes. Cada aluno trabalha em repositório de equipe, separado da fonte acadêmica. O roadmap indica quando desenvolver cada área; não criar árvore de arquivos vazios.

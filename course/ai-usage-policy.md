@@ -1,12 +1,32 @@
-# Uso responsável de IA — proposta inicial
+# Uso responsável de IA — proposta consolidada (EDU-002)
 
-A IA é instrumento de aprendizagem, não autora responsável pelo trabalho. Cada equipe pode escolher ferramentas e modelos diferentes, inclusive opções gratuitas ou execução manual dos procedimentos. A competência avaliada é a capacidade de especificar, verificar, justificar e evoluir software.
+**Escopo:** colaboração na disciplina e desenvolvimento do projeto semestral. A IA é instrumento de aprendizagem, não autora responsável nem autoridade acadêmica. O professor revisará esta política; regras finais de avaliação dependem de confirmação institucional em EDU-003 e rubricas em EDU-010.
 
-- Registrar, na Issue ou PR, agente/modelo quando conhecido, papel exercido, decisões humanas, verificações realizadas e limitações relevantes. Não exigir a exposição pública de conversas privadas.
-- Validar código, testes, bibliografia, licenças e decisões gerados por IA. Não confiar apenas na afirmação do agente.
-- Não fornecer dados pessoais, segredos, avaliações reservadas ou materiais sem autorização.
-- Utilizar permissões mínimas e revisar comandos e integrações; não conceder acesso indiscriminado.
-- Manter contexto operacional no repositório, para que outra pessoa ou agente possa retomar a tarefa.
-- A defesa técnica e a avaliação individual devem verificar compreensão; contagem de commits e uso/ausência de ferramenta específica não são indicadores isolados de aprendizagem.
+## Princípios
 
-O professor aprovará a política final e as condições de uso nas avaliações após conferência institucional. Uma ferramenta incompatível com Skills deve seguir o mesmo procedimento por leitura explícita.
+Cada equipe pode escolher agentes, modelos ou execução manual. Não exigir assinatura comercial específica. A competência avaliada é especificar, justificar decisões, verificar, colaborar e evoluir software. O responsável humano valida a entrega e responde por ela; afirmação do agente, quantidade de commits ou uso de ferramenta específica não bastam como evidência de aprendizagem.
+
+## Uso permitido e limites
+
+| Ação | Condição |
+|---|---|
+| Analisar requisitos, propor especificação e arquitetura, explicar conceitos e comparar alternativas | Identificar hipóteses, justificar escolhas e submeter decisões ao responsável humano competente |
+| Implementar, gerar testes, revisar e documentar | Tarefa pronta e autorizada; validação humana, evidências e revisão do diff; sem ultrapassar critérios |
+| Utilizar contexto persistente, Skills, ferramentas e integrações | Acesso mínimo autorizado; mecanismo alternativo por leitura explícita; revisar comandos e saídas |
+| Alterar requisitos, critérios, arquitetura, avaliação, permissões, publicação ou entrega | Propor e obter decisão explícita do responsável conforme política; não modificar silenciosamente |
+| Delegar aprovação, reproduzir material reservado, compartilhar segredo/dado pessoal, contornar controle ou apresentar código não compreendido como autoria comprovada | Não permitido |
+
+Os limites operacionais e conflitos são definidos em [governança de instruções](../governance/instruction-governance.md). A [política editorial](../governance/editorial-policy.md#classificação-e-publicação) estabelece a classificação do conteúdo público e reservado. Não inserir material reservado em prompts, contexto, registros do agente, commits, Issues, PRs ou evidências públicas.
+
+## Evidências e integridade
+
+Na Issue ou PR da tarefa, registrar de forma proporcional:
+
+- Responsável humano, agente/modelo quando conhecido (ou "não informado"), função da IA e escopo autorizado.
+- Decisões humanas e justificativas; incrementos, arquivos ou requisitos afetados.
+- Validações realmente executadas, resultados e limitações; revisar código/testes/referências/licenças gerados por IA.
+- Rastreabilidade entre requisitos, tarefas, testes e PRs, preservando suficiente contexto versionado para retomada por outra pessoa/agente.
+
+Não exigir conversas privadas, credenciais ou logs integrais; documentar decisões e evidências sanitizadas. Uso de IA e autoria de contribuições devem ser comunicados com honestidade. A defesa técnica individual verifica compreensão e capacidade de justificar resultados e reconhecer limitações. Casos de dúvida sobre integridade ou uso permitido devem ser encaminhados ao professor sem exposição pública indevida.
+
+A escolha de ferramenta não altera a metodologia nem delega a responsabilidade de aprovação. Os limites específicos de atividades avaliativas e as consequências acadêmicas não são definidos por esta versão preliminar; serão aprovados conforme as regras aplicáveis.

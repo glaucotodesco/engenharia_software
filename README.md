@@ -13,12 +13,12 @@ Fonte de verdade do material público da disciplina. A proposta integra fundamen
 - [Projeto semestral](project/README.md) e [marcos](project/milestones.md)
 - [Templates](templates/README.md), [Agent Skills](skills/README.md) e [exemplos](examples/README.md)
 - [Avaliação](assessment/README.md) e [política de uso de IA](course/ai-usage-policy.md)
-- [Governança editorial](governance/editorial-policy.md), [arquitetura do conteúdo](governance/content-architecture.md) e [roadmap](governance/roadmap.md)
+- [Governança editorial](governance/editorial-policy.md), [governança de instruções](governance/instruction-governance.md), [manutenção dos adaptadores](governance/adapter-maintenance.md), [arquitetura do conteúdo](governance/content-architecture.md) e [roadmap](governance/roadmap.md)
 - [Como contribuir](CONTRIBUTING.md) e [instruções para agentes](AGENTS.md)
 
-## Estado desta fundação (EDU-001)
+## Estado do material
 
-Os documentos e roteiros iniciais são propostas para revisão docente. A ementa oficial, a turma/curso, a carga horária, a política de avaliação e o projeto específico ainda não foram confirmados. Nenhum destes documentos substitui normas institucionais.
+A fundação EDU-001 foi aprovada e integrada. Os roteiros iniciais não são aulas completas; propostas e revisões subsequentes só se tornam canônicas após aprovação e integração. A ementa oficial, a turma/curso, a carga horária, a política de avaliação e o projeto específico ainda não foram confirmados. Nenhum destes documentos substitui normas institucionais.
 
 O repositório é público: não armazenar notas, dados pessoais de estudantes, credenciais ou material avaliativo reservado. O código e as evidências dos estudantes ficam nos repositórios próprios das equipes.
 
