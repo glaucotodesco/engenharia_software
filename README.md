@@ -6,7 +6,7 @@ Fonte de verdade do material público da disciplina. A proposta integra fundamen
 
 ## Navegação
 
-- [Organização acadêmica e situação da ementa](course/README.md)
+- [Organização acadêmica e situação da ementa](course/README.md), [plano de ensino](course/teaching-plan.md) e [rastreabilidade curricular](course/curriculum-mapping.md)
 - [Cronograma dos 15 encontros](course/schedule.md) e [roteiros iniciais](lessons/README.md)
 - [Fundamentação teórica](theory/README.md) e [referências](references/README.md)
 - [Metodologia de desenvolvimento](methodology/README.md)
@@ -18,7 +18,7 @@ Fonte de verdade do material público da disciplina. A proposta integra fundamen
 
 ## Estado do material
 
-A fundação EDU-001 foi aprovada e integrada. Os roteiros iniciais não são aulas completas; propostas e revisões subsequentes só se tornam canônicas após aprovação e integração. A ementa oficial, a turma/curso, a carga horária, a política de avaliação e o projeto específico ainda não foram confirmados. Nenhum destes documentos substitui normas institucionais.
+A fundação EDU-001 e a governança EDU-002 foram aprovadas e integradas. Os roteiros iniciais não são aulas completas; propostas e revisões subsequentes só se tornam canônicas após aprovação e integração. Referências oficiais candidatas de ADS e carga de 80 aulas foram pesquisadas; a unidade/turma, matriz aplicável, calendário, avaliação e projeto específico ainda requerem confirmação. A proposta curricular não representa homologação institucional. Nenhum destes documentos substitui normas institucionais.
 
 O repositório é público: não armazenar notas, dados pessoais de estudantes, credenciais ou material avaliativo reservado. O código e as evidências dos estudantes ficam nos repositórios próprios das equipes.
 

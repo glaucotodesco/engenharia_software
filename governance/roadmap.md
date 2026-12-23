@@ -1,6 +1,6 @@
 # Roadmap de construção da disciplina
 
-Cada EDU é uma unidade de trabalho com dependências e critérios de aceitação. As Issues registram a execução; não são tarefas do projeto dos estudantes. EDU-001 foi aprovada e integrada pelo [PR #15](https://github.com/glaucotodesco/engenharia_software/pull/15). O estado operacional e a aprovação das demais etapas são registrados nas Issues e PRs; não iniciar uma etapa antes de todas as dependências aprovadas e integradas.
+Cada EDU é uma unidade de trabalho com dependências e critérios de aceitação. As Issues registram a execução; não são tarefas do projeto dos estudantes. EDU-001 foi aprovada e integrada pelo [PR #15](https://github.com/glaucotodesco/engenharia_software/pull/15); EDU-002 foi aprovada e integrada pelo [PR #16](https://github.com/glaucotodesco/engenharia_software/pull/16). O estado operacional e a aprovação das demais etapas são registrados nas Issues e PRs; não iniciar uma etapa antes de todas as dependências aprovadas e integradas.
 
 | ID | Entrega | Dependências | Issue |
 |---|---|---|---|
