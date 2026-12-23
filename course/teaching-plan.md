@@ -43,7 +43,7 @@ A rastreabilidade não exige que o projeto implemente várias plataformas sem ju
 
 ## Organização das atividades
 
-O [cronograma de 15 encontros](schedule.md) agrupa os conteúdos e define entregas observáveis; os cinco [marcos](../project/milestones.md) permanecem nos encontros 3, 6, 10, 13 e 15. O plano não fixa pesos individuais, calendário, horários ou tecnologia. A EDU-007 detalhará a distribuição conforme projeto aprovado, EDU-012 produzirá o material, EDU-010 consolidará rubricas.
+O [cronograma de 15 encontros](schedule.md) agrupa os conteúdos e define entregas observáveis; os cinco [marcos](../project/milestones.md) permanecem nos encontros 3, 6, 10, 13 e 15. O plano não fixa pesos individuais, calendário, horários ou tecnologia. A EDU-007 propõe [roteiros detalhados](../lessons/README.md) e [regra de alocação física](delivery-planning.md) conforme projeto aprovado, EDU-012 produzirá o material, EDU-010 consolidará rubricas.
 
 ## Avaliação proposta
 
@@ -59,7 +59,7 @@ Usar como ponto de partida as referências do PPC de 2026 selecionado como base 
 
 - Matriz de 2026 e escopo geral de ADS regular confirmados pelo professor (CONF-EDU-003-001 e CONF-EDU-003-002). Antes da oferta real, confirmar unidade/turma, versão do PPC local, código, semestre e carga efetiva.
 - Antes da oferta real, aprovação do calendário e alocação das 80 aulas, duração de cada aula e laboratório; cronograma físico deve ser compatível com 15 encontros pedagógicos.
-- Confirmação das normas e bibliografia da oferta; domínio e tecnologia em EDU-006.
+- Confirmação das normas e bibliografia da oferta; domínio e perfil tecnológico de referência aprovados na EDU-006, stack justificável pelas equipes.
 - Revisão e aprovação docente da versão exata do PR; aprovação institucional do plano de ensino conforme procedimento da unidade (distinta do aceite GitHub).
 
 Nenhum destes itens autoriza divulgação de dados de estudantes ou conteúdo avaliativo reservado.

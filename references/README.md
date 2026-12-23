@@ -1,6 +1,7 @@
 # Referências — catálogo inicial e plano de curadoria
 
 - [Catálogo de referências verificadas EDU-004](edu-004.md) — fundamentos, literatura acadêmica publicada, preprints e documentação técnica; inclui nível de acesso e limites.
+- [Referenciais de modelagem EDU-007](edu-007.md) — páginas oficiais OMG para BPMN e UML; versões e limites de consulta.
 - [Registro institucional da ementa EDU-003](../course/syllabus.md) — fontes curriculares e institucionais, em documento canônico próprio.
 
 A lista a seguir é o plano de expansão da curadoria para EDU-011, não uma lista adicional de obras já conferidas.
