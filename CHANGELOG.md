@@ -1,11 +1,18 @@
 # Histórico de alterações
 
-## EDU-005 — Proposta para revisão (23/12/2026)
+## EDU-006 — Proposta para revisão (23/12/2026)
+
+- Enunciado original de reservas de salas de estudo fictícias, stakeholders e quatro capacidades mínimas verificáveis, restrições e exclusões.
+- Cinco marcos cumulativos com critérios públicos e mapeamento aos 15 encontros; processo EDU-005 preservado.
+- Viabilidade de planejamento, perfil tecnológico proporcional, equipes de 3–4 como proposta, riscos e limites; distribuição de referência de 80 aulas preservada.
+- Sem solução completa, gabarito, código ou mudança-surpresa; aprovação docente da revisão exata pendente (Issue #5).
+
+## EDU-005 — Processo aprovado e integrado (23/12/2026)
 
 - Processo incremental obrigatório: entradas, saídas, papéis rotativos, estados, gates G1–G3, DoR/DoD e conferência pós-merge.
 - Colaboração Git/GitHub, testes e evidências, gestão de mudanças e exceções; portabilidade entre agentes e execução manual.
 - Exemplo sintético de rastreabilidade, evolução, correção e mesa de decisão; preservação dos 15 encontros e cinco marcos.
-- Revisão e integração dependem de aprovação docente explícita (Issue #4); sem definir projeto, rubricas, adaptadores ou enforcement técnico.
+- Sem definir projeto, rubricas, adaptadores ou enforcement técnico. [PR #19](https://github.com/glaucotodesco/engenharia_software/pull/19), merge [a213e25](https://github.com/glaucotodesco/engenharia_software/commit/a213e25f2d5cc1fb763ac33ec509974ba0e0290e).
 
 ## EDU-004 — Modelo aprovado e integrado (23/12/2026)
 
