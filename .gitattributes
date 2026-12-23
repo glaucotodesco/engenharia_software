@@ -1,0 +1,5 @@
+# O contrato textual dos adaptadores utiliza UTF-8 e LF, inclusive em checkouts Windows.
+/CLAUDE.md text eol=lf
+/GEMINI.md text eol=lf
+/.github/copilot-instructions.md text eol=lf
+/.cursor/rules/course-governance.mdc text eol=lf

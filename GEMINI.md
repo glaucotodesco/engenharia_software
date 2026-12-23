@@ -1,3 +1,3 @@
 # Adaptador — Gemini CLI
 
-Consulte integralmente [AGENTS.md](AGENTS.md) e os documentos indicados antes de editar. Este adaptador não duplica nem altera a política canônica. Se o carregamento de contexto ou de Skills não estiver disponível, leia os arquivos explicitamente e reporte limitações.
+Leia integralmente o arquivo AGENTS.md na raiz do repositório antes de iniciar qualquer tarefa e consulte as políticas e os procedimentos nele referenciados. Se a ferramenta não carregar essas referências automaticamente, abra-as explicitamente. Este adaptador apenas encaminha para a entrada canônica; não define políticas próprias.
