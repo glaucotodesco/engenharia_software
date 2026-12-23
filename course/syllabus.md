@@ -1,10 +1,10 @@
-# Ementa institucional — referências verificadas, aplicabilidade a confirmar (EDU-003)
+# Ementa institucional — matriz reestruturada de 2026 (EDU-003)
 
-**Consulta:** 23/12/2026. **Disciplina:** Engenharia de Software II, CST em Análise e Desenvolvimento de Sistemas (ADS). **Status:** duas configurações oficiais identificadas e comparadas; a unidade, turma, código e versão do PPC efetivamente aplicável ainda devem ser confirmados pelo professor/coordenação. Este documento é síntese própria, não transcrição integral de ementário, nem declaração de conformidade da oferta.
+**Consulta:** 23/12/2026. **Disciplina:** Engenharia de Software II, CST em Análise e Desenvolvimento de Sistemas (ADS). **Status:** matriz reestruturada de 2026 (perfil B) selecionada pelo professor em 23/12/2026 como referência do planejamento da disciplina. O perfil A é mantido exclusivamente para comparação histórica. A unidade, turma, código e PPC local efetivamente aplicável ainda devem ser confirmados pelo professor/coordenação antes da oferta. Este documento é síntese própria, não transcrição integral de ementário, nem declaração de conformidade da oferta.
 
 ## Identificação das referências curriculares
 
-| Campo | Perfil A — referência anterior à reestruturação | Perfil B — referência reestruturada em 2026 |
+| Campo | Perfil A — referência anterior à reestruturação | Perfil B — matriz reestruturada em 2026 (selecionada) |
 |---|---|---|
 | Curso | ADS regular | ADS regular |
 | Carga do componente | 80 aulas | 80 aulas |
@@ -13,13 +13,13 @@
 | Oferta | Consultar matriz local; estrutura diurna consultada: 4 aulas semanais (2 teóricas e 2 práticas) | Presencial, 40 aulas de sala e 40 de laboratório no PPC de referência |
 | Fonte de conteúdo | Ementário da Fatec São Paulo (A1); corroboração Fatec Taquaritinga (A2) | PPC ADS Fatec Botucatu, R-11, reestruturação 1º semestre de 2026 (B1); PPC Fatec São Paulo (B2) |
 
-O perfil B é referência candidata para a atualização desta disciplina, não uma escolha de matriz da turma. Não transportar automaticamente código, semestre, modalidades ou bibliografia de uma unidade para outra. Cursos AMS e outras habilitações exigem conferência específica.
+O perfil B é a referência curricular selecionada para o repositório, com escopo geral do CST em ADS regular, sem vinculação a uma unidade neste momento (decisão docente de 23/12/2026). A escolha não constitui confirmação do PPC de uma unidade específica. Não transportar automaticamente código, semestre, modalidades ou bibliografia de uma unidade para outra. Cursos AMS e outras habilitações exigem conferência específica.
 
 ## Conteúdo institucional, em síntese
 
 Os identificadores abaixo são criados para rastreabilidade pedagógica no repositório; não são códigos do CPS.
 
-### Perfil A — engenharia de requisitos
+### Perfil A — engenharia de requisitos (comparação histórica)
 
 Objetivo sintetizado: executar um processo de desenvolvimento com foco na descoberta, especificação e gestão de requisitos.
 
@@ -36,7 +36,7 @@ Objetivo sintetizado: executar um processo de desenvolvimento com foco na descob
 
 Fonte A1: seção Engenharia de Software II; A2 corrobora objetivo e conteúdos. Arquitetura, testes, CI/CD, segurança, implantação e entrega são aplicações/complementos nesta referência, não unidades curriculares explicitadas nessa ementa.
 
-### Perfil B — modelagem e processo de software
+### Perfil B — modelagem e processo de software (referência selecionada)
 
 Objetivos sintetizados: aplicar técnicas de UML em diferentes visões e ter uma introdução ao desenvolvimento ágil.
 
@@ -52,11 +52,11 @@ Objetivos sintetizados: aplicar técnicas de UML em diferentes visões e ter uma
 | B-08 | Evolução funcional e manutenção corretiva |
 | B-09 | Métodos ágeis (objetivo de aprendizagem explícito) |
 
-Fonte B1, seção 6.2.1, páginas impressas 37–38; B2 confirma os objetivos e conteúdos, páginas 35–36. O PPC B1 também propõe aprendizagem baseada em projetos/problemas, atividades em grupo, aulas expositivas e instrumentos de avaliação variados. SDD, uso de agentes, GitHub e CI/CD são escolhas didáticas deste repositório: não são apresentados como termos obrigatórios do PPC.
+Fonte B1, seção 6.2.1, páginas impressas 37–38; B2 confirma os objetivos, conteúdos e carga de 40 aulas de sala + 40 de laboratório, páginas 35–36. Os dois documentos apresentam campos de modelo; B1 identifica a unidade de Botucatu, não uma oferta de outra unidade. O PPC B1 também propõe aprendizagem baseada em projetos/problemas, atividades em grupo, aulas expositivas e instrumentos de avaliação variados. SDD, uso de agentes, GitHub e CI/CD são escolhas didáticas deste repositório: não são apresentados como termos obrigatórios do PPC.
 
 ## Registro das fontes oficiais
 
-Todas as fontes foram consultadas em 23/12/2026. Quando o acesso direto não foi possível, registra-se o nível de evidência; não se atribui ao documento conteúdo que não pôde ser lido.
+Todas as fontes foram consultadas em 23/12/2026. Na revisão após a escolha docente, B1 e B2 foram consultadas novamente; a seção de B1 confirma as nove unidades de conteúdo/objetivo e a unidade curricular presencial de 80 aulas. Repetiu-se a tentativa de acesso direto a L1 e L3, sem êxito. Quando o acesso direto não foi possível, registra-se o nível de evidência; não se atribui ao documento conteúdo que não pôde ser lido.
 
 | Ref. | Fonte e localizador | Evidência e limite |
 |---|---|---|
@@ -76,11 +76,15 @@ Todas as fontes foram consultadas em 23/12/2026. Quando o acesso direto não foi
 
 Referência B1/B2 (bibliografia básica): Paula Filho, *Engenharia de software: Produtos*, vol. 1, 4ª ed., 2019; Pressman e Maxim, *Engenharia de software: uma abordagem profissional*, 8ª ed., 2016; Sommerville, *Engenharia de software*, 10ª ed., 2019. Complementar: Bezerra, *Princípios de análise e projeto de sistema com UML*, 3ª ed., 2014; Wazlawick, *Engenharia de software: conceitos e práticas*, 2ª ed., 2019. São dados do PPC de referência, não bibliografia oficialmente selecionada para a turma. Conferência bibliográfica e referências científicas específicas serão aprofundadas na EDU-011.
 
-## Decisão pendente — CONF-EDU-003-001
+## Decisão curricular — CONF-EDU-003-001
 
-- Unidade/curso e modalidade (ADS regular ou outra), semestre de ingresso, matriz/versão, código, regime e horários da turma.
-- Confirmar em PPC oficial da unidade ou ementário institucional do componente, com página/versão/vigência e carga; comparar com A e B. Registrar a decisão sem publicar dados de alunos.
-- Se houver divergência, corrigir o perfil aplicável, [mapeamento](curriculum-mapping.md), [plano](teaching-plan.md) e [cronograma](schedule.md), e submeter nova revisão.
+**Registrada em 23/12/2026:** o professor selecionou a matriz reestruturada de 2026 (perfil B). Fontes primárias B1 e B2 sustentam os resultados de aprendizagem e conteúdos, com B1 como PPC institucional de referência. A matriz anterior não rege este plano; sua comparação é apenas histórica.
+
+**Escopo confirmado (CONF-EDU-003-002):** referência geral de ADS regular, sem vincular o material a uma unidade por enquanto. Para a EDU-003, a conferência curricular é feita contra B1 e corroborada por B2. Antes da adoção por uma turma real, permanece a exigência de validação local:
+
+- Confirmar unidade, turma de ADS regular, semestre de ingresso, versão local do PPC, código, regime e horários; não estender a AMS ou outra habilitação.
+- Confirmar em PPC oficial da unidade ou ementário institucional do componente, com página/versão/vigência e carga; comparar ao perfil B. Registrar a decisão sem publicar dados de alunos.
+- Se houver divergência local, adaptar [mapeamento](curriculum-mapping.md), [plano](teaching-plan.md) e [cronograma](schedule.md), e submeter nova revisão.
 - Coordenação/professor devem confirmar carga, duração de aula, calendário e normas de avaliação e recuperação; nenhuma política de nota/frequência definitiva é criada aqui.
 
-O restante da proposta foi adiantado de forma condicional e rastreável. A seleção local, o aceite do plano e a integração aguardam confirmação expressa. Não considerar a primeira condição de aceite da Issue #2 integralmente satisfeita apenas porque referências de outras Fatecs foram verificadas.
+A referência de 2026 está verificada e selecionada no escopo geral autorizado para a EDU-003. A primeira condição de aceite é atendida para essa referência, não para uma turma real ainda não indicada. A revisão desta versão do plano e sua integração exigem aprovação expressa; uma oferta específica exige os controles locais acima. Não atribuir homologação institucional à escolha curricular.

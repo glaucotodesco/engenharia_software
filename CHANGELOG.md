@@ -2,10 +2,10 @@
 
 ## EDU-003 — Proposta para revisão (23/12/2026)
 
-- Registro de fontes institucionais, distinção entre as duas ementas de ADS e lacuna de aplicabilidade à turma.
+- Registro de fontes institucionais e seleção docente da matriz de ADS reestruturada de 2026 como referência; matriz anterior mantida apenas para comparação histórica.
 - Plano de ensino com resultados observáveis, mapeamento curricular e cronograma de 15 encontros com os cinco marcos preservados e carga proposta de 80 aulas.
 - Lacunas de BPMN, UML, processos, DoD, padrões, implantação e manutenção tratadas no mapeamento.
-- Decisão CONF-EDU-003-001 pendente; nenhuma homologação institucional ou integração desta proposta presumida.
+- Decisões CONF-EDU-003-001 e CONF-EDU-003-002 registradas em 23/12/2026: matriz 2026 e escopo geral ADS regular sem unidade definida. Aplicação local sujeita a futura conferência; aprovação da revisão e integração ainda pendentes. Nenhuma homologação institucional presumida.
 
 ## EDU-002 — Governança aprovada e integrada (23/12/2026)
 

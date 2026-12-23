@@ -1,6 +1,6 @@
 # Plano de ensino — proposta EDU-003 para revisão docente
 
-**Disciplina:** Engenharia de Software II. **Curso candidato:** CST em ADS regular. **Carga de referência:** 80 aulas em ambos perfis; unidade, turma, semestre curricular, versão e calendário a confirmar no [registro institucional](syllabus.md#decisão-pendente--conf-edu-003-001). Não é um plano institucional aprovado. A duração e os pesos definitivos permanecem pendentes.
+**Disciplina:** Engenharia de Software II. **Curso:** CST em ADS regular (referência geral, sem vinculação a unidade ou turma por decisão docente). **Matriz de referência selecionada:** reestruturada de 2026, perfil B, 2º semestre no PPC de referência. **Carga de referência:** 80 aulas (40 sala + 40 laboratório); unidade, turma, código, versão local e calendário a confirmar no [registro institucional](syllabus.md#decisão-curricular--conf-edu-003-001). Não é um plano institucional aprovado. A duração e os pesos definitivos permanecem pendentes.
 
 ## Objetivo geral
 
@@ -18,7 +18,19 @@ Aplicar e justificar técnicas de engenharia de software e modelagem de sistemas
 | OA-06 | Planejar implantação autorizada, evoluir funcionalidades e reproduzir/corrigir defeitos com regressão e análise de impacto | Pipeline, plano de implantação/rollback, mudança versionada e teste de regressão |
 | OA-07 | Defender tecnicamente decisões, contribuição individual, qualidade, segurança e limites da IA, sem dependência de fornecedor | Demonstração, defesa individual, registros sanitizados e retrospectiva |
 
-A [matriz de rastreabilidade curricular](curriculum-mapping.md) vincula todos os objetivos às duas ementas candidatas e aos 15 encontros. Quando o perfil aplicável for A, OA-01/02 e as evidências de requisitos orientam a prioridade; conteúdos adicionais devem reforçar os requisitos, não substituí-los. Quando for B, OA-01/03/04/05/06 asseguram a cobertura de modelagem, processo, testes, implantação e manutenção. OA-07 é complemento pedagógico em ambos.
+A [matriz de rastreabilidade curricular](curriculum-mapping.md) vincula todos os objetivos à matriz de 2026 (perfil B) e aos 15 encontros. OA-01/03/04/05/06 asseguram cobertura de modelagem, processo, testes, implantação e manutenção; OA-02 utiliza a engenharia de requisitos como base para especificar o projeto e OA-07 é um complemento pedagógico. A matriz anterior é apenas referência histórica. Não substituir UML e BPMN pelo uso de uma ferramenta de IA.
+
+### Competências do componente no PPC de referência
+
+A seção 6.2.1 de B1 e B2 também associa o componente a três competências, aqui sintetizadas para demonstrar como o projeto as torna observáveis:
+
+| Competência de referência (síntese) | Objetivos e evidências |
+|---|---|
+| Solucionar problemas complexos com conhecimentos computacionais | OA-01, OA-04 e OA-05: justificar decisões, decompor problemas e validar incrementos executáveis |
+| Analisar necessidades organizacionais e comunicar processos | OA-02 e OA-03: stakeholders, requisitos, BPMN e explicação dos modelos |
+| Produzir artefatos de sistemas multiplataformas com fundamentos de engenharia de software | OA-03, OA-04, OA-05 e OA-06: modelos, arquitetura, contratos, incremento, testes e manutenção; tecnologia/plataformas conforme escopo aprovado na EDU-006 |
+
+A rastreabilidade não exige que o projeto implemente várias plataformas sem justificativa, nem substitui a verificação individual de aprendizagem.
 
 ## Estratégia pedagógica
 
@@ -41,12 +53,12 @@ A forma de aferição deve ser aprovada pela coordenação e divulgada no iníci
 
 ## Bibliografia e recursos
 
-Usar como ponto de partida as referências do PPC candidato [registradas na ementa](syllabus.md#bibliografia-indicada-nos-ppcs). A unidade deve confirmar bibliografia aplicável e disponibilidade; referências científicas e técnicas complementares de SDD e agentes serão curadas na EDU-011. Repositório GitHub, ferramenta de modelagem, ambiente de desenvolvimento e testes e opção manual para agentes; não impor assinatura paga. Implantação somente em ambientes autorizados.
+Usar como ponto de partida as referências do PPC de 2026 selecionado como base [registradas na ementa](syllabus.md#bibliografia-indicada-nos-ppcs). A unidade deve confirmar bibliografia aplicável e disponibilidade; referências científicas e técnicas complementares de SDD e agentes serão curadas na EDU-011. Repositório GitHub, ferramenta de modelagem, ambiente de desenvolvimento e testes e opção manual para agentes; não impor assinatura paga. Implantação somente em ambientes autorizados.
 
 ## Pendências de homologação
 
-- Seleção da unidade/turma e da matriz vigente, PPC oficial local com código, semestre e carga; decisão CONF-EDU-003-001.
-- Aprovação do calendário e alocação das 80 aulas, duração de cada aula e laboratório; cronograma físico deve ser compatível com 15 encontros pedagógicos.
+- Matriz de 2026 e escopo geral de ADS regular confirmados pelo professor (CONF-EDU-003-001 e CONF-EDU-003-002). Antes da oferta real, confirmar unidade/turma, versão do PPC local, código, semestre e carga efetiva.
+- Antes da oferta real, aprovação do calendário e alocação das 80 aulas, duração de cada aula e laboratório; cronograma físico deve ser compatível com 15 encontros pedagógicos.
 - Confirmação das normas e bibliografia da oferta; domínio e tecnologia em EDU-006.
 - Revisão e aprovação docente da versão exata do PR; aprovação institucional do plano de ensino conforme procedimento da unidade (distinta do aceite GitHub).
 

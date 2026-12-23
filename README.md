@@ -18,7 +18,7 @@ Fonte de verdade do material público da disciplina. A proposta integra fundamen
 
 ## Estado do material
 
-A fundação EDU-001 e a governança EDU-002 foram aprovadas e integradas. Os roteiros iniciais não são aulas completas; propostas e revisões subsequentes só se tornam canônicas após aprovação e integração. Referências oficiais candidatas de ADS e carga de 80 aulas foram pesquisadas; a unidade/turma, matriz aplicável, calendário, avaliação e projeto específico ainda requerem confirmação. A proposta curricular não representa homologação institucional. Nenhum destes documentos substitui normas institucionais.
+A fundação EDU-001 e a governança EDU-002 foram aprovadas e integradas. Os roteiros iniciais não são aulas completas; propostas e revisões subsequentes só se tornam canônicas após aprovação e integração. A matriz reestruturada de ADS de 2026 foi selecionada pelo professor como referência geral de ADS regular, sem vinculação a unidade por enquanto, com 80 aulas no PPC consultado; PPC local, calendário e normas de avaliação deverão ser confirmados antes da oferta, e projeto específico será definido em EDU-006. A proposta curricular não representa homologação institucional. Nenhum destes documentos substitui normas institucionais.
 
 O repositório é público: não armazenar notas, dados pessoais de estudantes, credenciais ou material avaliativo reservado. O código e as evidências dos estudantes ficam nos repositórios próprios das equipes.
 
