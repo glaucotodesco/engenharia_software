@@ -4,7 +4,7 @@
 
 ## 1. Acordos de operação
 
-- Um produto por equipe ao longo dos 15 encontros. Evoluir em incrementos verificáveis; especificar o suficiente para o incremento, não todo o semestre antecipadamente. O professor define problema, condições acadêmicas e decisões reservadas; domínio, stack e composição das equipes serão decididos em EDU-006.
+- Um produto por equipe ao longo dos 15 encontros. Evoluir em incrementos verificáveis; especificar o suficiente para o incremento, não todo o semestre antecipadamente. O professor define problema, condições acadêmicas e decisões reservadas; o [enunciado](../project/brief.md) e as [condições de execução](../project/feasibility.md) são propostos na EDU-006, preservando o controle docente e decisões técnicas das equipes dentro dos limites aprovados.
 - A revisão aprovada da main de cada repositório de equipe é fonte de verdade do produto: documentação de intenção e decisões, código e evidências relacionadas. Issue/PR registram proposta, execução e aprovação; chat de IA não substitui nenhum desses registros.
 - Adotar Git/GitHub como meio comum de colaboração. IA é opcional; agente/modelo/IDE, integração e ferramentas auxiliares são substituíveis. O [protocolo de agentes](agent-governance.md) e a opção manual usam os mesmos requisitos, gates e evidências.
 - Nenhuma entrega de implementação sem intenção revisada, tarefa autorizada, teste/inspeção, revisão humana independente e integração permitida. O nível de detalhe é proporcional à complexidade e ao risco. Não usar integração frequente como justificativa para contornar controles.
