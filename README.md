@@ -7,7 +7,7 @@ Fonte de verdade do material público da disciplina. A proposta integra fundamen
 ## Navegação
 
 - [Organização acadêmica e situação da ementa](course/README.md), [plano de ensino](course/teaching-plan.md) e [rastreabilidade curricular](course/curriculum-mapping.md)
-- [Cronograma dos 15 encontros](course/schedule.md) e [roteiros iniciais](lessons/README.md)
+- [Cronograma dos 15 encontros](course/schedule.md) e [roteiros detalhados](lessons/README.md)
 - [Fundamentação teórica](theory/README.md) e [referências](references/README.md)
 - [Metodologia de desenvolvimento](methodology/README.md) e [modelo de referência acadêmico SDD/IA](methodology/reference-model.md), [processo de desenvolvimento obrigatório](methodology/development-lifecycle.md)
 - [Projeto semestral](project/README.md), [enunciado público](project/brief.md) e [marcos](project/milestones.md)
@@ -18,7 +18,7 @@ Fonte de verdade do material público da disciplina. A proposta integra fundamen
 
 ## Estado do material
 
-A fundação EDU-001, a governança EDU-002, o plano de referência geral EDU-003, o modelo acadêmico EDU-004 e o processo obrigatório EDU-005 foram aprovados e integrados. A EDU-006 propõe o projeto de reservas de salas de estudo e detalha os cinco marcos; a proposta está sujeita à aprovação e integração da revisão exata. Os roteiros iniciais não são aulas completas; propostas e revisões subsequentes só se tornam canônicas após aprovação e integração. A matriz reestruturada de ADS de 2026 foi selecionada pelo professor como referência geral de ADS regular, sem vinculação a unidade por enquanto, com 80 aulas no PPC consultado; PPC local, calendário e normas de avaliação deverão ser confirmados antes da oferta, e a proposta de projeto específico está em [EDU-006](project/README.md). A proposta curricular não representa homologação institucional. Nenhum destes documentos substitui normas institucionais.
+A fundação EDU-001, a governança EDU-002, o plano de referência geral EDU-003, o modelo acadêmico EDU-004, o processo obrigatório EDU-005 e o projeto de reservas de salas de estudo EDU-006 foram aprovados e integrados. A EDU-007 detalha os 15 roteiros e a distribuição pedagógica; a proposta aguarda aprovação e integração da revisão exata. Os roteiros não são aulas completas; propostas e revisões subsequentes só se tornam canônicas após aprovação e integração. A matriz reestruturada de ADS de 2026 foi selecionada pelo professor como referência geral de ADS regular, sem vinculação a unidade por enquanto, com 80 aulas no PPC consultado; PPC local, calendário e normas de avaliação deverão ser confirmados antes da oferta, e o projeto aprovado está em [EDU-006](project/README.md). A proposta curricular não representa homologação institucional. Nenhum destes documentos substitui normas institucionais.
 
 O repositório é público: não armazenar notas, dados pessoais de estudantes, credenciais ou material avaliativo reservado. O código e as evidências dos estudantes ficam nos repositórios próprios das equipes.
 

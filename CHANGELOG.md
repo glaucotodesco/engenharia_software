@@ -1,11 +1,18 @@
 # Histórico de alterações
 
-## EDU-006 — Proposta para revisão (23/12/2026)
+## EDU-007 — Proposta para revisão (23/12/2026)
+
+- Detalhamento dos 15 encontros com objetivos observáveis, vínculos curriculares, leitura orientada, demonstração em domínio distinto, alocação das 80 aulas, laboratório, incremento, artefatos, critérios e verificação individual formativa.
+- Preservação do projeto, das quatro CAP, cinco marcos, 24 critérios públicos e gates EDU-005; regra de alocação física condicionada à oferta.
+- Referências técnicas OMG de BPMN e UML com níveis de acesso e limites registrados.
+- Sem material completo, código, gabaritos, datas inventadas ou rubricas; aprovação docente pendente (Issue #6).
+
+## EDU-006 — Projeto aprovado e integrado (23/12/2026)
 
 - Enunciado original de reservas de salas de estudo fictícias, stakeholders e quatro capacidades mínimas verificáveis, restrições e exclusões.
 - Cinco marcos cumulativos com critérios públicos e mapeamento aos 15 encontros; processo EDU-005 preservado.
 - Viabilidade de planejamento, perfil tecnológico proporcional, equipes de 3–4 como proposta, riscos e limites; distribuição de referência de 80 aulas preservada.
-- Sem solução completa, gabarito, código ou mudança-surpresa; aprovação docente da revisão exata pendente (Issue #5).
+- Sem solução completa, gabarito, código ou mudança-surpresa. [PR #20](https://github.com/glaucotodesco/engenharia_software/pull/20), merge [cc7cef5](https://github.com/glaucotodesco/engenharia_software/commit/cc7cef590f7b316b017beacc6732c3066846d85d).
 
 ## EDU-005 — Processo aprovado e integrado (23/12/2026)
 

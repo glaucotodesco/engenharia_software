@@ -1,6 +1,6 @@
 # Os 15 encontros
 
-Roteiros preliminares de planejamento, ainda sem aulas completas. Cada encontro contribui com um incremento do mesmo projeto; a sequência completa será consolidada na EDU-007 e os materiais na EDU-012.
+Roteiros de planejamento detalhados na EDU-007, submetidos à aprovação docente; ainda não são aulas completas. Cada encontro contribui para o mesmo [projeto de reservas de salas](../project/brief.md), com objetivo observável, leitura orientada, demonstração em domínio distinto, alocação de sala/laboratório, entrada, saída, critério e verificação individual formativa. Material didático completo será desenvolvido na EDU-012; fundamentação ampliada na EDU-011.
 
 - [01 — Engenharia de Software na era da IA](01-introduction/README.md)
 - [02 — Processos de software e governança](02-process-and-governance/README.md)
