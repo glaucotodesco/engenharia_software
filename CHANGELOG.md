@@ -1,11 +1,19 @@
 # Histórico de alterações
 
-## EDU-003 — Proposta para revisão (23/12/2026)
+## EDU-004 — Proposta para revisão (23/12/2026)
+
+- Modelo de referência acadêmico original, diagramado, com ciclo iterativo, controles humanos e rastreabilidade.
+- Catálogo inicial de 15 referências com distinção entre corpos de conhecimento/normas/guias, literatura publicada, preprints e documentação técnica.
+- Independência de fornecedor de IA, alternativa manual, hipóteses/limitações e alinhamento aos 15 encontros e cinco marcos; processo obrigatório e atividades detalhadas preservados para etapas dependentes.
+- Revisão e integração dependem de aprovação docente explícita (Issue #3).
+
+## EDU-003 — Plano aprovado e integrado (23/12/2026)
 
 - Registro de fontes institucionais e seleção docente da matriz de ADS reestruturada de 2026 como referência; matriz anterior mantida apenas para comparação histórica.
 - Plano de ensino com resultados observáveis, mapeamento curricular e cronograma de 15 encontros com os cinco marcos preservados e carga proposta de 80 aulas.
 - Lacunas de BPMN, UML, processos, DoD, padrões, implantação e manutenção tratadas no mapeamento.
-- Decisões CONF-EDU-003-001 e CONF-EDU-003-002 registradas em 23/12/2026: matriz 2026 e escopo geral ADS regular sem unidade definida. Aplicação local sujeita a futura conferência; aprovação da revisão e integração ainda pendentes. Nenhuma homologação institucional presumida.
+- Decisões CONF-EDU-003-001 e CONF-EDU-003-002 registradas em 23/12/2026: matriz 2026 e escopo geral ADS regular sem unidade definida. Aplicação local sujeita a futura conferência. Nenhuma homologação institucional presumida.
+- [PR #17](https://github.com/glaucotodesco/engenharia_software/pull/17), merge [9b4ad5a](https://github.com/glaucotodesco/engenharia_software/commit/9b4ad5afa375a169e4fab1d142ba7f9a4bfbf75b).
 
 ## EDU-002 — Governança aprovada e integrada (23/12/2026)
 
