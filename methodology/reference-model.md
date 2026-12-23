@@ -1,6 +1,6 @@
 # Modelo de referência acadêmico — SDD e agentes (EDU-004)
 
-**Escopo:** proposta didática para Engenharia de Software II, ADS regular, matriz reestruturada de 2026, conforme [EDU-003](../course/syllabus.md). Destina-se a um projeto incremental nos 15 encontros. Não é uma norma, metodologia cientificamente validada na Fatec nem prescrição de um produto de IA. Os procedimentos obrigatórios, formatos, adaptadores e rubricas serão definidos respectivamente em EDU-005, EDU-008, EDU-009 e EDU-010.
+**Escopo:** proposta didática para Engenharia de Software II, ADS regular, matriz reestruturada de 2026, conforme [EDU-003](../course/syllabus.md). Destina-se a um projeto incremental nos 15 encontros. Não é uma norma, metodologia cientificamente validada na Fatec nem prescrição de um produto de IA. Os procedimentos obrigatórios são detalhados na proposta EDU-005; formatos, adaptadores e rubricas serão definidos respectivamente em EDU-008, EDU-009 e EDU-010.
 
 **Objetivos:** explicar como especificações, modelos, decisões, implementação e evidências se relacionam; distinguir abordagens consolidadas de práticas emergentes; justificar a participação opcional de agentes e preservar a responsabilidade humana. Referências numeradas R04 estão no [catálogo EDU-004](../references/edu-004.md), que classifica natureza, acesso e limites de cada fonte.
 
@@ -65,7 +65,7 @@ flowchart TD
 | Entrega e evolução | Revisão aprovada, ambiente autorizado | Incremento integrado, feedback, mudança funcional ou correção rastreada | Validar evolução/correção e autorização de release; não promover automaticamente protótipos |
 | Contexto persistente e colaboração | Instruções e dados autorizados, artefatos versionados | Contexto transferível, decisões e registros sanitizados | Validar fontes, acesso mínimo, evidências e responsabilidade em todas as camadas |
 
-A semântica das etapas é especificada no [ciclo incremental](development-lifecycle.md), hoje base provisória, e nas [condições de prontidão e conclusão](definition-of-done.md). O desenho explica a decomposição conceitual; EDU-005 definirá transições e regras operacionais, sem impor uma cadência de branches por ferramenta.
+A proposta EDU-005 especifica as regras operacionais no [ciclo incremental](development-lifecycle.md) e nos [gates de prontidão e conclusão](definition-of-done.md), sujeitas à aprovação docente. O desenho explica a decomposição conceitual, sem impor uma cadência de branches por ferramenta.
 
 ## 4. Rastreabilidade da intenção à evidência
 
@@ -164,4 +164,4 @@ SDD e agentes são complementos que sustentam o projeto e não substituem espira
 3. Um agente propõe implementação sem conhecer os modelos ou tem acesso limitado ao repositório. Que evidências e decisões uma pessoa deve apresentar para retomar?
 4. O que um resultado de benchmark de programação permite afirmar sobre aprendizagem de estudantes? Que outras evidências seriam necessárias?
 
-A EDU-004 sustenta as decisões de escopo da EDU-005 (processo), EDU-008 (templates), EDU-009 (Skills/adaptadores), EDU-010 (avaliação) e EDU-011 (fundamentação ampliada). A aceitação docente da revisão exata deste PR é necessária antes de integrar ou iniciar tarefas dependentes.
+A EDU-004 sustenta as decisões de escopo da EDU-005 (processo), EDU-008 (templates), EDU-009 (Skills/adaptadores), EDU-010 (avaliação) e EDU-011 (fundamentação ampliada). A EDU-004 foi aprovada e integrada pelo [PR #18](https://github.com/glaucotodesco/engenharia_software/pull/18); cada etapa dependente permanece sujeita à aprovação docente da revisão exata.
