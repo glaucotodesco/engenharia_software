@@ -1,0 +1,22 @@
+# Roadmap de construção da disciplina
+
+Cada EDU é uma unidade de trabalho com dependências e critérios de aceitação. As Issues registram a execução; não são tarefas do projeto dos estudantes. EDU-001 é a fundação submetida a revisão; as demais aguardam dependências aprovadas.
+
+| ID | Entrega | Dependências | Issue |
+|---|---|---|---|
+| EDU-002 | Consolidar governança editorial e instruções para agentes | EDU-001 | [Issue 1](https://github.com/glaucotodesco/engenharia_software/issues/1) |
+| EDU-003 | Validar ementa e elaborar plano de ensino | EDU-002 | [Issue 2](https://github.com/glaucotodesco/engenharia_software/issues/2) |
+| EDU-004 | Definir modelo de referência acadêmico para SDD e agentes | EDU-003 | [Issue 3](https://github.com/glaucotodesco/engenharia_software/issues/3) |
+| EDU-005 | Especificar o processo de desenvolvimento obrigatório | EDU-004 | [Issue 4](https://github.com/glaucotodesco/engenharia_software/issues/4) |
+| EDU-006 | Definir projeto semestral e marcos | EDU-005 | [Issue 5](https://github.com/glaucotodesco/engenharia_software/issues/5) |
+| EDU-007 | Consolidar cronograma dos 15 encontros | EDU-003, EDU-005, EDU-006 | [Issue 6](https://github.com/glaucotodesco/engenharia_software/issues/6) |
+| EDU-008 | Desenvolver templates dos artefatos acadêmicos | EDU-005, EDU-007 | [Issue 7](https://github.com/glaucotodesco/engenharia_software/issues/7) |
+| EDU-009 | Desenvolver Agent Skills e adaptadores portáveis | EDU-005, EDU-008 | [Issue 8](https://github.com/glaucotodesco/engenharia_software/issues/8) |
+| EDU-010 | Definir modelo de avaliação e rubricas | EDU-003, EDU-007, EDU-008 | [Issue 9](https://github.com/glaucotodesco/engenharia_software/issues/9) |
+| EDU-011 | Produzir fundamentação teórica e bibliografia | EDU-004, EDU-007 | [Issue 10](https://github.com/glaucotodesco/engenharia_software/issues/10) |
+| EDU-012 | Produzir material didático dos 15 encontros | EDU-007, EDU-008, EDU-009, EDU-010, EDU-011 | [Issue 11](https://github.com/glaucotodesco/engenharia_software/issues/11) |
+| EDU-013 | Construir repositório template para as equipes | EDU-005, EDU-008, EDU-009, EDU-010 | [Issue 12](https://github.com/glaucotodesco/engenharia_software/issues/12) |
+| EDU-014 | Publicar portal acadêmico e validar automação | EDU-012, EDU-013 | [Issue 13](https://github.com/glaucotodesco/engenharia_software/issues/13) |
+| EDU-015 | Auditar e versionar a disciplina | EDU-010, EDU-012, EDU-013, EDU-014 | [Issue 14](https://github.com/glaucotodesco/engenharia_software/issues/14) |
+
+Fluxo: proposta → implementação em branch → PR com evidências → aprovação docente → integração autorizada. Replanejamento deve ser registrado nas Issues e refletido aqui. Nenhuma tarefa se considera concluída apenas por ter sido cadastrada.

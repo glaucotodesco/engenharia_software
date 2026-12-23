@@ -2,18 +2,24 @@
 
 **Professor Dr. Glauco Todesco**
 
-Repositório de referência da disciplina, voltado aos fundamentos da Engenharia de Software aplicados a um projeto incremental ao longo de 15 encontros, com desenvolvimento orientado por especificações (SDD) e uso responsável de agentes de inteligência artificial.
+Fonte de verdade do material público da disciplina. A proposta integra fundamentos da Engenharia de Software, aprendizagem baseada em projetos, desenvolvimento orientado por especificações (SDD) e agentes de IA independentes de fornecedor. Um mesmo projeto evolui ao longo de 15 encontros.
 
-## Propósito
+## Navegação
 
-Aprender a especificar, planejar, implementar, verificar e evoluir software em equipe, com rastreabilidade e qualidade. A escolha de um fornecedor de IA não é requisito da metodologia.
+- [Organização acadêmica e situação da ementa](course/README.md)
+- [Cronograma dos 15 encontros](course/schedule.md) e [roteiros iniciais](lessons/README.md)
+- [Fundamentação teórica](theory/README.md) e [referências](references/README.md)
+- [Metodologia de desenvolvimento](methodology/README.md)
+- [Projeto semestral](project/README.md) e [marcos](project/milestones.md)
+- [Templates](templates/README.md), [Agent Skills](skills/README.md) e [exemplos](examples/README.md)
+- [Avaliação](assessment/README.md) e [política de uso de IA](course/ai-usage-policy.md)
+- [Governança editorial](governance/editorial-policy.md), [arquitetura do conteúdo](governance/content-architecture.md) e [roadmap](governance/roadmap.md)
+- [Como contribuir](CONTRIBUTING.md) e [instruções para agentes](AGENTS.md)
 
-## Situação
+## Estado desta fundação (EDU-001)
 
-Repositório inicializado em 23/12/2026. O material será desenvolvido por Issues e Pull Requests, com aprovação do professor antes da integração. A ementa oficial, a carga horária e os critérios institucionais ainda precisam ser confirmados; nenhuma proposta pedagógica substitui esses documentos.
+Os documentos e roteiros iniciais são propostas para revisão docente. A ementa oficial, a turma/curso, a carga horária, a política de avaliação e o projeto específico ainda não foram confirmados. Nenhum destes documentos substitui normas institucionais.
 
-Acompanhe o [roadmap de construção](https://github.com/glaucotodesco/engenharia_software/issues) e os [Pull Requests](https://github.com/glaucotodesco/engenharia_software/pulls).
+O repositório é público: não armazenar notas, dados pessoais de estudantes, credenciais ou material avaliativo reservado. O código e as evidências dos estudantes ficam nos repositórios próprios das equipes.
 
-## Limites de publicação
-
-O repositório é público: não publique notas, dados pessoais de estudantes, credenciais, gabaritos reservados ou mudanças-surpresa de requisitos.
+O material em Markdown é canônico; apresentações, PDFs e um eventual portal são derivados de versões aprovadas. A licença de redistribuição ainda deve ser escolhida pelo professor; a visibilidade pública não implica autorização ampla de reutilização.
