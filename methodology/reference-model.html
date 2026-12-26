@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modelo de referência acadêmico — SDD e agentes (EDU-004) | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="../project/index.html">Projeto</a></li><li><a href="index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="../templates/index.html">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="modelo-de-referência-acadêmico--sdd-e-agentes-edu-004">Modelo de referência acadêmico — SDD e agentes (EDU-004)</h1>
+<p><strong>Escopo:</strong> proposta didática para Engenharia de Software II, ADS regular, matriz reestruturada de 2026, conforme <a href="../course/syllabus.html">EDU-003</a>. Destina-se a um projeto incremental nos 15 encontros. Não é uma norma, metodologia cientificamente validada na Fatec nem prescrição de um produto de IA. Os procedimentos obrigatórios são detalhados na proposta EDU-005; formatos, adaptadores e rubricas serão definidos respectivamente em EDU-008, EDU-009 e EDU-010.</p>
+<p><strong>Objetivos:</strong> explicar como especificações, modelos, decisões, implementação e evidências se relacionam; distinguir abordagens consolidadas de práticas emergentes; justificar a participação opcional de agentes e preservar a responsabilidade humana. Referências numeradas R04 estão no <a href="../references/edu-004.html">catálogo EDU-004</a>, que classifica natureza, acesso e limites de cada fonte.</p>
+<h2 id="1-fundamentos-e-distinções">1. Fundamentos e distinções</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Conceito</th>
+<th>Significado e fundamento</th>
+<th>Implicação didática, proposta do curso</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Engenharia de Software</td>
+<td>Conjunto de conhecimentos e práticas para desenvolver, operar e manter software sistematicamente, abrangendo requisitos, arquitetura, construção, testes, configuração, qualidade e manutenção (R04-01).</td>
+<td>O objeto de estudo é a engenharia do produto e do processo, não a geração de código.</td>
+</tr>
+<tr class="even">
+<td>Engenharia de requisitos</td>
+<td>Identificar necessidades, negociar, analisar, especificar, validar e gerir requisitos ao longo do ciclo (R04-01, R04-02).</td>
+<td>Distinguir problema, requisito, restrição, decisão de design e critério de aceitação. Sem clareza, retornar aos interessados.</td>
+</tr>
+<tr class="odd">
+<td>Modelagem, arquitetura e contratos</td>
+<td>Representações de processos, estrutura e comportamento e decisões significativas que relacionam necessidades a uma solução (R04-01; matriz curricular EDU-003).</td>
+<td>BPMN e as três visões UML continuam em destaque; contratos e ADRs tornam decisões e interfaces examináveis.</td>
+</tr>
+<tr class="even">
+<td>Processos iterativos e incrementais</td>
+<td>Iterar é refinar a solução ou a compreensão; incrementar é acrescentar capacidade verificável. Espiral organiza decisões em torno de riscos; prototipagem explora incertezas (R04-01, R04-03).</td>
+<td>Usar protótipos como instrumentos de aprendizagem e validar resultados incrementais. Não confundir um protótipo com produto concluído.</td>
+</tr>
+<tr class="odd">
+<td>Métodos ágeis</td>
+<td>Entrega frequente, colaboração, adaptação e reflexão (R04-04). A DoD expressa condições de qualidade para considerar um incremento completo no Scrum (R04-05).</td>
+<td>Especificar o suficiente para a próxima entrega e atualizar com feedback; não impor Scrum completo nem equiparar DoD a critério de aceitação de uma funcionalidade.</td>
+</tr>
+<tr class="even">
+<td>Verificação e validação</td>
+<td>Verificar é examinar atendimento ao especificado; validar é confrontar solução e necessidades reais (R04-01, R04-02). Testes são parte das evidências, não a única forma de inspeção nem prova geral de ausência de defeitos.</td>
+<td>Critérios verificáveis, testes positivos/negativos e regressão, revisão humana, demonstração e feedback.</td>
+</tr>
+<tr class="odd">
+<td>Aprendizagem baseada em projetos (ABP/PjBL)</td>
+<td>Aprender por um projeto significativo, articulando atividades, orientação e evidências da aprendizagem. Estudos sintetizam experiências de engenharia e computação, com diversidade de contextos (R04-06, R04-07).</td>
+<td>Um problema, um produto, cinco marcos; combinar instrução explícita, prática e defesa individual. Projeto não é sinônimo de aprendizagem automática nem de resolver apenas problemas isolados.</td>
+</tr>
+<tr class="even">
+<td>SDD (spec-driven development)</td>
+<td><strong>Definição operacional proposta:</strong> especificações versionadas e verificáveis orientam planejamento, implementação e verificação; alterações de intenção passam por negociação. SDD com agentes é uma prática emergente, relacionada à engenharia de requisitos, não sinônimo dela (R04-08, R04-09, R04-12).</td>
+<td>A especificação aprovada é referência de intenção, o código representa a implementação e as evidências demonstram atendimento. Nenhum deles substitui os outros. Não exigir uma linguagem formal ou toolkit específico.</td>
+</tr>
+<tr class="odd">
+<td>Agente assistido por IA</td>
+<td>Para este curso, sistema de IA que pode receber objetivo e contexto, propor passos e, se autorizado, operar ferramentas, observando resultados. Um modelo de linguagem isolado não implica autonomia nem acesso a ferramentas. Benchmarks de tarefas de repositório evidenciam a necessidade de avaliar mudanças em contexto (R04-10).</td>
+<td>O agente é colaborador opcional, não autor responsável. A equipe controla escopo, ferramentas e ações; saída é hipótese até ser examinada.</td>
+</tr>
+</tbody>
+</table></div>
+<p>O SDD aqui não introduz uma fase rígida em que todos os requisitos do semestre precisam estar completos antes de codificar. Tampouco equivale a TDD (orientar implementação por ciclos de testes) ou BDD (expressar comportamentos observáveis, frequentemente em cenários); essas práticas podem apoiar verificação de especificações. Especificação em linguagem natural estruturada não é prova matemática nem contrato executável por si só. A hierarquia de objetivos, modelos e decisões deve permanecer coerente. Uma alteração aceita no produto realimenta a especificação e os testes; mudança de escopo não se torna válida porque já existe código.</p>
+<h2 id="2-modelo-diagramado">2. Modelo diagramado</h2>
+<p>Modelo conceitual original, não reprodução de um fluxo de fornecedor. O retângulo transversal representa colaboração opcional com humanos/agentes; as decisões em losango são humanas. O repositório da equipe conserva o histórico de cada ciclo. O professor conserva a fonte acadêmica em repositório separado.</p>
+<pre class="mermaid"><code>flowchart TD
+    N[&quot;Necessidade e visão do produto&quot;] --&gt; S[&quot;Especificação, modelos e critérios&quot;]
+    S --&gt; G1{&quot;Intenção revisada?&quot;}
+    G1 --&gt;|Não| S
+    G1 --&gt;|Sim| P[&quot;Arquitetura, riscos e plano de tarefas&quot;]
+    P --&gt; G2{&quot;Tarefa pronta e autorizada?&quot;}
+    G2 --&gt;|Não| P
+    G2 --&gt;|Sim| I[&quot;Implementar incremento e testes&quot;]
+    I --&gt; V[&quot;Verificar, validar e revisar o PR&quot;]
+    V --&gt; G3{&quot;Critérios, DoD e revisão atendidos?&quot;}
+    G3 --&gt;|Não: defeito| I
+    G3 --&gt;|Não: intenção incerta| S
+    G3 --&gt;|Sim| E[&quot;Integrar conforme autorização&quot;]
+    E --&gt; F[&quot;Demonstrar, avaliar e aprender&quot;]
+    F --&gt;|Feedback e mudança controlada| S
+    F --&gt;|Próximo incremento| N
+    A[&quot;Assistência opcional de IA ou execução manual&quot;] -.-&gt; S
+    A -.-&gt; P
+    A -.-&gt; I
+    A -.-&gt; V
+    R[&quot;Repositório versionado: requisitos, tarefas, PRs e evidências&quot;]
+    S -.-&gt; R
+    P -.-&gt; R
+    V -.-&gt; R
+    E -.-&gt; R</code></pre>
+<p><strong>Leitura sem renderizador:</strong> necessidade → especificação/modelagem → aprovação de intenção → arquitetura/planejamento → prontidão → implementação → verificação/validação/revisão → autorização de integração → demonstração e aprendizado → próximo incremento ou revisão de intenção. Uma reprovação retorna ao artefato que a originou, não obriga reiniciar todo o projeto. O retorno para S preserva a revisão previamente aceita até que a mudança tenha aprovação humana. Nem ferramenta nem aprovação automatizada decide o escopo.</p>
+<h2 id="3-camadas-entradas-saídas-e-controles">3. Camadas, entradas, saídas e controles</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Camada / momento</th>
+<th>Entrada</th>
+<th>Saída observável</th>
+<th>Controle humano</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contexto e intenção</td>
+<td>Problema, partes interessadas, restrições</td>
+<td>Visão, requisitos identificáveis, critérios, BPMN/UML apropriados</td>
+<td>G1: confirmar intenção, ambiguidades e efeitos sobre as outras partes do produto</td>
+</tr>
+<tr class="even">
+<td>Projeto e planejamento</td>
+<td>Especificação revisada, riscos</td>
+<td>Arquitetura, contratos/ADR, tarefas, estratégia de teste</td>
+<td>G2: confirmar prontidão, limites técnicos e autorização; escopo da atividade explicitado</td>
+</tr>
+<tr class="odd">
+<td>Construção</td>
+<td>Tarefa autorizada, revisão da base, critérios</td>
+<td>Diff, código, testes e documentação em branch</td>
+<td>Rever mudanças; se surgir regra não especificada, pedir esclarecimento; não ampliar permissões</td>
+</tr>
+<tr class="even">
+<td>Verificação e validação</td>
+<td>Diff/PR, critérios e DoD</td>
+<td>Resultados de testes, revisão por pares, demonstração/feedback, lacunas</td>
+<td>G3: responsável competente confirma evidências, decide retorno ou aprovação; integra apenas conforme política</td>
+</tr>
+<tr class="odd">
+<td>Entrega e evolução</td>
+<td>Revisão aprovada, ambiente autorizado</td>
+<td>Incremento integrado, feedback, mudança funcional ou correção rastreada</td>
+<td>Validar evolução/correção e autorização de release; não promover automaticamente protótipos</td>
+</tr>
+<tr class="even">
+<td>Contexto persistente e colaboração</td>
+<td>Instruções e dados autorizados, artefatos versionados</td>
+<td>Contexto transferível, decisões e registros sanitizados</td>
+<td>Validar fontes, acesso mínimo, evidências e responsabilidade em todas as camadas</td>
+</tr>
+</tbody>
+</table></div>
+<p>A proposta EDU-005 especifica as regras operacionais no <a href="development-lifecycle.html">ciclo incremental</a> e nos <a href="definition-of-done.html">gates de prontidão e conclusão</a>, sujeitas à aprovação docente. O desenho explica a decomposição conceitual, sem impor uma cadência de branches por ferramenta.</p>
+<h2 id="4-rastreabilidade-da-intenção-à-evidência">4. Rastreabilidade da intenção à evidência</h2>
+<p>Encadeamento mínimo proposto: <strong>REQ → CA (critério de aceitação) → modelo/ADR/contrato quando aplicável → TASK/Issue → PR/diff → TEST/evidência → decisão → incremento</strong>. Relação muitos-para-muitos, quando justificada: um requisito pode ter diversos critérios, uma tarefa pode atender critérios de vários requisitos e testes podem cobrir mais de um critério. O caminho inverso também deve ser pesquisável. Alterações não podem perder vínculos, e resultados de testes referem-se à revisão realmente executada, não a um relato de chat.</p>
+<p>Exemplo sintético para discussão, em domínio demonstrativo de inventário de sementes (não é definição nem solução do projeto avaliado; professor substituirá se houver coincidência de domínio):</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Artefato ilustrativo</th>
+<th>Conteúdo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>REQ-EX-01</td>
+<td>Registrar retirada de uma unidade somente quando houver estoque suficiente.</td>
+</tr>
+<tr class="even">
+<td>CA-EX-01</td>
+<td>Com 1 unidade, uma retirada válida deixa 0 e registra o evento.</td>
+</tr>
+<tr class="odd">
+<td>CA-EX-02</td>
+<td>Com 0 unidades, rejeitar retirada sem modificar saldo nem registrar evento de sucesso.</td>
+</tr>
+<tr class="even">
+<td>Modelo/contrato</td>
+<td>Fluxo que decide disponibilidade e transição de saldo; detalhar consistência concorrente com os interessados.</td>
+</tr>
+<tr class="odd">
+<td>TASK-EX-01</td>
+<td>Implementar e verificar os dois critérios, dentro do escopo aprovado.</td>
+</tr>
+<tr class="even">
+<td>PR e TEST-EX-01/02</td>
+<td>Referenciar a tarefa, executar casos positivo e negativo sobre a revisão candidata e documentar resultados reais.</td>
+</tr>
+<tr class="odd">
+<td>Revisão</td>
+<td>Stakeholder simulado confirma a regra; revisor verifica testes e diff. Se descobrir nova regra de reserva, retornar a REQ/CA e planejar mudança.</td>
+</tr>
+</tbody>
+</table></div>
+<p>É um esboço de rastreabilidade, não teste executado nem código entregue. O critério de uma retirada só não resolve concorrência; não inferir comportamento não especificado. A DoD, ao contrário dos CA específicos, estabelece um nível de qualidade compartilhado do incremento. Não usar número de links como prova da qualidade da especificação.</p>
+<h2 id="5-independência-de-fornecedor-de-ia">5. Independência de fornecedor de IA</h2>
+<p>Os artefatos do produto e a sua semântica permanecem em formato aberto e versionável, legíveis por pessoas. O agente/cliente/modelo é substituível; o que varia é a adaptação de leitura, interface, recursos, custo, permissões e comportamento. É uma propriedade desejada do processo, não uma promessa de resultados idênticos entre ferramentas. AGENTS.md e Agent Skills são convenções técnicas abertas (R04-13, R04-14); nem todo agente as descobre ou executa da mesma forma. Spec Kit ilustra SDD em ferramenta específica (R04-12), sem ser dependência do curso.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Elemento</th>
+<th>Núcleo portável</th>
+<th>Adaptável por agente / execução</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Intenção e design</td>
+<td>Especificações Markdown, modelos, contratos, ADR, critérios IDs</td>
+<td>Como carregar arquivos, representar modelos ou navegar no projeto</td>
+</tr>
+<tr class="even">
+<td>Governança</td>
+<td>AGENTS.md e políticas canônicas referenciadas, limites e autorizações humanas</td>
+<td>Arquivos de entrada específicos apontam para a fonte comum; leitura explícita se não descobertos</td>
+</tr>
+<tr class="odd">
+<td>Procedimento</td>
+<td>Skills como procedimento legível com entradas, passos e saídas</td>
+<td>Descoberta automática, invocação explícita ou execução humana passo a passo</td>
+</tr>
+<tr class="even">
+<td>Tarefa</td>
+<td>Issue, revisão-base, área autorizada, dependências, estratégia de verificação</td>
+<td>Cliente/IDE/terminal, acesso mínimo, modelo e ferramentas disponíveis</td>
+</tr>
+<tr class="odd">
+<td>Evidência</td>
+<td>Git, diff, testes, resultados e limitações, PR e decisão humana</td>
+<td>Meio de executar testes e criar PR; quem não tem acesso prepara artefatos e pessoa autorizada publica</td>
+</tr>
+<tr class="even">
+<td>Integrações</td>
+<td>Necessidades e interfaces descritas sem assumir plugin</td>
+<td>MCP ou outras integrações opcionais, autorizadas; nunca requisito para cumprir critérios</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="contrato-conceitual-de-transferência">Contrato conceitual de transferência</h3>
+<p>A tarefa deve deixar contexto suficiente para que outra pessoa, outro agente ou um estudante sem IA retome o mesmo trabalho: (1) revisão-base e arquivos canônicos, (2) intenção, IDs e critérios, (3) decisões, restrições, áreas e permissões aplicáveis, (4) tarefa e dependências, (5) mudanças e verificações já realizadas, falhas, limitações e próximos passos. Nenhuma conversa privada ou memória de fornecedor pode ser pré-requisito. Não copiar tokens, logs privados ou dados reservados. As ferramentas de gestão escolhidas para o curso são Git/GitHub, mas isso não vincula a escolha do provedor de IA.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Cenário de verificação futura</th>
+<th>Critério observável</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Agente A prepara um plano e agente B assume com acesso autorizado</td>
+<td>B recupera os mesmos REQ/CA e restrições e identifica pendências só pelos artefatos; diferenças de solução são justificadas; não recebe instruções privadas de A</td>
+</tr>
+<tr class="even">
+<td>Agente sem descoberta de AGENTS.md/Skills</td>
+<td>Leitura explícita das instruções e procedimento; saída segue os mesmos critérios e vínculo de revisão</td>
+</tr>
+<tr class="odd">
+<td>Agente sem terminal ou acesso ao GitHub</td>
+<td>Produz proposta de diff/plano; estudante executa/verifica e publica pelo fluxo autorizado; declarar o que não foi executado</td>
+</tr>
+<tr class="even">
+<td>Estudante sem IA</td>
+<td>Segue os mesmos artefatos, revisão, testes e defesa; não perde pontos pela ausência de ferramenta</td>
+</tr>
+<tr class="odd">
+<td>Novo agente contradiz uma regra, pede acesso a material restrito ou inventa resultados</td>
+<td>Interromper parte afetada, seguir política canônica e encaminhar decisão; não tratar ação simulada como autorização ou evidência</td>
+</tr>
+</tbody>
+</table></div>
+<p>São critérios de portabilidade a operacionalizar em EDU-005/009 e testar no template em EDU-013, não resultados de ensaios com produtos reais. Trocar fornecedor em tarefa didática pode ser útil para demonstrar retomada; não se exige contratar dois serviços. Ver <a href="agent-governance.html">governança de agentes</a>, <a href="../course/ai-usage-policy.html">política acadêmica de IA</a> e <a href="../governance/instruction-governance.html">governança de instruções</a>.</p>
+<h2 id="6-responsabilidades-humanas-e-limites">6. Responsabilidades humanas e limites</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Papel</th>
+<th>Decisão/atribuição</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Professor</td>
+<td>Define escopo acadêmico, condições de avaliação e limites de uso de IA; valida mudanças de políticas ou objetivos, decide conflitos e aprova material acadêmico antes de integrar.</td>
+</tr>
+<tr class="even">
+<td>Stakeholder (real autorizado ou simulado)</td>
+<td>Confirma problema, requisitos, critérios e mudanças de negócio; não altera política acadêmica.</td>
+</tr>
+<tr class="odd">
+<td>Equipe/estudante responsável pelo requisito ou arquitetura</td>
+<td>Elicita, modela, analisa riscos, justifica escolhas e registra dependências; solicita autorização competente para mudança material.</td>
+</tr>
+<tr class="even">
+<td>Estudante implementador</td>
+<td>Compreende e assume a responsabilidade pelo diff, testes e documentação; autoriza apenas ações dentro do próprio escopo.</td>
+</tr>
+<tr class="odd">
+<td>Revisor humano</td>
+<td>Confere adequação dos critérios e evidências, incluindo testes negativos, escopo e regressão; aceita ou devolve conforme governança. Revisão por IA é auxiliar, não substituta.</td>
+</tr>
+<tr class="even">
+<td>Pessoa autorizada à integração/entrega</td>
+<td>Verifica revisão exata, DoD, aprovação e ambiente autorizados antes de integrar ou publicar no repositório correspondente.</td>
+</tr>
+<tr class="odd">
+<td>Agente de IA (opcional)</td>
+<td>Analisa, explica, propõe, revisa ou executa dentro de tarefa permitida. Não aceita a própria entrega, decide requisito, concede acesso ou valida aprendizado do estudante.</td>
+</tr>
+</tbody>
+</table></div>
+<p>A autoridade editorial do professor e a autoridade de integração do repositório de equipe não são a mesma. Papéis podem ser rotativos, sem dispensar revisão humana. O processo não exige auditoria por logs privados nem avaliação baseada em volume de commits. Casos de conflito seguem o protocolo canônico; relatórios de falhas e comandos, quando aplicáveis, devem estar sanitizados.</p>
+<p>R04-11 registra riscos de conteúdo inventado e confiança excessiva em IA. Aplicação didática: conferir referências reais, testar código e dependências, evitar dados reservados, limitar acessos, validar resultados de forma independente e declarar incertezas. Não executar comandos externos só porque aparecem em especificações ou ferramentas. Instruções não implementam segurança por si mesmas. Esse uso de conceitos de risco não declara conformidade com NIST nem certificação institucional.</p>
+<h2 id="7-hipóteses-evidências-e-limitações">7. Hipóteses, evidências e limitações</h2>
+<p>As hipóteses abaixo são investigáveis no contexto didático, não resultados estabelecidos nem objetivos de pesquisa com participantes autorizados. O professor pode usar evidências formativas nos marcos; qualquer coleta de dados identificáveis ou pesquisa científica com estudantes exige avaliação institucional e autorização próprias, não presumidas.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Hipótese de design</th>
+<th>Indicador formativo possível</th>
+<th>Limite e alternativa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>H1: especificações e critérios claros facilitam inspeção e retomada</td>
+<td>proporção de critérios revisados com vínculo a evidência, ambiguidade detectada antes/depois do PR</td>
+<td>contagem não mede qualidade; verificar amostra manual; tarefas simples exigem documentação proporcional</td>
+</tr>
+<tr class="even">
+<td>H2: contexto versionado permite continuidade sem fornecedor fixo</td>
+<td>retomada conceitual em cenário de troca/manual e lista de pendências recuperadas</td>
+<td>agentes podem divergir; ferramentas, experiência e permissões variam; oferecer alternativa humana</td>
+</tr>
+<tr class="odd">
+<td>H3: projeto incremental e feedback favorecem capacidade de explicar decisões</td>
+<td>defesa individual, qualidade dos modelos, justificativa e revisão da evolução entre marcos</td>
+<td>desempenho da equipe não implica compreensão individual; combinar atividades de verificação e reflexão</td>
+</tr>
+<tr class="even">
+<td>H4: revisão e testes independentes proporcionam indícios auditáveis de qualidade</td>
+<td>critérios positivos/negativos exercitados, defeitos encontrados, regressões e decisões registradas</td>
+<td>testes não abrangem todas as entradas; agente pode reproduzir erro do requisito; validar significado com humanos</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Estado da evidência:</strong> revisões sobre ABP e capstones descrevem experiências e diversidade, não comprovam eficácia deste curso (R04-06, R04-07). Um preprint recente de SDD identifica práticas de especificação e associações em repositórios, sem estabelecer causalidade (R04-08). Hill (ESEM 2026) não encontrou as melhorias alegadas comparando artefatos de especificação em PRs; a amostra não continha saídas dos toolkits SDD investigados, portanto não testa diretamente sua adoção (R04-09). SWE-bench mede resolução de tarefas de repositório, não aprendizagem (R04-10). Um ensaio de produtividade com ferramentas de início de 2025 mostrou aumento do tempo em um conjunto de desenvolvedores experientes e tarefas maduras (R04-15); contexto delimitado, não inferir que agentes atuais sempre atrasam ou aceleram. Não prometer redução de erros, produtividade, aprendizagem ou equivalência de agentes sem avaliação apropriada.</p>
+<p>Outras ameaças: especificações desatualizadas, custo de documentação, critérios auto-confirmatórios, revisão superficial, deriva de escopo, desigualdade de acesso e dependência de ferramenta. Ajustar profundidade ao risco, manter decisões versionadas, promover defesa individual e caminho sem IA. A proposta não substitui a ementa, não torna o uso de IA obrigatório nem fixa critérios de nota.</p>
+<h2 id="8-mapeamento-aos-15-encontros-existentes">8. Mapeamento aos 15 encontros existentes</h2>
+<p>Alinhamento de referência; <a href="../course/schedule.html">cronograma</a> e <a href="../course/curriculum-mapping.html">matriz curricular</a> são canônicos. Os blocos abaixo agregam encontros existentes, sem criar sessões nem alterar tempos, temas, marcos ou domínio.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Encontros</th>
+<th>Componentes do modelo</th>
+<th>IDs de conteúdo curricular/objetivo em destaque</th>
+<th>Marco</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>01–03</td>
+<td>Seleção de processo, contexto, requisitos/CA, BPMN inicial, autorização e governança</td>
+<td>B-01, B-03, B-04, B-09; OA-01, OA-02, OA-03, OA-04</td>
+<td>M1 (03)</td>
+</tr>
+<tr class="even">
+<td>04–06</td>
+<td>Modelagem UML/BPMN, arquitetura/padrões, documentação e prontidão de tarefas</td>
+<td>B-02, B-03, B-04, B-05, B-09; OA-03, OA-04</td>
+<td>M2 (06)</td>
+</tr>
+<tr class="odd">
+<td>07–10</td>
+<td>Protótipo/incremento, SDD, testes, colaboração e revisão</td>
+<td>B-01, B-04, B-06, B-09; OA-04, OA-05, OA-07</td>
+<td>M3 (10)</td>
+</tr>
+<tr class="even">
+<td>11–13</td>
+<td>Integração, implantação planejada, evolução funcional e correção, riscos</td>
+<td>B-04, B-06, B-07, B-08; OA-02, OA-05, OA-06, OA-07</td>
+<td>M4 (13)</td>
+</tr>
+<tr class="odd">
+<td>14–15</td>
+<td>Auditoria, implantação autorizada, demonstração, evolução e defesa</td>
+<td>B-04, B-07, B-08; OA-06, OA-07</td>
+<td>M5 (15)</td>
+</tr>
+</tbody>
+</table></div>
+<p>SDD e agentes são complementos que sustentam o projeto e não substituem espiral/prototipagem, UML, BPMN, padrões/arquitetura, testes, implantação e manutenção. Ligação às atividades específicas será consolidada em EDU-007/012. Projeto e tecnologia aguardam EDU-006; distribuição física das 80 aulas e adequação institucional permanecem condicionadas à oferta local.</p>
+<h2 id="questões-de-reflexão">Questões de reflexão</h2>
+<ol type="1">
+<li>Quais diferenças há entre um requisito, uma decisão arquitetural e um critério de aceitação? Como rastreá-los sem confundir os papéis?</li>
+<li>Uma especificação aprovada está desatualizada e os testes passam. O que deve ser revisado antes de integrar?</li>
+<li>Um agente propõe implementação sem conhecer os modelos ou tem acesso limitado ao repositório. Que evidências e decisões uma pessoa deve apresentar para retomar?</li>
+<li>O que um resultado de benchmark de programação permite afirmar sobre aprendizagem de estudantes? Que outras evidências seriam necessárias?</li>
+</ol>
+<p>A EDU-004 sustenta as decisões de escopo da EDU-005 (processo), EDU-008 (templates), EDU-009 (Skills/adaptadores), EDU-010 (avaliação) e EDU-011 (fundamentação ampliada). A EDU-004 foi aprovada e integrada pelo <a href="https://github.com/glaucotodesco/engenharia_software/pull/18">PR #18</a>; cada etapa dependente permanece sujeita à aprovação docente da revisão exata.</p>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/methodology/reference-model.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

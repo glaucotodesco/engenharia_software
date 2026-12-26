@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemplo integrado de preenchimento — inventário de sementes (EDU-008) | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="../project/index.html">Projeto</a></li><li><a href="../methodology/index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="../templates/index.html">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="exemplo-integrado-de-preenchimento--inventário-de-sementes-edu-008">Exemplo integrado de preenchimento — inventário de sementes (EDU-008)</h1>
+<p><strong>EXCLUSIVAMENTE SINTÉTICO E ILUSTRATIVO.</strong> Este exemplo não é o sistema de reservas avaliado nem uma solução de software. Nenhuma Issue/PR, ambiente, SHA, decisão humana, aprovação, teste ou execução de produto existe neste cenário. Os IDs numéricos da faixa 900 são locais ao exemplo; B0, S1, H1 e H2 são revisões <strong>simbólicas, não SHAs</strong>. Referências de Issue/PR estão pendentes; nunca criar links falsos. Os trechos abaixo mostram como preencher campos essenciais e se conectar; não são artefatos aprovados nem gabarito. Em trabalho real substituir símbolos por links/SHAs e registrar resultados efetivos.</p>
+<h2 id="1-visão-equipe-e-intenção">1. Visão, equipe e intenção</h2>
+<p><strong>VISION-901 — <a href="../templates/product-vision.html">visão</a>:</strong> um inventário fictício de sementes deseja saber se uma retirada unitária foi aceita e manter saldo consistente. Stakeholder simulado: responsável pelo estoque. Objetivo observável: uma retirada válida diminui saldo uma vez, e uma inválida não muda saldo. Escopo: retirada unitária; não escopo: vendas, reposição, integrações e concorrência distribuída (a delimitação é deste exemplo, não do projeto real). Hipótese: evento de sucesso deve ser consultável; decisão a confirmar. Fonte: cenário sintético, revisão simbólica S1, validação G1 pendente.</p>
+<p><strong><a href="../templates/team-agreement.html">Acordo de equipe</a>:</strong> papéis fictícios A (requisitos), B (arquitetura), C (implementação), D (qualidade/revisão independente). Integrador: D somente se autorização real e não coautoria. Rotação no próximo intervalo; acesso autorizado ainda não existe. Repositório, Issue, instruções, main inicial B0 e decisão de bootstrap são campos pendentes; fluxo não permite trabalhar direto na main após bootstrap.</p>
+<p><strong>SPEC-901 @S1 — <a href="../templates/specification.html">especificação</a>:</strong> referência VISION-901; intenção proposta, sem G1 real.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>REQ</th>
+<th>Tipo</th>
+<th>Fonte</th>
+<th>Resultado e limite</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>REQ-901</td>
+<td>RF</td>
+<td>VISION-901</td>
+<td>Aceitar retirada unitária somente com saldo suficiente, registrar evento no sucesso.</td>
+</tr>
+<tr class="even">
+<td>REQ-902</td>
+<td>RNF de integridade</td>
+<td>VISION-901</td>
+<td>Em execução sequencial isolada de duas retiradas com saldo inicial 1, saldo jamais negativo e exatamente um evento de sucesso; condição e medida sintéticas.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>AC</th>
+<th>REQ</th>
+<th>Condição / ação</th>
+<th>Resultado esperado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AC-901</td>
+<td>REQ-901</td>
+<td>saldo 1, retirar uma unidade</td>
+<td>aceita, saldo 0, evento +1</td>
+</tr>
+<tr class="even">
+<td>AC-902</td>
+<td>REQ-901</td>
+<td>saldo 0, retirar uma unidade</td>
+<td>recusada, saldo 0, evento +0</td>
+</tr>
+<tr class="odd">
+<td>AC-903</td>
+<td>REQ-902</td>
+<td>saldo 1, duas retiradas sequenciais</td>
+<td>uma aceita e uma recusada, saldo 0, evento total +1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Histórico: S1 inicial; decisões pendentes: como consultar o evento e o ambiente de teste. G1 pendente, PR documental e main sem integração; não autorizar implementação. Em caso real confirmar critérios com stakeholder antes de construir.</p>
+<h2 id="2-modelo-arquitetura-decisão-e-contrato">2. Modelo, arquitetura, decisão e contrato</h2>
+<ul>
+<li><strong>MODEL-901 — <a href="../templates/model.html">modelo</a>:</strong> BPMN conceitual proposto para discutir o caminho de retirada/recusa; elementos hipotéticos "pedido", "decisão de disponibilidade" e "resultado" ligados a REQ-901, AC-901/902. Visões UML estrutural, comportamental e interação seriam modelos distintos; representação e inspeção reais pendentes. Este trecho textual não é diagrama BPMN/UML concluído.</li>
+<li><strong>ARCH-901 — <a href="../templates/architecture.html">arquitetura</a>:</strong> questão de design: onde reside a regra de integridade? Comparar responsabilidade de uma operação única com validações fragmentadas. Requisitos REQ-901/902, modelo MODEL-901, CTR-901 e ADR-901. Ambiente, representação e viabilidade pendentes.</li>
+<li><strong>ADR-901 — <a href="../templates/adr.html">decisão</a>:</strong> opção A concentrar regra numa operação de domínio (facilita inspeção, exige interface coerente); opção B distribuir checagens (possível reaproveitamento, risco de divergência). Proposta A para discutir, não aceita; justificativa é consistência com AC-902/903, testes TEST-902/903 planejados. Consequência e aprovação/PR documental pendentes.</li>
+<li><strong>CTR-901 — <a href="../templates/contract.html">contrato</a>:</strong> operação conceitual de retirada; entrada: solicitação unitária e contexto de saldo sintético; saída de sucesso ou recusa conforme AC-901/902, sem efeito indevido na recusa. Compatibilidade, autorização, representação de mensagens e verificação pendentes. Não define tecnologia ou API.</li>
+</ul>
+<h2 id="3-tarefa-prontidão-testes-e-matriz">3. Tarefa, prontidão, testes e matriz</h2>
+<p><strong>TASK-901 — <a href="../templates/task.html">tarefa</a>:</strong> intenção S1 ainda não aprovada; responsável fictício C, revisor D; base simbólica B0; Issue pendente; escopo AC-901/902/903, não escopo venda/integrações. Dependências MODEL-901, ARCH-901, ADR-901, CTR-901 e decisão G1; estratégia de teste abaixo. Estado <strong>BACKLOG</strong>, G2 pendente. Plano: confirmar intenção/contrato, planejar revisão, executar tarefa quando G2 válida, inspecionar testes e PR. Não há branch autorizada, commit ou PR real.</p>
+<p><strong><a href="../templates/test-case.html">Casos e execuções</a></strong> (planejados; nível de teste a decidir conforme design):</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>TEST</th>
+<th>AC</th>
+<th>Procedimento manual planejado com dados sintéticos</th>
+<th>Esperado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>TEST-901</td>
+<td>AC-901</td>
+<td>iniciar saldo 1 isolado; solicitar retirada; inspecionar saldo e evento</td>
+<td>aceita, 0, +1</td>
+</tr>
+<tr class="even">
+<td>TEST-902</td>
+<td>AC-902</td>
+<td>iniciar saldo 0 isolado; solicitar retirada; inspecionar estado</td>
+<td>recusada, 0, +0</td>
+</tr>
+<tr class="odd">
+<td>TEST-903</td>
+<td>AC-903</td>
+<td>iniciar saldo 1, fazer duas solicitações sequenciais e inspecionar ambas e estado</td>
+<td>uma aceita, saldo 0, +1 total</td>
+</tr>
+</tbody>
+</table></div>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>TEST / RUN</th>
+<th>SHA testado</th>
+<th>Ambiente/procedimento efetivo</th>
+<th>Executor/data</th>
+<th>Observado</th>
+<th>Estado</th>
+<th>Evidência</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>TEST-901 / —</td>
+<td>—</td>
+<td>não executado</td>
+<td>—</td>
+<td>não observado</td>
+<td>NAO_EXECUTADO</td>
+<td>pendente</td>
+</tr>
+<tr class="even">
+<td>TEST-902 / —</td>
+<td>—</td>
+<td>não executado</td>
+<td>—</td>
+<td>não observado</td>
+<td>NAO_EXECUTADO</td>
+<td>pendente</td>
+</tr>
+<tr class="odd">
+<td>TEST-903 / —</td>
+<td>—</td>
+<td>não executado</td>
+<td>—</td>
+<td>não observado</td>
+<td>NAO_EXECUTADO</td>
+<td>pendente</td>
+</tr>
+</tbody>
+</table></div>
+<p>RUN-901 é apenas identificador <strong>ilustrativo de eventual execução futura de TEST-901</strong>, não execução registrada. Não há evidência de sucesso do produto, e os demais RUN só existiriam em execução real.</p>
+<p><strong><a href="../templates/traceability.html">Matriz</a>:</strong></p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Fonte</th>
+<th>SPEC/REQ</th>
+<th>AC</th>
+<th>MODEL/ARCH/ADR/CTR</th>
+<th>TASK/Issue</th>
+<th>PR/SHA</th>
+<th>TEST</th>
+<th>Estado</th>
+<th>INC/decisão</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>VISION-901</td>
+<td>SPEC-901@S1 / REQ-901</td>
+<td>AC-901</td>
+<td>MODEL-901/ARCH-901/ADR-901/CTR-901</td>
+<td>TASK-901 / pendente</td>
+<td>pendente</td>
+<td>TEST-901</td>
+<td>NAO_EXECUTADO</td>
+<td>INC-901 planejado/G1 pendente</td>
+</tr>
+<tr class="even">
+<td>VISION-901</td>
+<td>SPEC-901@S1 / REQ-901</td>
+<td>AC-902</td>
+<td>MODEL-901/ARCH-901/ADR-901/CTR-901</td>
+<td>TASK-901 / pendente</td>
+<td>pendente</td>
+<td>TEST-902</td>
+<td>NAO_EXECUTADO</td>
+<td>INC-901 planejado/G1 pendente</td>
+</tr>
+<tr class="odd">
+<td>VISION-901</td>
+<td>SPEC-901@S1 / REQ-902</td>
+<td>AC-903</td>
+<td>MODEL-901/ARCH-901/ADR-901/CTR-901</td>
+<td>TASK-901 / pendente</td>
+<td>pendente</td>
+<td>TEST-903</td>
+<td>NAO_EXECUTADO</td>
+<td>INC-901 planejado/G1 pendente</td>
+</tr>
+</tbody>
+</table></div>
+<p>Busca inversa: TEST-902 → AC-902 → REQ-901 @S1 → TASK-901 → VISION-901. Pode-se recuperar o que está planejado e o que falta; <strong>não</strong> é possível recuperar PR ou execução porque ainda não existem. Qualidade registra lacunas e não declara requisito validado.</p>
+<h2 id="4-pr-transferência-e-evolução">4. PR, transferência e evolução</h2>
+<p><strong><a href="../templates/pull-request.html">Pull Request de equipe</a>:</strong> rascunho de descrição para TASK-901, referência à intenção S1. Head H1 hipotético e base B0 hipotética; números/links reais e diff pendentes. Revisor D fictício não coautor, evidências da tabela acima, G3 NÃO aprovado, merge e pós-merge pendentes. Se, num cenário futuro, H1 aprovado fosse alterado para H2, aprovação anterior não valeria. Não encerrar Issue ou marcar CONCLUIDA.</p>
+<p><strong><a href="../templates/handoff.html">Transferência</a>:</strong> de C para B, contexto: B0, S1, TASK-901/BACKLOG, AC-901/902/903, decisões de MODEL-901/ARCH-901/ADR-901/CTR-901, TEST-901/902/903 não executados, ausência de G1/G2, sem alterações ou PR real, próximo passo confirmar intenção e ambiente. B (ou pessoa sem IA) identifica que não está autorizado a implementar. A ressalva persistiria mesmo se um agente declarasse que "passou".</p>
+<p><strong>CHG-901 — <a href="../templates/change-request.html">mudança</a>:</strong> num cenário futuro hipotético com S1 já aprovada, stakeholder propõe registrar motivo de retirada; antes não estava no escopo. Impacto: SPEC-901, REQ-901/AC-901, MODEL-901/CTR-901, ADR-901 e testes; alternativa não mudar. Nova intenção só após decisão humana G1 e PR documental, novo AC e TEST planejados em nova revisão; TASK afetada revalida G2. Estado proposta, sem execução, sem definir novos IDs até decisão.</p>
+<p><strong>BUG-901 — <a href="../templates/bug-report.html">defeito</a>:</strong> cenário independente hipotético em que tentativa de retirada com saldo zero registra evento indevido, esperado AC-902. Resultado narrado é <strong>hipótese</strong>, não observado em software; reprodução TEST-902 ainda não executada. Se confirmado, manter intenção S1, abrir correção, evidenciar antes/depois e regressão TEST-901/902/903; se mudar intenção, usar CHG. Issue e correção pendentes.</p>
+<p><strong>EXC-901 — <a href="../templates/exception.html">exceção</a>:</strong> hipótese de pessoa/agente sem acesso Git. TASK-901 depende de prontidão e acesso; não compartilhar credenciais. Preparar proposta local autorizada e pedir ação de pessoa com acesso, ou trabalhar manualmente. Autoridade, prazo e evidência de retomada pendentes. Não iniciar código nem remover gate.</p>
+<h2 id="5-risco-entrega-marco-auditoria-e-retrospectiva">5. Risco, entrega, marco, auditoria e retrospectiva</h2>
+<ul>
+<li><strong>RISK-901 — <a href="../templates/risk-register.html">registro de risco</a>:</strong> duplicidade de evento em recusa; AC-902/903; impacto alto para integridade, probabilidade desconhecida sem implementação. Resposta: planejar TEST-902/903, atribuir D para revisão; evidência pendente e risco aberto.</li>
+<li><strong>INC-901 — <a href="../templates/release.html">entrega</a>:</strong> candidato futuro; CAP não existe neste domínio fictício; REQ-901/902 a verificar. Setup, autorização de ambiente, pipeline, versão, passos de reversão, resultados e decisão ainda pendentes. Não há release nem ensaio; não promover versão.</li>
+<li><strong><a href="../templates/milestone.html">Marco</a>:</strong> simulação de acompanhamento, não M1–M5 do projeto avaliado. Critério de exemplo: intenção e contexto revisados. Evidência VISION-901/SPEC-901 ainda proposta, decisão G1 pendente. Estado pendente; decisão docente não registrada. Em aplicação real, usar IDs e critérios canônicos M#-##, Issue e SHA reais.</li>
+<li><strong>AUD-901 — <a href="../templates/audit.html">auditoria</a>:</strong> inspeção didática do texto: há vínculos planejados, mas não há G1, G2, PR, SHA ou execução. Achado AUD-901-01: falta base aprovada e evidência de teste, impacto impeditivo para entrega; ação confirmar intenção e autorizar tarefa, executar e registrar testes. Revalidação pendente. Não audita software real.</li>
+<li><strong>RET-901 — <a href="../templates/retrospective.html">retrospectiva</a>:</strong> reflexão sobre o preenchimento: matriz facilita localizar o critério, mas resultado ainda não verificado. Ação: obter G1 e registrar condições/resultado de TEST-902 quando TASK-901 autorizada, responsável fictício A/D; evidência futura e limite. Não afirmar produtividade ou aprendizagem validada.</li>
+<li><strong><a href="../templates/lesson.html">Roteiro editorial</a>:</strong> uso ilustrativo no encontro 08 já previsto no cronograma, B-06/OA-05, 2 sala + 3 laboratório. Objetivos: derivar casos de AC e interpretar resultado. Demonstração de outro domínio: esta matriz sintética; laboratório real mantém projeto aprovado, sem reproduzir solução de sementes como trabalho avaliado. Não criar encontro adicional, rubrica ou gabarito.</li>
+</ul>
+<h2 id="6-verificação-do-exemplo">6. Verificação do exemplo</h2>
+<p>Este conjunto <strong>não passa G1/G2/G3</strong>: não contém aprovações reais, revisão integrada nem resultados de execução. Serve para verificar preenchimento e relações, inclusive como uma pessoa identifica lacunas sem chat privado. Ver <a href="../templates/index.html">catálogo</a>, <a href="../methodology/definition-of-done.html">gates</a> e <a href="incremental-workflow.html">exemplo narrativo EDU-005</a>. Teste de mesa das referências e campos não substitui teste de produto, auditoria técnica ou análise docente.</p>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/examples/template-pack.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

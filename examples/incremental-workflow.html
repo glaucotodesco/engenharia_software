@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exemplo didático — execução incremental e rastreabilidade (EDU-005) | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="../project/index.html">Projeto</a></li><li><a href="../methodology/index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="../templates/index.html">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="exemplo-didático--execução-incremental-e-rastreabilidade-edu-005">Exemplo didático — execução incremental e rastreabilidade (EDU-005)</h1>
+<p><strong>SIMULAÇÃO:</strong> inventário fictício de sementes, extensão do exemplo da EDU-004. Não é o projeto avaliado, código de solução, teste executado em software nem histórico de um repositório real. Todos os identificadores EX, números de Issues/PR hipotéticos, revisões simbólicas, pessoas e resultados deste exemplo são ilustrativos. Substituir o domínio se coincidir com o projeto aprovado. Em um trabalho real, usar links e SHAs reais, evidências observadas e decisões humanas identificáveis.</p>
+<h2 id="1-intenção-e-prontidão">1. Intenção e prontidão</h2>
+<p>Visão: registrar retiradas unitárias para acompanhar o saldo. Stakeholder simulado confirma o escopo; reserva, concorrência, persistência distribuída e interface ficam fora <strong>deste exemplo</strong> (não assumidas como dispensáveis no produto real).</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Artefato</th>
+<th>Conteúdo na revisão simbólica S1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SPEC-EX-01/S1</td>
+<td>Retirada de uma unidade; saldo inicial não negativo; registrar evento somente no sucesso</td>
+</tr>
+<tr class="even">
+<td>REQ-EX-01</td>
+<td>Autorizar retirada somente se houver ao menos 1 unidade</td>
+</tr>
+<tr class="odd">
+<td>AC-EX-01 (CA-EX-01 no modelo EDU-004)</td>
+<td>Dado saldo 1, quando retirada válida, então saldo 0 e exatamente 1 evento de sucesso</td>
+</tr>
+<tr class="even">
+<td>AC-EX-02 (CA-EX-02 no modelo EDU-004)</td>
+<td>Dado saldo 0, quando retirada solicitada, então rejeitar, manter saldo 0 e nenhum novo evento de sucesso</td>
+</tr>
+<tr class="odd">
+<td>MODEL-EX-01</td>
+<td>Fluxo textual: verificar disponibilidade → autorizar e registrar a retirada, ou rejeitar sem mutação; modelo BPMN/UML real depende da atividade</td>
+</tr>
+<tr class="even">
+<td>TASK-EX-01 / Issue fictícia #101</td>
+<td>Resultado: atender os dois AC; base simbólica B1; arquivos da operação e testes autorizados; sem ampliar escopo</td>
+</tr>
+</tbody>
+</table></div>
+<p>G1: responsável por requisitos R e stakeholder S confirmam S1 no PR documental fictício #100; revisor Q examina modelos e critérios, integrador autorizado confirma o merge documental na revisão B1. G2: planejador P verifica dependências, riscos, casos positivo/negativo, tarefa e revisão; implementador I aceita responsabilidade; Q (não coautor) é revisor. A autorização de implementação depende da disponibilidade da intenção integrada em B1. Issue #101 passa de BACKLOG a PRONTA.</p>
+<h2 id="2-construção-testes-e-integração">2. Construção, testes e integração</h2>
+<p>I começa branch fictícia <code>task-ex-01/retirada</code> a partir de B1; altera somente a operação e testes; commit referencia Issue #101. Abre PR fictício #201 (head H1; base B1) com referência à tarefa, critérios, diff, teste e declaração de assistência (ou execução manual). Estados: EM_EXECUCAO → EM_REVISAO. O seguinte quadro representa <strong>resultados hipotéticos</strong>, não execução.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Caso</th>
+<th>Vínculo</th>
+<th>Condição e resultado esperado</th>
+<th>Observação simulada em H1</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>TEST-EX-01</td>
+<td>AC-EX-01</td>
+<td>saldo=1; retirar; saldo=0, evento +1</td>
+<td>SIMULADO: coincide</td>
+</tr>
+<tr class="even">
+<td>TEST-EX-02</td>
+<td>AC-EX-02</td>
+<td>saldo=0; retirar; rejeição, saldo=0, evento +0</td>
+<td>SIMULADO: coincide</td>
+</tr>
+<tr class="odd">
+<td>TEST-EX-03</td>
+<td>AC-EX-01/02</td>
+<td>saldo=1; duas solicitações sequenciais: sucesso seguido de rejeição, saldo=0, evento total +1</td>
+<td>SIMULADO: coincide; não verifica concorrência</td>
+</tr>
+</tbody>
+</table></div>
+<p>Procedimento real esperado: preparar fixture sintética isolada, registrar estado inicial, executar comando de teste definido no projeto (aqui não se presume stack), inspecionar decisão, saldo e contagem de eventos; registrar saída/ambiente/revisão, inclusive falhas. Q compara critérios com teste/diff e verifica DoD; S confere significado do resultado. Se todas as condições reais satisfizessem G3, Q registraria aprovação de H1 e B1 e integrador autorizado faria merge pelo PR, formando revisão integrada simbólica M1A. A Issue permanece INTEGRADA enquanto a equipe verifica a main, reexecuta os casos exigidos, confere matriz e registra demonstração. Somente com verificações satisfatórias: CONCLUIDA e INC-EX-01. INC-EX-01 não é um marco acadêmico M1–M5.</p>
+<h3 id="visão-da-matriz-de-rastreabilidade-após-a-conclusão-hipotética">Visão da matriz de rastreabilidade após a conclusão hipotética</h3>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>REQ</th>
+<th>AC</th>
+<th>Modelo</th>
+<th>TASK / Issue</th>
+<th>PR / revisão</th>
+<th>TEST</th>
+<th>Decisão / incremento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>REQ-EX-01 @S1</td>
+<td>AC-EX-01</td>
+<td>MODEL-EX-01 @S1</td>
+<td>TASK-EX-01 / #101</td>
+<td>#201 H1 → M1A</td>
+<td>TEST-EX-01, TEST-EX-03</td>
+<td>SIMULADO G3 + conferência pós-merge; INC-EX-01</td>
+</tr>
+<tr class="even">
+<td>REQ-EX-01 @S1</td>
+<td>AC-EX-02</td>
+<td>MODEL-EX-01 @S1</td>
+<td>TASK-EX-01 / #101</td>
+<td>#201 H1 → M1A</td>
+<td>TEST-EX-02, TEST-EX-03</td>
+<td>SIMULADO G3 + conferência pós-merge; INC-EX-01</td>
+</tr>
+</tbody>
+</table></div>
+<p>Busca inversa: TEST-EX-02 → AC-EX-02 → REQ-EX-01 @S1 → TASK-EX-01 → #201 H1/M1A. TEST-EX-03 cobre mais de um AC. Em produção acadêmica, substituir cada vínculo simbólico por caminho/link ou ID resolvível, com referência à revisão de cada artefato; preservar histórico.</p>
+<h2 id="3-evolução-correção-e-troca-de-executor">3. Evolução, correção e troca de executor</h2>
+<p><strong>CHG-EX-01 (evolução):</strong> stakeholder pede que retirada informe motivo não vazio. A regra não existia em S1; não implementá-la dentro de #101 por interpretação unilateral. Abrir Issue fictícia #102, analisar impacto (contrato, modelo, fluxo, validação, testes, interfaces e documentação); registrar prioridade e decisão competente. Após G1, SPEC-EX-01/S2 acrescenta REQ-EX-02 e AC-EX-03: dado saldo 1 e motivo ausente/vazio, rejeitar sem alterar saldo nem registrar evento de sucesso. Revisar condições de AC-EX-01/02 para entradas com motivo válido, preservando IDs/versão, links históricos a S1 e teste de regressão. Aprovado o PR documental, TASK-EX-02/#103 passa por G2 em nova base; TEST-EX-04 (motivo vazio) e TEST-EX-01/02/03 revisados verificam S2. G3 e pós-merge próprios geram INC-EX-02; feedback não substitui autorização.</p>
+<p><strong>BUG-EX-01 (correção):</strong> após integrar uma revisão, observa-se evento de sucesso indevido em tentativa com saldo zero (violação de AC-EX-02, não regra nova). Registrar reprodução, versão integrada, resultado esperado/observado, impacto e Issue fictícia #104. Se verificação pós-merge da tarefa ainda estiver pendente, manter tarefa BLOQUEADA/aberta, vinculada ao BUG. Se concluída anteriormente, abrir BUG com vínculo ao incremento; corrigir em outra branch, G2, regressão e G3, verificar nova main e resolver impedimento. Não alterar o critério para aceitar o resultado incorreto.</p>
+<p><strong>Retomada A → B → sem IA:</strong> antes da construção, pessoa I pode usar agente A para analisar tarefa e depois outro agente B, ou nenhum. O pacote de transferência é: revisão B1, SPEC-EX-01/S1, REQ/AC e modelo acima, TASK-EX-01/#101, escopo/não escopo, regras e permissões, branch/HEAD, arquivos alterados, testes efetuados (ou não executados), impedimentos e próximo passo. B ou a pessoa recupera contexto pelos artefatos e verifica validade da base e testes; não depende do chat de A. Se B não tem terminal/GitHub, prepara proposta; a pessoa autorizada verifica, executa e publica. Em todos os caminhos R, Q e integrador mantêm autoridade e a mesma DoD; nenhuma IA é necessária.</p>
+<h2 id="4-mesa-de-decisão-para-discussão">4. Mesa de decisão para discussão</h2>
+<p>Em cada cenário isolado, assumir os outros pré-requisitos satisfeitos quando pertinentes. Resultados abaixo são expectativas do procedimento, não auditoria de permissões nem testes de produto.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Cenário</th>
+<th>Decisão esperada</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Intenção ambígua ou G1 ausente</td>
+<td>Não autorizar tarefa de código; voltar à intenção</td>
+</tr>
+<tr class="even">
+<td>G2 pendente</td>
+<td>Não iniciar implementação</td>
+</tr>
+<tr class="odd">
+<td>Revisor é coautor do PR</td>
+<td>Não autorizar merge; buscar revisor independente</td>
+</tr>
+<tr class="even">
+<td>Teste exigido falha ou não foi executado</td>
+<td>Não autorizar merge; corrigir/reverificar</td>
+</tr>
+<tr class="odd">
+<td>H1 aprovado, novo commit H2</td>
+<td>Aprovação H1 perde validade; revisar H2 e repetir checks aplicáveis</td>
+</tr>
+<tr class="even">
+<td>Base mudou depois da revisão</td>
+<td>Analisar impacto e revalidar antes da integração</td>
+</tr>
+<tr class="odd">
+<td>G3 satisfeito, merge ainda não executado</td>
+<td>Não concluir Issue</td>
+</tr>
+<tr class="even">
+<td>Merge ocorreu, conferência pós-merge falhou</td>
+<td>BLOQUEADA, correção/reversão autorizada e nova verificação</td>
+</tr>
+<tr class="odd">
+<td>Nova regra sem CHG e G1 revisado</td>
+<td>Retorno ao BACKLOG/intenção; não ampliar o diff</td>
+</tr>
+<tr class="even">
+<td>Agente indisponível, estudante executa com mesmos artefatos e gates</td>
+<td>Caminho manual válido; resultado elegível à conclusão quando pós-merge satisfeito</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ver <a href="../methodology/development-lifecycle.html">ciclo</a>, <a href="../methodology/definition-of-done.html">gates</a>, <a href="../methodology/collaboration-workflow.html">colaboração</a>, <a href="../methodology/change-management.html">mudanças</a> e <a href="../methodology/agent-governance.html">agentes</a>. Pergunta formativa: quais informações faltariam se outro estudante recebesse somente o PR? Como recuperar a intenção e distinguir defeito de mudança?</p>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/examples/incremental-workflow.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPEC-[nnn] — [título] | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="../project/index.html">Projeto</a></li><li><a href="../methodology/index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="index.html">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="spec-nnn--título">SPEC-[nnn] — [título]</h1>
+<blockquote>
+<p>Modelo preenchível. Substitua os campos entre colchetes; use referências à revisão canônica da disciplina e ao repositório da equipe. Não marque como realizado o que foi apenas planejado. Consulte o <a href="index.html">guia de templates</a> e os <a href="../methodology/definition-of-done.html">gates EDU-005</a>. Não inclua dados reservados.</p>
+</blockquote>
+<ul>
+<li>ID: <code>SPEC-[nnn]</code></li>
+<li>Revisão/commit: [SHA, versão ou pendente até integração]</li>
+<li>Issue/TASK associada: [link real]</li>
+<li>Responsável humano: [papel/identificador autorizado]</li>
+<li>Visão e origem: [VISION, CAP, stakeholder, revisão]</li>
+<li>Revisão anterior: [referência ou inicial]</li>
+<li>Estado da intenção: [proposta / G1 pendente / G1 aprovado / substituída]</li>
+</ul>
+<h2 id="intenção-fronteira-e-hipóteses">Intenção, fronteira e hipóteses</h2>
+<p>[Comportamento desejado, objetivos, escopo/não escopo, restrições, perguntas e decisões pendentes. Separe regra confirmada de hipótese. Não descrever tecnologia como requisito sem justificativa.]</p>
+<h2 id="requisitos">Requisitos</h2>
+<p>Uma linha por requisito estável. Para não funcional, definir métrica, limiar, condição e modo de medir.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Tipo</th>
+<th>Necessidade/resultado</th>
+<th>Origem/CAP</th>
+<th>Prioridade</th>
+<th>Regra, restrição ou métrica</th>
+<th>Dependências</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>REQ-[nnn]</td>
+<td>[RF/RNF]</td>
+<td>[verbo + resultado verificável]</td>
+<td>[fonte/revisão]</td>
+<td>[prioridade]</td>
+<td>[regra ou condição mensurável]</td>
+<td>[IDs/nenhuma]</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="critérios-de-aceitação-ac">Critérios de aceitação (AC)</h2>
+<p>Uma linha por condição verificável. Cobrir caminho positivo, negativo e limites pertinentes; indicar não aplicável com justificativa revisada. CA, no modelo acadêmico, é o mesmo conceito que AC.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>REQ</th>
+<th>Condição inicial / dados sintéticos</th>
+<th>Ação</th>
+<th>Resultado esperado observável</th>
+<th>Tipo / limite</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>AC-[nnn]</td>
+<td>REQ-[nnn]</td>
+<td>[precondições]</td>
+<td>[ação]</td>
+<td>[estado/resposta/medida esperada]</td>
+<td>[positivo/negativo/limite/RNF]</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="modelos-contratos-e-riscos">Modelos, contratos e riscos</h2>
+<ul>
+<li>[MODEL/ARCH/ADR/CTR pertinentes, links e revisão; justificativa se não aplicável.]</li>
+<li>[Ambiguidade, impacto, autoridade e resolução; bloquear parte dependente.]</li>
+</ul>
+<h2 id="histórico-de-intenção-e-g1">Histórico de intenção e G1</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Revisão</th>
+<th>Motivo / CHG se aplicável</th>
+<th>REQ/AC alterados, substituídos ou preservados</th>
+<th>Decisão e referência</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>[revisão]</td>
+<td>[origem]</td>
+<td>[IDs e história; não reciclar]</td>
+<td>[referência ou pendente]</td>
+</tr>
+</tbody>
+</table></div>
+<ul class="task-list">
+<li><label><input type="checkbox" />REQ/AC têm fonte, intenção verificável e vínculos; RNF mensuráveis quando pertinentes.</label></li>
+<li><label><input type="checkbox" />Modelos pertinentes e decisões coerentes; ambiguidades bloqueantes resolvidas ou fora do escopo.</label></li>
+</ul>
+<ul>
+<li>G1: [decisor humano competente, decisão, data, revisão exata e link; pendente se não aprovada].</li>
+<li>Integração documental: [PR/SHA main ou pendente]. Código dependente só com intenção integrada e G2 válida.</li>
+<li>Relacionar tarefas/testes na <a href="traceability.html">matriz</a> quando planejados, sem inventar execução.</li>
+</ul>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/templates/specification.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

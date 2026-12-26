@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manutenção dos adaptadores de agentes (EDU-002) | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="../project/index.html">Projeto</a></li><li><a href="../methodology/index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="../templates/index.html">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="manutenção-dos-adaptadores-de-agentes-edu-002">Manutenção dos adaptadores de agentes (EDU-002)</h1>
+<p>O documento <a href="../AGENTS.html">AGENTS.md</a> é a entrada canônica, e os demais arquivos têm apenas a função de orientar sua leitura. Nenhuma regra editorial, acadêmica ou de autonomia é copiada para adaptadores. Políticas de domínio são mantidas no caminho indicado pela <a href="content-architecture.html">arquitetura de conteúdo</a>.</p>
+<h2 id="inventário">Inventário</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Agente</th>
+<th>Arquivo do repositório</th>
+<th>Uso pretendido</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Codex</td>
+<td><a href="../AGENTS.html">AGENTS.md</a></td>
+<td>Entrada canônica</td>
+</tr>
+<tr class="even">
+<td>Claude Code</td>
+<td><a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/CLAUDE.md">CLAUDE.md</a></td>
+<td>Adaptador de encaminhamento</td>
+</tr>
+<tr class="odd">
+<td>Gemini CLI</td>
+<td><a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/GEMINI.md">GEMINI.md</a></td>
+<td>Adaptador de encaminhamento</td>
+</tr>
+<tr class="even">
+<td>GitHub Copilot</td>
+<td><a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/.github/copilot-instructions.md">copilot-instructions.md</a></td>
+<td>Adaptador de encaminhamento</td>
+</tr>
+<tr class="odd">
+<td>Cursor</td>
+<td><a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/.cursor/rules/course-governance.mdc">course-governance.mdc</a></td>
+<td>Adaptador de encaminhamento com metadados de regra</td>
+</tr>
+<tr class="even">
+<td>Outros / uso manual</td>
+<td>AGENTS.md</td>
+<td>Leitura explícita no contexto da tarefa</td>
+</tr>
+</tbody>
+</table></div>
+<p>Os caminhos de integração são convenções adotadas no repositório. Descoberta automática, interpretação, disponibilidade de Skills e consumo de referências variam por versão e ambiente; não se afirma que cada fornecedor carregue os arquivos automaticamente. O agente deve abrir AGENTS.md e referências explicitamente se precisar, antes de editar. Em caso de incompatibilidade, registrar a limitação e utilizar o procedimento de leitura manual; se nem isso for possível, não executar a tarefa autonomamente.</p>
+<h2 id="atualizar-instruções">Atualizar instruções</h2>
+<ol type="1">
+<li>Abrir Issue que descreva a mudança, motivação e impacto. Ler a fonte canônica e políticas; não alterar adaptadores para contornar restrições.</li>
+<li>Modificar AGENTS.md ou o documento canônico de domínio em branch própria. Se incluir nova integração, propor mudança do inventário e do gerador; não criar regras paralelas.</li>
+<li>Na raiz do repositório, com Python 3.10+ e sem dependências externas, executar:</li>
+</ol>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/agent_adapters.py <span class="at">--write</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/agent_adapters.py <span class="at">--check</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> unittest discover <span class="at">-s</span> tests <span class="at">-p</span> <span class="st">&#39;test_agent_adapters.py&#39;</span> <span class="at">-v</span></span></code></pre></div>
+<p><code>--write</code> é intencional e regrava exclusivamente os quatro caminhos de adaptador previstos pelo gerador; não modifica AGENTS.md. <code>--check</code> é somente leitura e retorna código de saída diferente de zero se a entrada canônica estiver ausente/vazia, ou se algum adaptador estiver ausente, ilegível ou divergir do conteúdo esperado. Uma mudança apenas na política canônica não precisa alterar o texto do adaptador: é o ponteiro que deve permanecer canônico. Os quatro caminhos usam UTF-8 e LF, com atributos Git específicos em <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/.gitattributes">.gitattributes</a>, para reduzir divergências de checkout entre sistemas. 4. Revisar o diff e registrar comandos, resultados e limitações no PR; checar links e privacidade. Em caso de alteração de convenção por fornecedor, conferir documentação oficial aplicável, incorporar a referência e atualizar gerador, testes e adaptador conjuntamente. 5. Obter aprovação docente da versão exata e integrar conforme <a href="../CONTRIBUTING.html">CONTRIBUTING.md</a>.</p>
+<h2 id="o-que-a-verificação-prova-e-o-que-não-prova">O que a verificação prova (e o que não prova)</h2>
+<p>O <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/tools/agent_adapters.py">gerador/validador</a> garante igualdade textual exata, inventário explícito e referência uniforme a AGENTS.md. Os <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/tests/test_agent_adapters.py">testes</a> exercitam caso positivo, divergência, ausência, proteção da fonte e sincronização. É uma verificação local, não um controle obrigatório do GitHub. Não prova descoberta automática por fornecedor, execução de Skills nem obediência a instruções; esses comportamentos exigem experimentos no ambiente real, registrados sem material reservado. Automação de CI e integrações de agentes ficam para etapas posteriores.</p>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/governance/adapter-maintenance.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Governança de agentes — base consolidada (EDU-002) | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="../project/index.html">Projeto</a></li><li><a href="index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="../templates/index.html">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="governança-de-agentes--base-consolidada-edu-002">Governança de agentes — base consolidada (EDU-002)</h1>
+<p>A metodologia é independente de agente e modelo. Instruções persistentes orientam o comportamento; não são barreiras de segurança. A validação depende de testes, revisão humana, permissões e controles do repositório.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Elemento</th>
+<th>Responsabilidade</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Especificação</td>
+<td>Requisitos e critérios verificáveis</td>
+</tr>
+<tr class="even">
+<td>Instruções canônicas</td>
+<td>Contexto permanente, restrições e procedimento</td>
+</tr>
+<tr class="odd">
+<td>Skill ou procedimento</td>
+<td>Fluxo operacional portável</td>
+</tr>
+<tr class="even">
+<td>Contexto de tarefa</td>
+<td>Issue, requisitos, contratos, dependências, arquivos relevantes</td>
+</tr>
+<tr class="odd">
+<td>Controles externos</td>
+<td>Permissões, revisão, validações de CI e política de integração</td>
+</tr>
+</tbody>
+</table></div>
+<p>Os agentes podem ajudar a escrever especificações, propor planos, implementar e revisar. Mudanças de requisito, arquitetura, política de segurança, avaliação ou entrega são decisões humanas. A equipe deve restringir escopo e acesso, revisar comandos/integrações e evitar acesso a dados reservados. MCP ou outro mecanismo de integração pode ser usado se autorizado, mas não é obrigatório.</p>
+<p>Se um agente não reconhecer um arquivo automaticamente, instruí-lo a ler diretamente as políticas e Skills. Uma troca de agente deve exigir apenas o contexto versionado necessário e permitido, mais as permissões autorizadas para o novo ambiente; documentar falhas de portabilidade e procedimento alternativo.</p>
+<h2 id="responsabilidades-de-execução">Responsabilidades de execução</h2>
+<p>Esta base orienta o <a href="development-lifecycle.html">processo obrigatório EDU-005</a> após aprovação docente; preserve as autoridades e gates do processo. A <a href="../course/ai-usage-policy.html">política de uso de IA</a> é canônica para uso acadêmico; <a href="../governance/instruction-governance.html">governança de instruções</a> define precedência, conflitos e limites. Instruções a agentes neste repositório partem de <a href="../AGENTS.html">AGENTS.md</a>; o procedimento para seus adaptadores está em <a href="../governance/adapter-maintenance.html">manutenção de adaptadores</a>.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Nível de autonomia proposto</th>
+<th>Exemplos</th>
+<th>Condição</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Assistência e proposta</td>
+<td>Especificar, planejar, analisar alternativas</td>
+<td>Decisões relevantes aguardam revisão humana</td>
+</tr>
+<tr class="even">
+<td>Execução dentro do escopo</td>
+<td>Implementar tarefa aprovada, gerar testes, abrir PR, revisar</td>
+<td>Escopo, permissões e critérios verificados; resultados sujeitos a revisão</td>
+</tr>
+<tr class="odd">
+<td>Decisão ou ação reservada</td>
+<td>Alterar requisito, arquitetura, política, permissões, integração ou publicação</td>
+<td>Autorização explícita conforme governança; não delegada ao agente</td>
+</tr>
+<tr class="even">
+<td>Proibida</td>
+<td>Expor material reservado, burlar controles, inventar evidências</td>
+<td>Bloquear e registrar de forma sanitizada</td>
+</tr>
+</tbody>
+</table></div>
+<p>A equipe mantém contexto de tarefa e evidências versionados. O validador dos adaptadores EDU-002 não verifica aderência comportamental de um agente, autorização de ações ou segurança da execução.</p>
+<h2 id="protocolo-operacional-de-tarefa-retomada-e-opção-manual-edu-005">Protocolo operacional de tarefa, retomada e opção manual (EDU-005)</h2>
+<p>A <a href="definition-of-done.html">DoR</a> e o estado da Issue antecedem a execução por humano ou agente. A equipe não coloca ferramenta como autoridade de workflow. A pessoa responsável prepara e confere os seguintes elementos antes de iniciar ou transferir uma tarefa:</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Passo</th>
+<th>Ação humana e contexto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Identificar escopo</td>
+<td>Repositório, revisão-base/branch, Issue/TASK, SPEC/REQ/AC aprovados, decisões G1/G2, áreas autorizadas e não escopo.</td>
+</tr>
+<tr class="even">
+<td>2. Fornecer instruções</td>
+<td>Ler AGENTS.md ou instruções canônicas e políticas referenciadas; identificar Skills/procedimentos pertinentes e seus limites. Adaptadores de fornecedor apenas apontam à fonte comum. Se não houver descoberta, leitura explícita ou execução humana.</td>
+</tr>
+<tr class="odd">
+<td>3. Confirmar entendimento e plano</td>
+<td>Solicitar ao agente resumo de objetivo, limites, dúvidas, passos e verificações e comparar à Issue. Pessoa sem IA faz a mesma leitura e revisa seu plano. Se informação divergir, bloquear e solicitar decisão.</td>
+</tr>
+<tr class="even">
+<td>4. Executar com limites</td>
+<td>Somente permissões e ferramentas autorizadas para a tarefa; inspecionar comandos e efeitos; não dar credenciais ou dados reservados. Sem terminal/Git, produzir proposta ou diff e permitir que humano autorizado execute/registre.</td>
+</tr>
+<tr class="odd">
+<td>5. Verificar e entregar</td>
+<td>Revisar diff, executar os testes/inspeções e registrar evidências reais, participação humana/uso de IA e limitações. Abrir PR com evidências, solicitar revisão humana independente, seguir G3 e verificação pós-merge.</td>
+</tr>
+<tr class="even">
+<td>6. Transferir</td>
+<td>Registrar revisão e estado atual, arquivos, mudanças, decisões, pendências, TEST/AC, saídas sanitizadas e próximo passo na Issue/PR. Pessoa/agente receptor recupera o contexto e confirma autorização e prontidão novamente antes de agir.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Não exigir prompt de um fornecedor, chat privado, memória persistente comercial, cadastro em serviço de IA ou assinatura paga. O procedimento também funciona quando toda a execução é manual; evidências e avaliação não são reduzidas nem atribuídas à ferramenta. As saídas produzidas por agente são propostas até revisão, não prova de teste, aceitação ou competência. Se houver falta de permissão, contradição de contexto ou indisponibilidade, seguir <a href="change-management.html">exceções</a>. Não transferir logs integrais e não delegar ao agente a decisão de merge/release.</p>
+<p>As práticas de interoperabilidade da EDU-004 são conceituais e seus cenários serão ensaiados com adaptadores/Skills e template em EDU-009/013; esta etapa não altera adaptadores, comandos de fornecedor ou instruções do repositório acadêmico.</p>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/methodology/agent-governance.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

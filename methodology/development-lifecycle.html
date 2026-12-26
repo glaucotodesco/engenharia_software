@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Processo de desenvolvimento obrigatório — ciclo incremental (EDU-005) | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="../project/index.html">Projeto</a></li><li><a href="index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="../templates/index.html">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="processo-de-desenvolvimento-obrigatório--ciclo-incremental-edu-005">Processo de desenvolvimento obrigatório — ciclo incremental (EDU-005)</h1>
+<p><strong>Escopo:</strong> repositórios dos projetos das equipes de Engenharia de Software II, após aprovação docente desta revisão. O repositório da disciplina continua sujeito a <a href="../CONTRIBUTING.html">CONTRIBUTING.md</a> e à governança editorial; uma Issue EDU não é uma tarefa do produto dos estudantes. A base conceitual aprovada é o <a href="reference-model.html">modelo EDU-004</a>, com fontes R04 no <a href="../references/edu-004.html">catálogo</a>.</p>
+<h2 id="1-acordos-de-operação">1. Acordos de operação</h2>
+<ul>
+<li>Um produto por equipe ao longo dos 15 encontros. Evoluir em incrementos verificáveis; especificar o suficiente para o incremento, não todo o semestre antecipadamente. O professor define problema, condições acadêmicas e decisões reservadas; o <a href="../project/brief.html">enunciado</a> e as <a href="../project/feasibility.html">condições de execução</a> são propostos na EDU-006, preservando o controle docente e decisões técnicas das equipes dentro dos limites aprovados.</li>
+<li>A revisão aprovada da main de cada repositório de equipe é fonte de verdade do produto: documentação de intenção e decisões, código e evidências relacionadas. Issue/PR registram proposta, execução e aprovação; chat de IA não substitui nenhum desses registros.</li>
+<li>Adotar Git/GitHub como meio comum de colaboração. IA é opcional; agente/modelo/IDE, integração e ferramentas auxiliares são substituíveis. O <a href="agent-governance.html">protocolo de agentes</a> e a opção manual usam os mesmos requisitos, gates e evidências.</li>
+<li>Nenhuma entrega de implementação sem intenção revisada, tarefa autorizada, teste/inspeção, revisão humana independente e integração permitida. O nível de detalhe é proporcional à complexidade e ao risco. Não usar integração frequente como justificativa para contornar controles.</li>
+<li>As regras obrigatórias são as deste processo após aprovação, não normas oficiais da Fatec, certificação, política de notas ou exigência de um fornecedor de IA. Validação do PPC local, calendário físico e avaliação continuam antes da aplicação à turma.</li>
+</ul>
+<h2 id="2-preparação-do-repositório-da-equipe">2. Preparação do repositório da equipe</h2>
+<p>Antes de executar tarefas do produto, equipe e professor/monitor autorizado conferem: repositório próprio com main e README, acesso individual autorizado (não compartilhar contas), revisão inicial identificada, instruções canônicas para agentes ou equivalente via AGENTS.md, backlog inicial, responsáveis e revisor independente, política de dados e ambiente de testes autorizado. Registrar na primeira Issue de organização o link da revisão da disciplina e o acordo de trabalho, inclusive método de revisão, merge, rotação e comandos de setup/teste quando conhecidos. Não armazenar dados reservados.</p>
+<p>O bootstrap mínimo de um repositório ainda inexistente ou uso de template autorizado é exceção à criação prévia do PR, apenas para inicialização registrada pelo responsável autorizado; a seguir, <strong>toda alteração da main passa por PR</strong>, inclusive documentos. Não criar repositórios de equipe, configurações de proteção ou automações neste EDU. Requisitos de template/enforcement e alternativas se o plano GitHub não suportar regras serão detalhados na EDU-013; a regra procedimental vale independentemente da configuração técnica.</p>
+<h2 id="3-papéis-rotativos">3. Papéis rotativos</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Papel humano</th>
+<th>Responsabilidade</th>
+<th>Limites/entregas</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pessoa responsável por requisitos</td>
+<td>Elicitar e negociar com stakeholder, manter SPEC/REQ/AC e rastreabilidade</td>
+<td>Confirma interpretação com stakeholder; não decide mudança acadêmica ou material unilateralmente</td>
+</tr>
+<tr class="even">
+<td>Pessoa responsável por arquitetura e planejamento</td>
+<td>Modelos BPMN/UML, contratos, ADR, análise de risco, dependências, decomposição</td>
+<td>Justifica decisões e valida viabilidade; encaminha mudanças materiais à autoridade competente</td>
+</tr>
+<tr class="odd">
+<td>Pessoa responsável por implementação</td>
+<td>Trabalhar em TASK autorizado, código/modelos, testes e documentação, PR</td>
+<td>Não aprova o próprio PR; explica todos os resultados, inclusive contribuição de IA</td>
+</tr>
+<tr class="even">
+<td>Pessoa responsável por qualidade e integração</td>
+<td>Revisar evidências, criticidade, testes negativos/regressão, rastreabilidade e DoD; integrar se autorizada</td>
+<td>Revisor humano distinto de autor/coautor do trabalho analisado; se também autor, outro revisor competente é necessário</td>
+</tr>
+<tr class="odd">
+<td>Stakeholder autorizado (real ou simulado pelo professor)</td>
+<td>Confirmar necessidade, regras de negócio e critérios de sucesso, ratificar mudança de intenção</td>
+<td>Não define política acadêmica</td>
+</tr>
+<tr class="even">
+<td>Professor</td>
+<td>Aprovar condições acadêmicas, exceções, mudança material de escopo/arquitetura/políticas, calendário, avaliação e materiais da disciplina</td>
+<td>Não precisa aprovar cada PR ordinário das equipes se delegou autorização em escopo; autoridade de integração no produto deve ser identificada</td>
+</tr>
+</tbody>
+</table></div>
+<p>A cada intervalo entre os <a href="../project/milestones.html">marcos M1–M5</a>, registrar a distribuição e a rotação de funções na Issue de marco (antes do primeiro intervalo, na organização inicial); pode haver mais rotações, preservando transferências. Nas equipes menores, acumular papéis é permitido, mas nunca eliminar revisão independente; se todos contribuíram para o PR e não houver revisor elegível, solicitar professor/monitor ou revisão cruzada autorizada. Nas maiores, distribuir tarefas e manter responsável humano por cada uma. Registre responsabilidades e evidências nos repositórios autorizados das equipes, não nomes/avaliações individuais no repositório público da disciplina. Agentes não são papéis de autoridade.</p>
+<h2 id="4-fluxo-de-cada-incremento">4. Fluxo de cada incremento</h2>
+<p>Os gates G1–G3 mantêm a semântica do modelo acadêmico. Uma mesma versão de intenção pode sustentar várias tarefas; um novo incremento não exige reescrever especificação inalterada. Cada etapa registra resultado e versão. Consulte os <a href="definition-of-done.html">checklists de prontidão e conclusão</a>, o <a href="collaboration-workflow.html">fluxo GitHub e evidências</a> e <a href="change-management.html">gestão de mudanças e exceções</a>.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Etapa</th>
+<th>Entrada mínima</th>
+<th>Trabalho e saída verificável</th>
+<th>Responsável por conduzir</th>
+<th>Controle e retorno</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Concepção</td>
+<td>Problema, contexto, feedback anterior</td>
+<td>Visão, stakeholders, escopo e não escopo, hipóteses e objetivo do incremento</td>
+<td>Requisitos</td>
+<td>Validar com stakeholder; registrar riscos/questões em Issue</td>
+</tr>
+<tr class="even">
+<td>2. Especificação e modelagem</td>
+<td>Visão, hipóteses, regras e modelos existentes</td>
+<td>SPEC versionada, REQ funcionais/não funcionais, AC verificáveis, modelos pertinentes, dúvidas resolvidas ou delimitadas</td>
+<td>Requisitos com arquitetura</td>
+<td>G1 — intenção revisada/autorizada; se houver ambiguidade material, retornar 1/2</td>
+</tr>
+<tr class="odd">
+<td>3. Projeto e planejamento</td>
+<td>Intenção G1 válida, versão de referência, restrições</td>
+<td>Modelos/contratos/ADR quando aplicáveis, riscos e decisões, plano, TASK/Issue com responsáveis, dependências e estratégia de teste</td>
+<td>Arquitetura e planejamento</td>
+<td>G2 — DoR e autorização da tarefa; se não pronta, retornar 2/3</td>
+</tr>
+<tr class="even">
+<td>4. Construção</td>
+<td>TASK pronta, revisão-base registrada, permissão</td>
+<td>Branch isolada, commits rastreáveis, código/modelos pertinentes, testes, documentação e evidências preliminares</td>
+<td>Implementação</td>
+<td>Manter escopo; desvio de intenção retorna a 2/G1, falha de prontidão a 3/G2; protótipos exploratórios identificados e não integrados como produto sem os gates</td>
+</tr>
+<tr class="odd">
+<td>5. Verificação, validação e PR</td>
+<td>Diff candidato, SPEC/AC, plano, critérios de DoD</td>
+<td>Testes executados e resultados por revisão, testes positivos/negativos, regressão/integração proporcionais, revisão humana, validação de significado e documento atualizado</td>
+<td>Qualidade e revisor independente</td>
+<td>G3 — aceitação, DoD pré-merge e aprovação da revisão exata. Defeito retorna a 4, intenção incerta a 2, planejamento impraticável a 3</td>
+</tr>
+<tr class="even">
+<td>6. Integração e evolução</td>
+<td>PR aprovado, checks aplicáveis, autorização, base compatível</td>
+<td>Merge, confirmação da main e verificação pós-merge, registro de evidências, avanço do incremento, demonstração e feedback</td>
+<td>Integrador autorizado e equipe</td>
+<td>Conclusão somente após DoD pós-merge; se falha, bloquear conclusão, abrir correção/reversão autorizada e revalidar. Feedback inicia novo ciclo</td>
+</tr>
+</tbody>
+</table></div>
+<p>G1 e G2 podem ser registrados numa única revisão documental, desde que aprovadores, decisões e critérios sejam identificados de forma independente e a autorização de implementação só produza efeito após a integração aprovada dos artefatos. Antes de iniciar implementação, intenção e decisões necessárias devem estar versionadas na main da equipe, aprovadas por PR documental; não misturar alteração silenciosa da intenção com correção de código. Um PR <strong>só de documentação/organização</strong> também tem Issue, objetivo, critérios verificáveis, revisão e aprovação G3, mas não exige código/testes funcionais inexistentes: validar consistência, links, modelos, escopo, privacidade e rastreabilidade aplicáveis. O bootstrap e as primeiras tarefas de descoberta/modelagem têm DoR adaptada ao tipo documental, sem dependência circular de uma SPEC ainda a produzir: registrar visão/objetivo/critério documental e aprovar o resultado antes de autorizar desenvolvimento do produto. Tarefas independentes e seguras podem continuar enquanto outra está bloqueada.</p>
+<h2 id="5-estados-das-tarefas">5. Estados das tarefas</h2>
+<p>A Issue é o registro operacional. Os estados abaixo podem ser representados por label, campo de Project ou texto explícito; manter um só estado vigente e preservar histórico em comentários/revisões. A verificação de processo não depende de serviço pago nem de board específico.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Estado</th>
+<th>Condição de entrada</th>
+<th>Transição normal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>BACKLOG</td>
+<td>Tarefa/necessidade identificada, ainda não autorizada</td>
+<td>PRONTA após G2 (G1 precedente, quando aplicável)</td>
+</tr>
+<tr class="even">
+<td>PRONTA</td>
+<td>DoR satisfeita, responsável e revisão aprovados</td>
+<td>EM_EXECUCAO ao iniciar branch; BACKLOG se contexto perder validade</td>
+</tr>
+<tr class="odd">
+<td>EM_EXECUCAO</td>
+<td>Trabalho autorizado em branch</td>
+<td>EM_REVISAO ao abrir PR com DoD pré-revisão; BACKLOG se retorna à prontidão</td>
+</tr>
+<tr class="even">
+<td>EM_REVISAO</td>
+<td>PR e evidências candidatos</td>
+<td>INTEGRADA após G3 e merge autorizado; EM_EXECUCAO para correções; BACKLOG para nova intenção/planejamento</td>
+</tr>
+<tr class="odd">
+<td>INTEGRADA</td>
+<td>Merge registrado, main ainda em conferência</td>
+<td>CONCLUIDA se DoD pós-merge; BLOQUEADA se falha/pendência</td>
+</tr>
+<tr class="even">
+<td>CONCLUIDA</td>
+<td>Todas as condições de conclusão pós-merge atendidas e Issue encerrada</td>
+<td>Nova Issue para mudança posterior; reabrir se encerramento indevido for constatado</td>
+</tr>
+<tr class="odd">
+<td>BLOQUEADA</td>
+<td>Impedimento documentado, responsável, autoridade e estado anterior</td>
+<td>Retomar em estado válido após resolução e revalidação; nunca pular gate</td>
+</tr>
+<tr class="even">
+<td>CANCELADA</td>
+<td>Decisão humana justificada de não executar/abandonar</td>
+<td>Sem entrega, preservar histórico e vínculos (não registrar como CONCLUIDA)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Uma tarefa não se torna concluída porque há commit, PR aberto, status verde ou declaração do agente. Não marcar prontidão ou aprovação retroativamente. O responsável atualiza o estado e registra transições, impedimentos, replanejamento e referências. Avanços que exigem gate devem ter evidência identificada, mesmo se o GitHub não bloquear tecnicamente.</p>
+<h2 id="6-artefatos-e-rastreabilidade">6. Artefatos e rastreabilidade</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Artefato</th>
+<th>Identificador/registro</th>
+<th>Conteúdo essencial</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Visão e escopo</td>
+<td>documento versionado e Issue</td>
+<td>problema, stakeholders, metas, limites, hipóteses e aprovação</td>
+</tr>
+<tr class="even">
+<td>Especificação</td>
+<td>SPEC-nnn com revisão/commit e REQ-nnn</td>
+<td>requisitos verificáveis, fonte e prioridade; AC-nnn com condição, ação e resultado observável, incluídos não funcionais mensuráveis quando pertinentes</td>
+</tr>
+<tr class="odd">
+<td>Modelos e design</td>
+<td>modelo nomeado/versionado, ADR-nnn quando decisão significativa</td>
+<td>BPMN, UML nas visões pertinentes, arquitetura, dependências, justificativas de padrões, contratos e risco</td>
+</tr>
+<tr class="even">
+<td>Plano e tarefa</td>
+<td>TASK-nnn e número/link real da Issue</td>
+<td>resultado, escopo/não escopo, responsável, dependências, critérios, impacto, casos de teste, revisão-base e aprovação G2</td>
+</tr>
+<tr class="odd">
+<td>Testes e evidências</td>
+<td>TEST-nnn, execução/documento identificado</td>
+<td>condição, dados sintéticos, resultado esperado/observado, ambiente, revisão testada, comando ou procedimento, status e limitações</td>
+</tr>
+<tr class="even">
+<td>Alterações</td>
+<td>CHG-nnn para mudança de intenção; BUG-nnn para defeito; Issue</td>
+<td>motivo, análise de impacto, revisão da intenção, decisão e vínculos a tarefas/testes</td>
+</tr>
+<tr class="odd">
+<td>Integração</td>
+<td>PR com número real, SHA candidato e SHA integrado</td>
+<td>diff, responsáveis, links, G3, checks, aprovação, merge e verificação da main</td>
+</tr>
+<tr class="even">
+<td>Incremento</td>
+<td>INC-nnn ou referência de versão/commit, relato de marco</td>
+<td>resultado observável, requisitos satisfeitos, pendências, demonstração e feedback</td>
+</tr>
+</tbody>
+</table></div>
+<p>Usar IDs estáveis no repositório da equipe, sem reciclar números; não confundir TASK-001 com o número de Issue #1. AC (acceptance criterion) é o prefixo dos <a href="../templates/index.html">templates existentes</a> para o mesmo conceito denominado CA no modelo acadêmico. Não criar dois IDs para o mesmo critério. Vincular REQ → AC → modelos/ADR/contratos quando pertinentes → TASK/Issue → PR/commits → TEST/evidência → decisão e incremento; permitir muitos-para-muitos e busca inversa. Referenciar caminhos/versões, não copiar requisitos para múltiplas fontes divergentes. Formatos e diretórios definitivos: EDU-008/013; até lá os <a href="../templates/index.html">templates existentes</a> podem servir de base, incluindo <a href="../templates/specification.html">especificação</a>, <a href="../templates/task.html">tarefa</a>, <a href="../templates/product-vision.html">visão</a> e <a href="../templates/traceability.html">rastreabilidade</a>.</p>
+<h2 id="7-aplicação-nos-marcos-e-15-encontros">7. Aplicação nos marcos e 15 encontros</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Encontros existentes</th>
+<th>Ênfase no ciclo</th>
+<th>Evidência de marco (sem criar entregas avaliativas adicionais)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>01–03</td>
+<td>Organização, concepção, contexto do processo, G1 e BPMN inicial</td>
+<td>M1 (03): visão, escopo, governança e requisitos verificáveis</td>
+</tr>
+<tr class="even">
+<td>04–06</td>
+<td>BPMN/UML, arquitetura/contratos, planejamento e G2</td>
+<td>M2 (06): modelos, arquitetura, plano, backlog e rastreabilidade</td>
+</tr>
+<tr class="odd">
+<td>07–10</td>
+<td>Implementação incremental, testes, colaboração, revisão e G3</td>
+<td>M3 (10): MVP, evidências, revisão e DoD</td>
+</tr>
+<tr class="even">
+<td>11–13</td>
+<td>CI/CD, implantação planejada, manutenção funcional/corretiva e riscos</td>
+<td>M4 (13): release candidate, mudança controlada, regressão e evidências CI quando aplicável</td>
+</tr>
+<tr class="odd">
+<td>14–15</td>
+<td>Auditoria, entrega autorizada, defesa técnica e retrospectiva</td>
+<td>M5 (15): entrega, auditoria, demonstração, defesa e evolução</td>
+</tr>
+</tbody>
+</table></div>
+<p>Os gates começam nas tarefas documentais dos primeiros encontros e aplicam-se ao código à medida que o projeto evolui. A automação de CI está prevista no encontro 11, não é condição artificial para M1–M3; testes/revisões manuais verificáveis e automação disponível são usados antes disso. Após introdução do pipeline, executar checks pertinentes e nunca contornar gates técnicos existentes. Implantação só em ambiente autorizado. O <a href="../course/schedule.html">cronograma</a>, <a href="../course/curriculum-mapping.html">matriz curricular</a> e <a href="../project/milestones.html">marcos</a> mantêm-se canônicos. EDU-007 detalhará atividades e calendário físico, sem alterar os 15 blocos nem reduzir a carga de referência de 80 aulas. EDU-010 fixará rubricas/pesos.</p>
+<h2 id="8-retomada-demonstração-e-evidência-de-aprendizagem">8. Retomada, demonstração e evidência de aprendizagem</h2>
+<p>No fim de cada tarefa, incremento e marco, atualizar matriz de rastreabilidade, backlog e pendências; demonstrar comportamento e justificativa à equipe/stakeholder, registrar feedback e verificar o que cada participante compreendeu por explicação/defesa, não pela quantidade de commits, uso de IA ou linhas. Ao trocar responsável/agente, a pessoa que recebe deve conseguir identificar revisão-base, intenção aprovada, tarefa, restrições, mudanças, evidências (incluindo falhas/não executado) e próximo passo apenas por artefatos autorizados. Se não conseguir, corrigir documentação ou bloquear parte afetada.</p>
+<p>O <a href="../examples/incremental-workflow.html">exemplo sintético de execução</a> ilustra o procedimento completo, inclusive mudança, defeito, bloqueios e retomada, sem determinar o domínio real do semestre. Este processo será base de EDU-006 a EDU-013; aprovação do professor é necessária antes da sua adoção.</p>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/methodology/development-lifecycle.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

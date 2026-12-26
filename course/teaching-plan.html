@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plano de ensino — proposta EDU-003 para revisão docente | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="../project/index.html">Projeto</a></li><li><a href="../methodology/index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="../templates/index.html">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="plano-de-ensino--proposta-edu-003-para-revisão-docente">Plano de ensino — proposta EDU-003 para revisão docente</h1>
+<p><strong>Disciplina:</strong> Engenharia de Software II. <strong>Curso:</strong> CST em ADS regular (referência geral, sem vinculação a unidade ou turma por decisão docente). <strong>Matriz de referência selecionada:</strong> reestruturada de 2026, perfil B, 2º semestre no PPC de referência. <strong>Carga de referência:</strong> 80 aulas (40 sala + 40 laboratório); unidade, turma, código, versão local e calendário a confirmar no <a href="syllabus.html#decisão-curricular--conf-edu-003-001">registro institucional</a>. Não é um plano institucional aprovado. A duração e os pesos definitivos permanecem pendentes.</p>
+<h2 id="objetivo-geral">Objetivo geral</h2>
+<p>Aplicar e justificar técnicas de engenharia de software e modelagem de sistemas no contexto de um único projeto incremental, desde análise do negócio e requisitos até projeto, verificação, implantação autorizada e evolução, utilizando SDD e agentes de IA como instrumentos didáticos subordinados a especificações, evidências e decisões humanas.</p>
+<h2 id="resultados-de-aprendizagem-e-verificação">Resultados de aprendizagem e verificação</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Ao final, o aluno deverá ser capaz de</th>
+<th>Evidência</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>OA-01</td>
+<td>Comparar modelos de processo (espiral, prototipagem, métodos ágeis) e justificar uma abordagem de desenvolvimento para o contexto de negócio</td>
+<td>Relatório breve, plano incremental e justificativa de processo</td>
+</tr>
+<tr class="even">
+<td>OA-02</td>
+<td>Identificar problema, stakeholders, eliciar, analisar, classificar e gerir requisitos funcionais e não funcionais com critérios verificáveis</td>
+<td>Especificação e matriz rastreável, registro de validação e alteração</td>
+</tr>
+<tr class="odd">
+<td>OA-03</td>
+<td>Representar processo de negócio por BPMN e sistemas por UML estrutural, comportamental e de interação; relacionar modelos a requisitos</td>
+<td>Modelos distintos consistentes e explicação da relação com os requisitos</td>
+</tr>
+<tr class="even">
+<td>OA-04</td>
+<td>Propor arquitetura, avaliar padrões de projeto, definir contratos, documentar decisões e decompor tarefas com DoD verificável</td>
+<td>ADR, contratos aplicáveis, backlog, rastreabilidade e documentação</td>
+</tr>
+<tr class="odd">
+<td>OA-05</td>
+<td>Criar, revisar e validar incrementos com base em especificações, testes positivos/negativos, revisão de pares e evidências</td>
+<td>PR, testes/revisão e incremento executável</td>
+</tr>
+<tr class="even">
+<td>OA-06</td>
+<td>Planejar implantação autorizada, evoluir funcionalidades e reproduzir/corrigir defeitos com regressão e análise de impacto</td>
+<td>Pipeline, plano de implantação/rollback, mudança versionada e teste de regressão</td>
+</tr>
+<tr class="odd">
+<td>OA-07</td>
+<td>Defender tecnicamente decisões, contribuição individual, qualidade, segurança e limites da IA, sem dependência de fornecedor</td>
+<td>Demonstração, defesa individual, registros sanitizados e retrospectiva</td>
+</tr>
+</tbody>
+</table></div>
+<p>A <a href="curriculum-mapping.html">matriz de rastreabilidade curricular</a> vincula todos os objetivos à matriz de 2026 (perfil B) e aos 15 encontros. OA-01/03/04/05/06 asseguram cobertura de modelagem, processo, testes, implantação e manutenção; OA-02 utiliza a engenharia de requisitos como base para especificar o projeto e OA-07 é um complemento pedagógico. A matriz anterior é apenas referência histórica. Não substituir UML e BPMN pelo uso de uma ferramenta de IA.</p>
+<h3 id="competências-do-componente-no-ppc-de-referência">Competências do componente no PPC de referência</h3>
+<p>A seção 6.2.1 de B1 e B2 também associa o componente a três competências, aqui sintetizadas para demonstrar como o projeto as torna observáveis:</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Competência de referência (síntese)</th>
+<th>Objetivos e evidências</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Solucionar problemas complexos com conhecimentos computacionais</td>
+<td>OA-01, OA-04 e OA-05: justificar decisões, decompor problemas e validar incrementos executáveis</td>
+</tr>
+<tr class="even">
+<td>Analisar necessidades organizacionais e comunicar processos</td>
+<td>OA-02 e OA-03: stakeholders, requisitos, BPMN e explicação dos modelos</td>
+</tr>
+<tr class="odd">
+<td>Produzir artefatos de sistemas multiplataformas com fundamentos de engenharia de software</td>
+<td>OA-03, OA-04, OA-05 e OA-06: modelos, arquitetura, contratos, incremento, testes e manutenção; tecnologia/plataformas conforme escopo aprovado na EDU-006</td>
+</tr>
+</tbody>
+</table></div>
+<p>A rastreabilidade não exige que o projeto implemente várias plataformas sem justificativa, nem substitui a verificação individual de aprendizagem.</p>
+<h2 id="estratégia-pedagógica">Estratégia pedagógica</h2>
+<ul>
+<li>Aprendizagem baseada em projetos e problemas: uma equipe, um produto ao longo de todo o percurso; domínio e escopo aprovados na EDU-006.</li>
+<li>Cada encontro combina fundamentação conceitual, demonstração do professor em domínio distinto do avaliado, atividade de laboratório, revisão e evidência rastreável.</li>
+<li>Métodos ágeis e iteração com critérios definidos; comparar espiral/prototipagem, não apresentar SDD como substituto de processos clássicos.</li>
+<li>Especificação, modelos, decisões e critérios de aceitação precedem incrementos apropriados; testes e documentação acompanham o ciclo.</li>
+<li>IA opcional e independente de fornecedor, com responsabilidade humana conforme <a href="ai-usage-policy.html">política de uso de IA</a>; oferecer procedimento de execução manual equivalente.</li>
+<li>Atividades colaborativas, avaliação formativa, revisão por pares, feedback e retomada em cada marco. Dados e exemplos sintéticos.</li>
+</ul>
+<h2 id="organização-das-atividades">Organização das atividades</h2>
+<p>O <a href="schedule.html">cronograma de 15 encontros</a> agrupa os conteúdos e define entregas observáveis; os cinco <a href="../project/milestones.html">marcos</a> permanecem nos encontros 3, 6, 10, 13 e 15. O plano não fixa pesos individuais, calendário, horários ou tecnologia. A EDU-007 propõe <a href="../lessons/index.html">roteiros detalhados</a> e <a href="delivery-planning.html">regra de alocação física</a> conforme projeto aprovado, EDU-012 produzirá o material, EDU-010 consolidará rubricas.</p>
+<h2 id="avaliação-proposta">Avaliação proposta</h2>
+<p>Avaliar aprendizagem individual e resultados de equipe. Prever pelo menos duas oportunidades de avaliação distinta, como verificação individual de conceitos/modelos e avaliação de artefatos incrementais com defesa individual; não transformar a quantidade de commits, linhas ou uso de IA em nota. Testes, modelos, matriz de rastreabilidade, revisões e defesa são evidências de competência. Os cinco marcos são checkpoints formativos, não uma fórmula de média.</p>
+<p>A forma de aferição deve ser aprovada pela coordenação e divulgada no início do período letivo. A referência institucional de frequência é 75% (Regimento, art. 44); aferir nas atividades programadas, não por commits ou presença em chat/agente. Consultar o regulamento consolidado vigente e calendário da unidade para média, recuperação, exames, prazos e registro; fontes N1–N3 no <a href="syllabus.html">registro</a>. Não transportar prazos específicos de 2026 para a oferta futura. <a href="../assessment/index.html">Diretrizes de avaliação</a> e EDU-010 discutirão pesos, rubricas, instrumentos e regras definitivas.</p>
+<h2 id="bibliografia-e-recursos">Bibliografia e recursos</h2>
+<p>Usar como ponto de partida as referências do PPC de 2026 selecionado como base <a href="syllabus.html#bibliografia-indicada-nos-ppcs">registradas na ementa</a>. A unidade deve confirmar bibliografia aplicável e disponibilidade; referências científicas e técnicas complementares de SDD e agentes serão curadas na EDU-011. Repositório GitHub, ferramenta de modelagem, ambiente de desenvolvimento e testes e opção manual para agentes; não impor assinatura paga. Implantação somente em ambientes autorizados.</p>
+<h2 id="pendências-de-homologação">Pendências de homologação</h2>
+<ul>
+<li>Matriz de 2026 e escopo geral de ADS regular confirmados pelo professor (CONF-EDU-003-001 e CONF-EDU-003-002). Antes da oferta real, confirmar unidade/turma, versão do PPC local, código, semestre e carga efetiva.</li>
+<li>Antes da oferta real, aprovação do calendário e alocação das 80 aulas, duração de cada aula e laboratório; cronograma físico deve ser compatível com 15 encontros pedagógicos.</li>
+<li>Confirmação das normas e bibliografia da oferta; domínio e perfil tecnológico de referência aprovados na EDU-006, stack justificável pelas equipes.</li>
+<li>Revisão e aprovação docente da versão exata do PR; aprovação institucional do plano de ensino conforme procedimento da unidade (distinta do aceite GitHub).</li>
+</ul>
+<p>Nenhum destes itens autoriza divulgação de dados de estudantes ou conteúdo avaliativo reservado.</p>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/course/teaching-plan.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

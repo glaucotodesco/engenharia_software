@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gates, Definition of Ready e Definition of Done — EDU-005 | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="../project/index.html">Projeto</a></li><li><a href="index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="../templates/index.html">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="gates-definition-of-ready-e-definition-of-done--edu-005">Gates, Definition of Ready e Definition of Done — EDU-005</h1>
+<p>Checklists canônicos para tarefas do <a href="development-lifecycle.html">ciclo incremental</a>, aplicáveis após aprovação docente. Gate é decisão humana registrada, não evidência automática de autorização. Os controles G1, G2 e G3 correspondem ao <a href="reference-model.html">modelo de referência EDU-004</a>. O responsável só marca item atendido se indicar evidência; opção "não aplicável" exige justificativa revisada, nunca oculta falha.</p>
+<h2 id="g1--intenção-revisada">G1 — Intenção revisada</h2>
+<p><strong>Entrada:</strong> visão/escopo e conhecimento disponível. <strong>Decisão:</strong> responsável de requisitos com stakeholder autorizado; decisão material reservada ao professor conforme <a href="change-management.html">gestão de mudanças</a>. <strong>Saída:</strong> versão identificável e aprovada da intenção; se reprovada, retornar à especificação.</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />SPEC/REQ e AC com IDs, fonte, escopo/não escopo e resultado verificável, incluindo qualidade mensurável/limites relevantes.</label></li>
+<li><label><input type="checkbox" />Principais ambiguidades, hipóteses, divergências e riscos resolvidos no escopo a implementar; itens fora dele explicitamente registrados.</label></li>
+<li><label><input type="checkbox" />Modelos pertinentes consistentes com a intenção e vínculos básicos estabelecidos; alterações propostas comparadas à revisão anterior.</label></li>
+<li><label><input type="checkbox" />Stakeholder/autoridade humana competente confirma interpretação e critérios; registrar decisão, responsável, data e referência da revisão aprovada. Código ainda não substitui esta validação.</label></li>
+</ul>
+<p>Para tarefa de descoberta/documentação que produz a própria intenção, usar objetivo documental previamente autorizado e critérios de inspeção; G1 vale para aprovar o resultado antes de liberar código dependente. Para alteração funcional, verificar novamente G1 na intenção alterada; correção que restaura comportamento já aprovado mantém a referência G1, sem dispensar análise.</p>
+<h2 id="g2--definition-of-ready-dor">G2 — Definition of Ready (DoR)</h2>
+<p><strong>Entrada:</strong> intenção G1 válida (ou objetivo documental autorizado), TASK/Issue e plano. <strong>Decisão:</strong> responsável de planejamento com responsável por execução e revisão de prontidão por pessoa competente da equipe; professor em decisão reservada. <strong>Saída:</strong> tarefa PRONTA e autorizada com versão-base; caso contrário, BACKLOG/BLOQUEADA.</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />Issue identificada (TASK e link), responsável humano, tipo, resultado, escopo/não escopo e prioridade.</label></li>
+<li><label><input type="checkbox" />Revisão de intenção aprovada e REQ/AC rastreáveis; para trabalho documental inicial, objetivo e critérios de inspeção autorizados.</label></li>
+<li><label><input type="checkbox" />Dependências e decisões necessárias (BPMN/UML/contratos/ADR quando pertinentes) concluídas ou delimitadas sem bloquear a tarefa; análise de impacto/risco e caminho alternativo.</label></li>
+<li><label><input type="checkbox" />Critérios observáveis, casos positivos, negativos e limites pertinentes planejados; estratégia de regressão/integração proporcional, ou inspeção documental justificada.</label></li>
+<li><label><input type="checkbox" />Revisão-base da main, arquivos/contexto autorizado, ambiente e permissões mínimas, comandos de verificação conhecidos ou plano explícito para defini-los.</label></li>
+<li><label><input type="checkbox" />Aprovação de prontidão registrada com responsável, revisão, data e eventuais limites; revisor humano elegível identificado; se mudou intenção, retornar a G1.</label></li>
+</ul>
+<h2 id="g3--definition-of-done-antes-de-integrar">G3 — Definition of Done antes de integrar</h2>
+<p><strong>Entrada:</strong> PR candidato, tarefa pronta, diff e evidências. <strong>Decisão:</strong> revisor humano independente do autor/coautores; integrador autorizado confere gate e permissões. <strong>Saída:</strong> PR aprovado para revisão exata, não a tarefa concluída; se reprovação, retornar à construção, prontidão ou intenção conforme causa.</p>
+<h3 id="pronta-para-revisão">Pronta para revisão</h3>
+<ul class="task-list">
+<li><label><input type="checkbox" />PR referencia Issue/TASK, SPEC/REQ/AC e revisão-base; commits identificáveis; diff restrito ao escopo e documentos/modelos/testes coerentes.</label></li>
+<li><label><input type="checkbox" />Evidência de execução real no SHA candidato: condições, procedimento/comando, resultados positivos, negativos e regressão/integração pertinentes; testes ligados aos critérios; para documentação, inspeções e validações específicas.</label></li>
+<li><label><input type="checkbox" />Falhas ou verificações não executadas descritas, com impacto e decisão necessária; nenhum critério obrigatório ocultado ou marcado como atendido sem evidência.</label></li>
+<li><label><input type="checkbox" />Dependências, segurança, acesso, privacidade e material reservado revisados proporcionalmente; nunca incluir credenciais, dados reais não autorizados ou material avaliativo reservado.</label></li>
+<li><label><input type="checkbox" />Uso de IA registrado conforme <a href="../course/ai-usage-policy.html">política acadêmica</a>, inclusive ausência de IA quando aplicável; responsável compreende solução e evidência.</label></li>
+</ul>
+<h3 id="aprovada-para-integração">Aprovada para integração</h3>
+<ul class="task-list">
+<li><label><input type="checkbox" />Revisor humano distinto do autor/coautores examinou diff, sentido dos critérios, evidências e riscos; observações impeditivas resolvidas, observações não impeditivas justificadas e registradas.</label></li>
+<li><label><input type="checkbox" />Todos os AC obrigatórios planejados para esta tarefa satisfeitos com evidências, DoD e checks técnicos requeridos atendidos; pendências opcionais formalmente tratadas sem baixar gate.</label></li>
+<li><label><input type="checkbox" />Aprovação humana e autorização para integrar identificam SHA do head, base/revisão considerada, revisor, data e evidências. Alteração do head invalida a aprovação, alteração de base exige análise e revalidação; não fazer merge com conflito, review pendente ou check exigido falho/ausente.</label></li>
+<li><label><input type="checkbox" />Se alteração do escopo ou intenção ocorreu, G1/G2 reconfirmados; NÃO editar testes/CA para mascarar erro. Release/deploy e ações fora do escopo exigem autorização específica.</label></li>
+</ul>
+<p>O estado "PR aprovado" não significa "concluído". Para fechar a tarefa, aplicar a seção seguinte.</p>
+<h2 id="dod-pós-merge--conclusão-da-tarefa">DoD pós-merge — conclusão da tarefa</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />Merge autorizado efetivamente executado por fluxo de PR; registro do SHA integrado na main, PR e correspondência à revisão aprovada. Não mover main diretamente.</label></li>
+<li><label><input type="checkbox" />Confirmar código e artefatos na main, repetir verificações necessárias conforme natureza/risco e registrar resultado na revisão integrada; se falhar, manter Issue aberta/marcar BLOQUEADA, corrigir ou reverter via novo PR autorizado, revalidar.</label></li>
+<li><label><input type="checkbox" />Matriz de rastreabilidade atualizada com links, estado real dos critérios, evidências (incluindo limitações) e resultado da tarefa; responsáveis e decisões preservados.</label></li>
+<li><label><input type="checkbox" />Issue encerra-se como CONCLUIDA somente quando todos os critérios da tarefa e os gates aplicáveis atendidos; registro do incremento/marco e feedback quando pertinente. Se foi abandonada, cancelar sem contar como entregue.</label></li>
+</ul>
+<p>Em marcos, confirmar DoD de todas as tarefas incluídas, situação das pendências, evidências do incremento e demonstração/defesa; não tratar volume de PRs como resultado acadêmico. Não criar peso ou penalidade: EDU-010 aprovará instrumentos. Para editar materiais da disciplina, aplicar <a href="../CONTRIBUTING.html">CONTRIBUTING.md</a> e validações editoriais no lugar dos testes de produto; mantém-se exigência de aprovação docente <strong>da revisão exata</strong> antes da integração.</p>
+<h2 id="regra-de-falha-exceção-e-evidência">Regra de falha, exceção e evidência</h2>
+<p>Se item obrigatório/gate falhar, não integrar/declarar conclusão; registrar impeditivo e procedimento <a href="change-management.html">de mudança/exceção</a>. Uma declaração do agente, resultado sintético, check não executado ou ausência de avaliação não é aprovação. A automação é complementar e será desenvolvida posteriormente; ninguém pode desativar a proteção ou dispensar exigência institucional, de segurança ou aprovação para resolver bloqueio.</p>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/methodology/definition-of-done.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

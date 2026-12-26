@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enunciado público — Reservas de salas de estudo | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="index.html">Projeto</a></li><li><a href="../methodology/index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="../templates/index.html">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="enunciado-público--reservas-de-salas-de-estudo">Enunciado público — Reservas de salas de estudo</h1>
+<p><strong>EDU-006 | Versão proposta para aprovação docente | Domínio fictício original.</strong></p>
+<h2 id="1-situação-problema">1. Situação-problema</h2>
+<p>Uma instituição acadêmica fictícia dispõe de salas de estudo compartilhadas por seus estudantes. No cenário proposto, a consulta de disponibilidade e o registro de reservas são feitos de forma dispersa, o que gera incerteza sobre horários livres e possibilidade de duas pessoas solicitarem o mesmo horário. Quem administra as salas precisa acompanhar sua utilização planejada sem depender de registros contraditórios. Este é um problema didático simulado, não relato sobre uma unidade da Fatec.</p>
+<p>Desenvolver um produto que permita consultar as salas e seus horários disponíveis, registrar uma reserva de forma consistente, consultar e cancelar as próprias reservas e permitir ao responsável pelas salas acompanhar as reservas existentes. O resultado esperado é que participantes consigam distinguir disponibilidade real de uma intenção de reservar, e que o sistema preserve as regras mesmo em solicitações inválidas ou concorrentes.</p>
+<h2 id="2-stakeholders-e-objetivos">2. Stakeholders e objetivos</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Stakeholder simulado</th>
+<th>Necessidade</th>
+<th>Participação no projeto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Estudante solicitante</td>
+<td>Saber o que pode reservar, realizar/cancelar a própria reserva, consultar seu resultado</td>
+<td>Validar fluxos e linguagem; relatar ambiguidades e casos de uso</td>
+</tr>
+<tr class="even">
+<td>Responsável pelas salas</td>
+<td>Visualizar ocupação planejada e identificar disponibilidade sem dados contraditórios</td>
+<td>Confirmar regras de disponibilidade, horários, situações excepcionais e informações necessárias à operação</td>
+</tr>
+<tr class="odd">
+<td>Responsável pela instituição (simulado)</td>
+<td>Serviço demonstrável, acessível e controlado, sem exposição de dados ou dependência de produção</td>
+<td>Validar restrições de uso e resultados de negócio</td>
+</tr>
+<tr class="even">
+<td>Equipe de desenvolvimento</td>
+<td>Construir e manter um produto demonstrável, rastreável e compreendido pelos membros</td>
+<td>Elicitar, especificar, modelar, implementar, verificar e apresentar evidências</td>
+</tr>
+<tr class="odd">
+<td>Professor</td>
+<td>Viabilizar o aprendizado de Engenharia de Software II e assegurar o escopo e as políticas acadêmicas</td>
+<td>Representar ou delegar stakeholders simulados, deliberar sobre dúvidas/mudanças materiais e revisar marcos</td>
+</tr>
+</tbody>
+</table></div>
+<p>Stakeholders são papéis simulados; nenhuma entrevista com estudantes reais, coleta de dados ou integração com campus é exigida. O professor pode atuar como interlocutor único ou autorizar representação em sala. As respostas sobre regras não definidas devem ser registradas como decisões de elicitação, não inventadas pelo agente ou pela equipe em silêncio.</p>
+<h3 id="objetivos-observáveis-do-produto">Objetivos observáveis do produto</h3>
+<ul>
+<li>Usuário identifica uma opção de horário e obtém uma resposta clara à tentativa de reserva.</li>
+<li>Reservas incompatíveis para o mesmo recurso e intervalo não coexistem como confirmadas.</li>
+<li>Cancelamento legítimo atualiza a disponibilidade de acordo com a intenção aprovada e preserva a rastreabilidade da operação.</li>
+<li>Informações necessárias ficam acessíveis aos papéis autorizados e indisponíveis a quem não tem permissão.</li>
+<li>A aplicação pode ser demonstrada e verificada a partir de ambiente de teste autorizado, com dados sintéticos, sem serviços comerciais obrigatórios.</li>
+</ul>
+<h2 id="3-fronteira-do-produto-mínimo-mvp">3. Fronteira do produto mínimo (MVP)</h2>
+<p>O problema tem somente <strong>um tipo de recurso: sala de estudo indivisível</strong>; uma unidade de tempo reservável é um horário de duração fixa e previamente configurado, não uma duração arbitrária. O catálogo de salas e horários iniciais pode ser pré-configurado com dados fictícios; não é necessário construir cadastro administrativo completo. Cada reserva refere-se a uma sala, um horário e um solicitante fictício. A noção de ocupação aqui é reserva planejada, não monitoramento de presença ou acesso físico.</p>
+<p>Os IDs CAP identificam capacidades públicas do enunciado, <strong>não</strong> substituem requisitos REQ, critérios AC nem tarefas definidos por cada equipe. A equipe investiga regras detalhadas, obtém confirmação G1 e decompõe seu trabalho. As fronteiras e resultados abaixo são comuns a todas as equipes e devem ser demonstráveis até M3.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Capacidade mínima</th>
+<th>Resultado público a verificar</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CAP-01</td>
+<td>Consultar catálogo e disponibilidade</td>
+<td>Em cenário sintético com salas e horários válidos, solicitante distingue opções livres e ocupadas; consultas inválidas são tratadas sem apresentar disponibilidade enganosa.</td>
+</tr>
+<tr class="even">
+<td>CAP-02</td>
+<td>Solicitar e confirmar reserva</td>
+<td>Uma solicitação válida e elegível para horário livre deve resultar em reserva confirmada na ausência de solicitação concorrente; para a mesma sala e horário, no máximo uma reserva fica confirmada, inclusive se pedidos competirem. Uma recusa informa o resultado sem criar reserva ativa indevida.</td>
+</tr>
+<tr class="odd">
+<td>CAP-03</td>
+<td>Consultar as próprias reservas e cancelar</td>
+<td>Solicitante identifica suas próprias reservas e pode cancelar uma reserva elegível; o cancelamento aceito altera a disponibilidade conforme regra validada. Cancelamento inválido ou não autorizado não modifica a reserva.</td>
+</tr>
+<tr class="even">
+<td>CAP-04</td>
+<td>Acompanhar ocupação pelo responsável</td>
+<td>Responsável autorizado consulta a ocupação planejada das salas e horários; pessoas sem permissão não acessam a consulta restrita, nem dados de outras pessoas por meio de operação ou consulta indevida.</td>
+</tr>
+</tbody>
+</table></div>
+<p>As capacidades definem o comportamento pretendido, não prescrevem telas, entidades, esquema de persistência, API, algoritmo de concorrência, estados internos ou casos de teste completos. Exibir uma mensagem por si só não comprova a invariável de exclusividade: demonstrar, em estado verificável, que duas intenções incompatíveis não se tornam reservas simultaneamente confirmadas. As equipes definem dados de teste positivos, negativos e limites, inclusive tentativa concorrente em ambiente sintético controlado, e registram o procedimento/resultado na revisão testada.</p>
+<h3 id="regras-transversais-e-decisões-a-negociar">Regras transversais e decisões a negociar</h3>
+<ul>
+<li>Horários são pré-configurados, discretos e não sobrepostos para a mesma sala; usar uma referência temporal comum e uma janela de operação restrita. A granularidade exata, datas e horários de funcionamento serão explicitados e validados na elicitação. Não modelar calendário recorrente nem fuso horário múltiplo no MVP.</li>
+<li>Deve existir separação demonstrável entre solicitante e responsável; operações restritas exigem controle de autorização efetivo no produto de demonstração, não apenas ocultação de botões. Utilizar identidades fictícias e mecanismo de identidade restrito ao ambiente de teste, explicitando limitações; não integrar credenciais acadêmicas reais nem prometer autenticação de produção.</li>
+<li>O produto deve manter os registros de reservas de forma persistente entre encerramento e reinício da aplicação de demonstração; não exigir serviço externo de dados. O mecanismo é decisão da equipe.</li>
+<li>Respostas claras a solicitações recusadas; não revelar dados de outro solicitante na consulta pública de disponibilidade. Falhas não devem ser apresentadas como sucesso.</li>
+<li>A equipe explicita regras ainda abertas ao stakeholder: condições de elegibilidade temporal para reserva/cancelamento, critérios de exibição, consistência das consultas e limites de uso. Registrar hipótese, decisão, justificativa e critérios observáveis. Não inventar restrição de negócio que conflite com as capacidades públicas. Se uma regra afetar a fronteira acordada, professor decide.</li>
+</ul>
+<p>Qualidade: escolher critérios observáveis de integridade, autorização, persistência, usabilidade e reprodução da execução; definir métricas/condições proporcionais ao ambiente de teste, sem alegar desempenho, acessibilidade ou segurança de produção não avaliados. Os comportamentos públicos são piso de escopo, não uma suite de testes nem rubrica.</p>
+<h2 id="4-fora-do-escopo">4. Fora do escopo</h2>
+<p>Pagamentos, cobrança, lista de espera, aprovação de reservas por terceiros, notificações externas, integração com sistemas acadêmicos, SSO institucional, hardware/controle de acesso físico, calendário externo, reservas recorrentes, múltiplos campi, salas parcialmente compartilháveis, reservas com capacidade de vários grupos simultâneos, gestão completa de recursos/usuários, aplicativos multiplataforma obrigatórios e implantação em produção real. Não exigir dashboard analítico, inteligência artificial incorporada ao produto, app nativo, microsserviços, arquitetura distribuída ou serviço de nuvem pago.</p>
+<p>A restrição de papéis e persistência do MVP permanece obrigatória; simplificar o ambiente não autoriza simular a implementação desses comportamentos como se fossem reais. Extensões opcionais só depois do piso entregável e de autorização docente registrada com análise de impacto. Nenhuma extensão substitui as capacidades CAP-01 a CAP-04.</p>
+<h2 id="5-o-que-as-equipes-devem-descobrir-e-produzir">5. O que as equipes devem descobrir e produzir</h2>
+<ol type="1">
+<li>Visão própria e validação da necessidade; entrevistas/simulação, comparação de processos, hipóteses e escopo.</li>
+<li>Especificação versionada com REQ e AC próprios; BPMN do processo de negócio e UML nas visões estrutural, comportamental e de interação; rastreabilidade entre suas escolhas e as capacidades CAP.</li>
+<li>Decisões arquiteturais, justificativa de padrão ou rejeição fundamentada, contratos quando aplicáveis, estratégia de teste e backlog com TASK/Issue.</li>
+<li>Produto executável da própria equipe, com histórico de PRs, testes positivos/negativos e regressão, evidências por SHA, revisão humana independente e registro proporcional de uso de IA ou execução manual.</li>
+<li>Evolução funcional autorizada e manutenção corretiva em ciclo posterior, pipeline, instruções de operação/implantação e reversão em ambiente autorizado, documentação, demonstração e defesa técnica individual.</li>
+</ol>
+<p>O <a href="../methodology/development-lifecycle.html">processo EDU-005</a> determina autorizações, evidências e responsabilidades do trabalho; <a href="milestones.html">marcos</a> determinam quando apresentar resultados e <a href="feasibility.html">viabilidade</a> orienta decisões de ambiente/tecnologia. O professor não fornece solução, requisitos detalhados prontos, diagramas resolvidos, código, arquitetura escolhida, conjunto final de testes nem gabarito.</p>
+<h2 id="6-evolução-e-divulgação">6. Evolução e divulgação</h2>
+<p>O MVP preserva uma única linha de produto. A partir de M3, será negociada uma evolução funcional limitada e tratada separadamente uma correção de defeito demonstrável, conforme <a href="../methodology/change-management.html">gestão de mudanças</a>. O teor, momento de divulgação dentro da atividade e instruções avaliativas específicas de eventual mudança-surpresa são reservados ao professor; este texto não os define nem antecipa. Uma evolução ordinária aprovada e comunicada à equipe pode ser registrada em seu ambiente autorizado quando for liberada.</p>
+<p>Não publicar dados pessoais, registros de campus real, credenciais, gabaritos ou mudanças-surpresa em arquivos, histórico Git, Issues/PRs ou contexto de agente. Usar apenas dados fictícios e escopo autorizado. Consultar a <a href="../governance/editorial-policy.html">política editorial</a> e a <a href="../course/ai-usage-policy.html">política de IA</a>.</p>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/project/brief.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

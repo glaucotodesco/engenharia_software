@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo de templates acadêmicos — EDU-008 | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="../project/index.html">Projeto</a></li><li><a href="../methodology/index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="index.html" aria-current="page">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="catálogo-de-templates-acadêmicos--edu-008">Catálogo de templates acadêmicos — EDU-008</h1>
+<p>Proposta para aprovação docente. Os modelos operacionalizam o <a href="../methodology/development-lifecycle.html">processo EDU-005</a>, os <a href="../methodology/definition-of-done.html">gates</a> e o <a href="../course/schedule.html">cronograma detalhado EDU-007</a> para o mesmo <a href="../project/brief.html">projeto semestral</a>. Markdown legível por pessoa e agente, sem ferramenta proprietária obrigatória. Os formatos não constituem uma nova metodologia, rubrica, configuração de proteção ou solução do projeto.</p>
+<h2 id="como-preencher-revisar-e-versionar">Como preencher, revisar e versionar</h2>
+<ol type="1">
+<li>Fixar a revisão aprovada da disciplina e os caminhos canônicos; copiar só o modelo necessário para a Issue/PR ou repositório da equipe, preservando instruções e identificadores. <strong>Ao copiar para outro repositório, substituir links relativos à disciplina por URLs fixadas ao SHA aprovado</strong> ou referência equivalente verificável; links entre artefatos da própria equipe apontam para seus caminhos/revisões reais. Não copiar a fonte de verdade como nova regra divergente.</li>
+<li>Substituir cada campo entre colchetes por conteúdo real; quando pendente, dizer "pendente", "não executado" ou "não aplicável" com justificativa, impacto e responsável. Campos orientativos descrevem o que registrar, não resposta pronta. Não apagar pendência nem aprovar retroativamente.</li>
+<li>Usar um registro canônico por fato: a SPEC possui intenção, Issue possui estado de TASK, PR possui revisão/aprovação e matriz liga os registros; não manter cópias de requisitos. Registro de execução aponta para evidência sanitizada e SHA efetivamente testado. Quando a referência ainda não existir, identificar como planejada, nunca inventar número de PR ou execução.</li>
+<li>G1 aprova intenção (stakeholder/autoridade), G2 autoriza tarefa (planejamento, executor e revisão competente), G3 aprova candidata por revisão independente e integrador autorizado, DoD pós-merge confirma main antes de encerrar a Issue. Referenciar os checklists canônicos, não copiar/rebaixar cláusulas. Em descoberta/documentação inicial, usar objetivo documental autorizado e inspeção. Alteração material passa por autoridade docente.</li>
+<li>IA é opcional: ler contexto e políticas explicitamente, registrar uso ou execução manual, verificar resultados reais, respeitar acesso mínimo e transferir por artefatos. Não copiar prompts privados, dados pessoais, credenciais ou material reservado; ver <a href="../course/ai-usage-policy.html">política</a>.</li>
+<li>Não exigir arquivo novo para cada registro: uma Issue pode conter TASK, BUG e links; PR contém decisão/revisão; RUN pode ser linha em relatório. Manter IDs, campos essenciais e vínculos pesquisáveis. Para itens não pertinentes, justificar; nunca suprimir gate obrigatório. EDU-013 definirá a árvore inicial e automação do repositório de equipe.</li>
+</ol>
+<h2 id="convenções-de-ids-e-estados">Convenções de IDs e estados</h2>
+<p>IDs são únicos por tipo no repositório da equipe e estáveis entre revisões; use sequência de pelo menos três dígitos, por exemplo REQ-001, AC-001. AC e CA são o mesmo conceito; usar AC nos registros. CAP e M1–M5 são IDs do enunciado e dos marcos da disciplina, não renumerar. TASK não equivale a número de Issue; PR usa número real de GitHub, commit usa SHA real.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Tipo</th>
+<th>Identificador</th>
+<th>Finalidade</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Intenção</td>
+<td>VISION-nnn / SPEC-nnn / REQ-nnn / AC-nnn</td>
+<td>Visão, especificação, requisito e critério</td>
+</tr>
+<tr class="even">
+<td>Design</td>
+<td>MODEL-nnn / ARCH-nnn / ADR-nnn / CTR-nnn</td>
+<td>Modelos, arquitetura, decisão e contrato</td>
+</tr>
+<tr class="odd">
+<td>Trabalho</td>
+<td>TASK-nnn / CHG-nnn / BUG-nnn / EXC-nnn / CONF-nnn</td>
+<td>Tarefa, mudança funcional, defeito, exceção, conflito</td>
+</tr>
+<tr class="even">
+<td>Verificação</td>
+<td>TEST-nnn / RUN-nnn / RISK-nnn / AUD-nnn</td>
+<td>Caso, execução individual, risco e auditoria (achado AUD-nnn-seq)</td>
+</tr>
+<tr class="odd">
+<td>Entrega e melhoria</td>
+<td>INC-nnn ou versão/commit / M1–M5 / RET-nnn</td>
+<td>Incremento, marco e retrospectiva</td>
+</tr>
+</tbody>
+</table></div>
+<p>Os prefixos complementares são convenções de identificação propostas na EDU-008; os já estabelecidos pela EDU-005 não mudam. Conservar história e revisões; novo requisito distinto recebe novo ID; alteração do mesmo requisito conserva ID e explicita versão/decisão. Um teste pode cobrir vários AC e vice-versa; RUN diferente a cada execução. Para matriz, acordo, transferência e PR, usar referência do registro existente sem criar ID redundante.</p>
+<p>A Issue mantém o estado vigente das tarefas, conforme EDU-005: BACKLOG, PRONTA, EM_EXECUCAO, EM_REVISAO, INTEGRADA, CONCLUIDA, BLOQUEADA ou CANCELADA. Estados de proposta/decisão documental não substituem estes estados. Estado de teste: PASSOU, FALHOU, NAO_EXECUTADO ou NAO_APLICAVEL (justificado e revisado). Resultado planejado não vale como execução. Aprovador de PR não é autor/coautor; novo head exige nova aprovação, base alterada exige análise e revalidação. Não fechar Issue automaticamente no merge; aplicar pós-merge.</p>
+<h2 id="catálogo-e-uso-por-encontro">Catálogo e uso por encontro</h2>
+<p>Responsáveis abaixo são papéis humanos, com rotação aprovada no processo. A primeira utilização é indicativa; atualizar artefatos ao longo de todos os ciclos pertinentes. Entrada/saída e dependências estão nos <a href="../lessons/index.html">roteiros existentes</a>; os 24 critérios permanecem em <a href="../project/milestones.html">marcos</a>.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Modelo</th>
+<th>Autor/responsável primário</th>
+<th>Primeira aplicação / condição</th>
+<th>Verificação ou decisão</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="product-vision.html">Visão do produto</a></td>
+<td>Requisitos</td>
+<td>01–03, M1</td>
+<td>Stakeholder e evidência documental</td>
+</tr>
+<tr class="even">
+<td><a href="team-agreement.html">Acordo de equipe</a></td>
+<td>Equipe/planejamento</td>
+<td>02, M1; rotacionar</td>
+<td>Revisor humano e autorização</td>
+</tr>
+<tr class="odd">
+<td><a href="specification.html">Especificação e requisitos</a></td>
+<td>Requisitos</td>
+<td>03, M1; refinar 04–06</td>
+<td>G1 e PR documental</td>
+</tr>
+<tr class="even">
+<td><a href="model.html">Modelo BPMN/UML</a></td>
+<td>Requisitos/arquitetura</td>
+<td>03–04, M1/M2</td>
+<td>Consistência com intenção</td>
+</tr>
+<tr class="odd">
+<td><a href="architecture.html">Arquitetura</a></td>
+<td>Arquitetura</td>
+<td>05, M2</td>
+<td>Alternativas, risco, revisor</td>
+</tr>
+<tr class="even">
+<td><a href="adr.html">ADR</a></td>
+<td>Arquitetura</td>
+<td>05, M2</td>
+<td>Decisor competente</td>
+</tr>
+<tr class="odd">
+<td><a href="contract.html">Contrato</a></td>
+<td>Arquitetura/implementação</td>
+<td>05, M2, quando pertinente</td>
+<td>Contrapartes, revisão humana</td>
+</tr>
+<tr class="even">
+<td><a href="task.html">Tarefa/Issue</a></td>
+<td>Planejamento e executor</td>
+<td>02 descoberta, 06 M2; todo ciclo</td>
+<td>G2 e pós-merge</td>
+</tr>
+<tr class="odd">
+<td><a href="test-case.html">Caso e execução de teste</a></td>
+<td>Qualidade/implementação</td>
+<td>06 planejar, 07–08 executar</td>
+<td>Revisor verifica SHA/AC</td>
+</tr>
+<tr class="even">
+<td><a href="traceability.html">Matriz de rastreabilidade</a></td>
+<td>Qualidade/requisitos</td>
+<td>03 iniciar, 06 M2; atualizar</td>
+<td>Cobertura e busca inversa</td>
+</tr>
+<tr class="odd">
+<td><a href="pull-request.html">Pull Request da equipe</a></td>
+<td>Autor da alteração / revisor / integrador</td>
+<td>02 documental, 07–10 código</td>
+<td>G3 e DoD pós-merge</td>
+</tr>
+<tr class="even">
+<td><a href="handoff.html">Transferência de contexto</a></td>
+<td>Responsável humano da tarefa</td>
+<td>02 preparar, 09 retomar; sempre que transferir</td>
+<td>Receptor revalida contexto</td>
+</tr>
+<tr class="odd">
+<td><a href="change-request.html">Solicitação de mudança</a></td>
+<td>Requisitos/arquitetura</td>
+<td>12, M4; quando muda intenção</td>
+<td>Stakeholder/autoridade e G1</td>
+</tr>
+<tr class="even">
+<td><a href="bug-report.html">Registro de defeito</a></td>
+<td>Qualidade/implementação</td>
+<td>08 se achado, 12 M4</td>
+<td>Reprodução, regressão, G3/pós-merge</td>
+</tr>
+<tr class="odd">
+<td><a href="exception.html">Exceção/conflito</a></td>
+<td>Responsável afetado</td>
+<td>Quando impedir/requerer decisão, desde 01</td>
+<td>Autoridade e revalidação</td>
+</tr>
+<tr class="even">
+<td><a href="risk-register.html">Registro de riscos</a></td>
+<td>Arquitetura/qualidade</td>
+<td>05 planejar, 13 M4 revisar</td>
+<td>Impacto, mitigação e evidência</td>
+</tr>
+<tr class="odd">
+<td><a href="release.html">Plano/registro de entrega</a></td>
+<td>Integrador autorizado</td>
+<td>11 planejar, 13–15 verificar</td>
+<td>Autorização e revisão, operação/reversão</td>
+</tr>
+<tr class="even">
+<td><a href="milestone.html">Marco M1–M5</a></td>
+<td>Equipe, qualidade</td>
+<td>03, 06, 10, 13, 15</td>
+<td>Professor/avaliador autorizado; critérios canônicos</td>
+</tr>
+<tr class="odd">
+<td><a href="audit.html">Auditoria</a></td>
+<td>Auditor autorizado</td>
+<td>14, M5</td>
+<td>Achados e revisão exata</td>
+</tr>
+<tr class="even">
+<td><a href="retrospective.html">Retrospectiva</a></td>
+<td>Equipe</td>
+<td>15, M5; feedback nos marcos</td>
+<td>Ações verificáveis e limites</td>
+</tr>
+<tr class="odd">
+<td><a href="lesson.html">Roteiro de encontro (editorial)</a></td>
+<td>Professor/colaborador</td>
+<td>Manutenção dos 15 roteiros, EDU-012</td>
+<td>Aprovação docente editorial</td>
+</tr>
+</tbody>
+</table></div>
+<p>O template de PR da equipe é distinto do <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/.github/PULL_REQUEST_TEMPLATE.md">template de PR acadêmico/editorial</a>. Não alterar adaptadores, AGENTS.md, rubricas ou automações nesta etapa.</p>
+<h2 id="aplicação-ao-cronograma-aprovado">Aplicação ao cronograma aprovado</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Encontro</th>
+<th>Registros principais para produzir/refinar (referência, não novas entregas)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">01</td>
+<td>VISION, perguntas/hipóteses, comparação de processos</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">02</td>
+<td>Acordo de equipe, TASK documental, PR, governança e DoD</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">03</td>
+<td>VISION, SPEC/REQ/AC, MODEL BPMN, matriz, M1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">04</td>
+<td>MODEL BPMN/UML nas três visões, SPEC e matriz</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">05</td>
+<td>ARCH, ADR, CTR quando pertinente, RISK</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">06</td>
+<td>SPEC e modelos refinados, TASK/backlog, TEST planejado, matriz, M2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">07</td>
+<td>TASK/G2, PR/G3, TEST/RUN inicial, matriz</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">08</td>
+<td>TEST/RUN positivo/negativo/limites, BUG se encontrado, PR</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">09</td>
+<td>TASK, transferência, PRs, TEST/RUN e matriz atualizada</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td>PR, TEST/RUN, matriz e M3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">11</td>
+<td>TASK de pipeline, PR, TEST/RUN, plano INC</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">12</td>
+<td>CHG e BUG distintos, SPEC/AC/ADR/CTR afetados, TASK, TEST/RUN, matriz</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">13</td>
+<td>RISK, PR, TEST/RUN regressão, INC candidato, M4</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">14</td>
+<td>AUD, matriz, INC/operação e reversão, TASK corretiva quando necessária</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">15</td>
+<td>INC final, M5, RET, evidências para defesa individual em canal autorizado</td>
+</tr>
+</tbody>
+</table></div>
+<p>EXC/CONF quando necessário em qualquer encontro. O roteiro editorial orienta a preparação de todos os 15 encontros, não é artefato de desenvolvimento da equipe. Não confundir a tabela com rubrica ou aumentar o piso público de avaliação.</p>
+<h2 id="exemplos-e-passagem-de-contexto">Exemplos e passagem de contexto</h2>
+<ul>
+<li><a href="../examples/template-pack.html">Exemplo integrado preenchido</a>: domínio fictício de inventário de sementes; demonstra as relações, lacunas e decisões pendentes, sem execução de produto ou dados reais.</li>
+<li><a href="../examples/incremental-workflow.html">Execução incremental sintética EDU-005</a>: fluxo narrativo, mudanças, defeitos e mesa de decisão.</li>
+<li>Para testar completude, recuperar REQ/AC, revisão-base, TASK/Issue, decisões, diff, TEST/RUN, estado, pendências e próximo passo somente por referências. Se informação insuficiente, bloquear parte dependente e consultar autoridade. Aderência de agentes reais e automação serão ensaiadas em EDU-009/013; preencher um template não equivale a validar o produto.</li>
+</ul>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/templates/README.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

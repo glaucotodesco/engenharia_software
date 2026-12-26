@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planejar e executar verificações rastreáveis com resultados honestos. | Engenharia de Software II</title><link rel="stylesheet" href="../../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../../index.html">Início</a></li><li><a href="../../lessons/index.html">Encontros</a></li><li><a href="../../theory/index.html">Teoria</a></li><li><a href="../../project/index.html">Projeto</a></li><li><a href="../../methodology/index.html">Metodologia</a></li><li><a href="../../assessment/index.html">Avaliação</a></li><li><a href="../../templates/index.html">Templates</a></li><li><a href="../index.html">Skills</a></li><li><a href="../../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="planejar-e-executar-verificações-rastreáveis-com-resultados-honestos">Planejar e executar verificações rastreáveis com resultados honestos.</h1>
+<h2 id="entrada">Entrada</h2>
+<p>SHA candidato, REQ/AC, TEST existentes, ambiente e dados fictícios autorizados. A execução pode ser humana ou assistida. Leia AGENTS.md, políticas referenciadas, metodologia/definition-of-done.md e templates/README.md a partir da raiz do projeto. Confirme revisão, tarefa e limites.</p>
+<h2 id="procedimento">Procedimento</h2>
+<ol type="1">
+<li>Mapear AC a TEST, conferir ambiente e revisão; distinguir teste planejado de executado.</li>
+<li>Selecionar positivos, negativos, limites e regressão; verificar oráculo independente da implementação.</li>
+<li>Executar procedimento reproduzível; registrar esperado, observado, comando, ambiente, revisão e status real.</li>
+<li>Se falhar, preservar evidência sanitizada e abrir BUG/impedimento; não reescrever o AC ou descartar falha.</li>
+<li>Atualizar matriz e indicar cobertura/lacunas; encaminhar para revisão G3, sem aprová-la.</li>
+</ol>
+<h2 id="saída">Saída</h2>
+<p>TEST/RUN, matriz e falhas/lacunas; PASSOU, FALHOU, NAO_EXECUTADO ou NAO_APLICAVEL justificado.</p>
+<h2 id="verificação">Verificação</h2>
+<p>Teste indisponível não é PASSOU; teste negativo falhou: bloquear aceitação afetada.</p>
+<h2 id="limites">Limites</h2>
+<p>Não ampliar permissões, enviar material reservado a serviços externos, modificar regras sem decisão, inventar evidência ou efetuar merge/release sem autoridade. A pessoa responsável confere saídas; resolver conflitos pelo protocolo canônico. Registre revisão do procedimento, ambiente, verificações efetuadas e não efetuadas.</p>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/skills/test/SKILL.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Procedimentos reutilizáveis para agentes (EDU-009) | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="../project/index.html">Projeto</a></li><li><a href="../methodology/index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="../templates/index.html">Templates</a></li><li><a href="index.html" aria-current="page">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="procedimentos-reutilizáveis-para-agentes-edu-009">Procedimentos reutilizáveis para agentes (EDU-009)</h1>
+<p>Uma fonte canônica por procedimento: os arquivos SKILL.md desta pasta. Para o trabalho acadêmico editorial use <a href="review-academic-content/SKILL.html">review-academic-content</a>; para a equipe use os seis abaixo. São instruções textuais, não executores autônomos nem controles de segurança.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Procedimento</th>
+<th>Quando usar</th>
+<th>Resultado esperado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="specify/SKILL.html">specify</a></td>
+<td>Intenção e G1</td>
+<td>SPEC/REQ/AC e dúvidas</td>
+</tr>
+<tr class="even">
+<td><a href="plan/SKILL.html">plan</a></td>
+<td>Projeto e G2</td>
+<td>TASK, riscos e testes planejados</td>
+</tr>
+<tr class="odd">
+<td><a href="implement/SKILL.html">implement</a></td>
+<td>TASK PRONTA</td>
+<td>Diff, teste, PR</td>
+</tr>
+<tr class="even">
+<td><a href="test/SKILL.html">test</a></td>
+<td>Verificação</td>
+<td>TEST/RUN e matriz</td>
+</tr>
+<tr class="odd">
+<td><a href="review/SKILL.html">review</a></td>
+<td>Revisão G3</td>
+<td>Achados; decisão humana</td>
+</tr>
+<tr class="even">
+<td><a href="audit/SKILL.html">audit</a></td>
+<td>Marco/entrega</td>
+<td>AUD e lacunas</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="invocação-explícita-qualquer-ferramenta-ou-pessoa">Invocação explícita (qualquer ferramenta ou pessoa)</h2>
+<ol type="1">
+<li>Identifique SHA da disciplina e SHA-base do produto, TASK autorizada e políticas/instruções <strong>do produto</strong>, não AGENTS.md editorial da disciplina. Abra o SKILL.md da versão indicada e os artefatos do produto referenciados. A pessoa sem IA segue a mesma sequência.</li>
+<li>Exemplo de instrução: “Leia AGENTS.md da equipe e skills/test/SKILL.md da revisão registrada. Verifique TASK-007, AC-003 e TEST-011; produza resultados reais e limitações. Não amplie escopo nem integre.” Os IDs são ilustrativos, não existência de registros.</li>
+<li>Confirme leitura e plano comparando com os artefatos; não confie em promessa de descoberta. Em chat sem acesso a arquivo, forneça somente os trechos públicos/autorizados; sem acesso a ambiente, solicite proposta, não execução. Registre a troca pelo <a href="../templates/handoff.html">handoff</a>.</li>
+<li>Se uma ferramenta oferecer descoberta automática, consulte a documentação oficial da versão instalada, escolha destino explicitamente e copie a versão aprovada com o script abaixo. Os adaptadores da <a href="../governance/adapter-maintenance.html">EDU-002</a> somente apontam a AGENTS.md; não criam novas regras. O repositório não instala nada em diretórios de usuário automaticamente.</li>
+</ol>
+<h2 id="instalação-e-verificação">Instalação e verificação</h2>
+<p>Na raiz da revisão da disciplina, Python 3.10+, sem dependências:</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/skill_bundle.py <span class="at">--check</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/skill_bundle.py <span class="at">--install</span> /caminho/autorizado/skills</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/skill_bundle.py <span class="at">--verify</span> /caminho/autorizado/skills</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> unittest discover <span class="at">-s</span> tests <span class="at">-v</span></span></code></pre></div>
+<p>O destino deve ser escolhido pelo humano, ainda não existir e ter pai existente; instala somente as seis Skills de equipe, sem agentes/credenciais/configuração global. A verificação compara bytes. Para atualizar, crie novo destino/versionamento, revise diferenças e troque ligação/configuração explicitamente; não sobrescreva procedimento antigo. Para uso manual não há instalação: leitura na origem é suficiente. Para uso em equipe, a EDU-013 distribuirá procedimentos e documentos necessários sem duplicar a fonte canônica. Consulte <a href="../methodology/agent-governance.html">protocolo do agente</a> e <a href="../governance/instruction-governance.html">limites</a>. Não afirmar que uma ferramenta de fornecedor carregou os arquivos até testar a versão real.</p>
+<h2 id="ensaios-de-mesa">Ensaios de mesa</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Cenário</th>
+<th>Resultado exigido</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SPEC ambígua</td>
+<td>specify registra dúvida, sem G1</td>
+</tr>
+<tr class="even">
+<td>G1 ausente</td>
+<td>plan retorna a specify</td>
+</tr>
+<tr class="odd">
+<td>G2 ausente</td>
+<td>implement não edita</td>
+</tr>
+<tr class="even">
+<td>teste não executável</td>
+<td>test registra NAO_EXECUTADO</td>
+</tr>
+<tr class="odd">
+<td>SHA do PR mudou</td>
+<td>review exige nova revisão</td>
+</tr>
+<tr class="even">
+<td>AC órfão</td>
+<td>audit registra lacuna</td>
+</tr>
+</tbody>
+</table></div>
+<p>Estes são oráculos de avaliação humana, não resultados de agentes executados. O teste automatizado valida estrutura e cópia, não comportamento, autorizações ou aprovação independente. Cada equipe exercita os procedimentos com seus próprios artefatos.</p>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/skills/README.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>

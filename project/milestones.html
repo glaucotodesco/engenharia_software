@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcos do projeto — critérios públicos de acompanhamento (EDU-006) | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="index.html">Projeto</a></li><li><a href="../methodology/index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="../templates/index.html">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="marcos-do-projeto--critérios-públicos-de-acompanhamento-edu-006">Marcos do projeto — critérios públicos de acompanhamento (EDU-006)</h1>
+<p>Os cinco marcos abaixo especializam os checkpoints já aprovados no <a href="../course/schedule.html">cronograma de 15 encontros</a> para o projeto de <a href="brief.html">reservas de salas de estudo</a>. Não são novos encontros, uma fórmula de nota ou cinco projetos distintos. Cada equipe mantém o mesmo produto e repositório, preserva histórico e reaproveita os artefatos aprovados. Os pesos, instrumentos e consequências acadêmicas pertencem à EDU-010.</p>
+<h2 id="regras-comuns-de-passagem">Regras comuns de passagem</h2>
+<ul>
+<li>Registrar uma Issue de marco M1–M5 no repositório da equipe com revisão da disciplina, SHA da main, contribuições reais, responsáveis em rotação, referências a artefatos, evidências, demonstração/inspeção e feedback. Não confundir Issue de marco com tarefa ou Issue EDU da disciplina.</li>
+<li>Para tarefas documentais e de implementação, seguir <a href="../methodology/development-lifecycle.html">ciclo incremental</a>, <a href="../methodology/definition-of-done.html">G1/G2/G3 e DoD pós-merge</a>. O checkpoint não substitui os gates; só contar como concluídas tarefas verificadas na main. A aprovação de M1/M2 não autoriza execução de tarefa que ainda não passou G2.</li>
+<li>Professor/avaliador autorizado verifica resultados públicos; stakeholders simulados confirmam intenção e feedback; revisor humano independente verifica PRs e evidências. A avaliação de aprendizagem individual não depende do uso de IA, fornecedor, número de commits ou volume de código.</li>
+<li>Evidência é observável e recuperável: link/path e versão, revisão-base, responsável, critérios aplicáveis, resultado real (inclusive falha/não executado), estado e decisão. Em software, registrar dados fictícios/precondições, procedimento, esperado e observado, ambiente, revisão testada e vínculo a REQ/AC. O professor pode solicitar repetição ou explicação de qualquer demonstração.</li>
+<li>Se falhar um critério do marco, documentar diferença, causa, responsáveis, dependências, impacto, ação e decisão do professor; não afirmar marco atendido nem dispensar gate técnico. Priorizar recuperação do piso de escopo; trabalho independente autorizado pode continuar. Não criar encontro adicional nem mover marcos silenciosamente.</li>
+</ul>
+<h2 id="visão-cumulativa">Visão cumulativa</h2>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Marco</th>
+<th style="text-align: right;">Encontro</th>
+<th>Entrega cumulativa</th>
+<th>Dependência</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M1 — Concepção</td>
+<td style="text-align: right;">3</td>
+<td>Contexto, visão, governança, intenção inicial e BPMN inicial</td>
+<td>Enunciado aprovado</td>
+</tr>
+<tr class="even">
+<td>M2 — Planejamento</td>
+<td style="text-align: right;">6</td>
+<td>M1 revisado, modelos, arquitetura, contratos, backlog, SPEC e matriz de rastreabilidade</td>
+<td>M1 e G1 pertinentes</td>
+</tr>
+<tr class="odd">
+<td>M3 — MVP</td>
+<td style="text-align: right;">10</td>
+<td>Produto funcional com CAP-01 a CAP-04, integrado, verificações e revisões</td>
+<td>M2; G2 por tarefa</td>
+</tr>
+<tr class="even">
+<td>M4 — Release candidate</td>
+<td style="text-align: right;">13</td>
+<td>MVP preservado/evoluído, mudança funcional, correção, pipeline, análise de risco e regressão</td>
+<td>M3 e intenção da evolução aprovada</td>
+</tr>
+<tr class="odd">
+<td>M5 — Release final</td>
+<td style="text-align: right;">15</td>
+<td>Release verificável, operação, auditoria, demonstração, defesa e retrospectiva</td>
+<td>M4 validado e pendências tratadas</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="m1--concepção-encontros-0103">M1 — Concepção (encontros 01–03)</h3>
+<p><strong>Entrada:</strong> problema e fronteira públicos (CAP-01 a CAP-04), políticas e procedimentos aprovados. Não se exige aplicativo executável.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Critério público</th>
+<th>Evidência/verificação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M1-01 — Contexto e processo</td>
+<td>Visão com problema, objetivos, stakeholders, hipóteses e não escopo; comparar espiral, prototipagem e agilidade e justificar abordagem incremental; verificar coerência com o enunciado.</td>
+</tr>
+<tr class="even">
+<td>M1-02 — Governança e colaboração</td>
+<td>Repo de equipe inicializado autorizado, versionamento, backlog inicial, papéis/revisor elegível, instruções, regras de PR/privacidade e DoD; evidenciar registro inicial e pelo menos revisão documental pertinente.</td>
+</tr>
+<tr class="odd">
+<td>M1-03 — Intenção e requisitos iniciais</td>
+<td>Elicitação/simulação registrada, necessidades das CAP-01 a CAP-04 relacionadas a REQ/AC iniciais, requisitos funcionais/não funcionais e ambiguidades registradas; verificar interpretação e decisão G1 para o escopo definido. Não autorizar funcionalidade dependente de hipótese não resolvida.</td>
+</tr>
+<tr class="even">
+<td>M1-04 — Processo de negócio</td>
+<td>BPMN inicial de processo relevante, validado com stakeholder; participantes, eventos/decisões e vínculo com necessidades explicados, sem exigir diagrama completo da solução.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Saída:</strong> baseline documental integrada, decisão inicial G1 e backlog de investigação/planejamento. Próximo ciclo pode refinar requisitos sem apagar histórico. Objetivos: OA-01, OA-02, OA-03, OA-04.</p>
+<h3 id="m2--planejamento-encontros-0406">M2 — Planejamento (encontros 04–06)</h3>
+<p><strong>Entrada:</strong> artefatos M1 e dúvidas priorizadas; priorizar decisões necessárias ao primeiro incremento.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Critério público</th>
+<th>Evidência/verificação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M2-01 — Especificação refinada</td>
+<td>SPEC/REQ/AC cobrindo as quatro capacidades, requisitos de integridade, autorização, persistência e critérios de qualidade pertinentes; decisões abertas que bloqueiam implementação resolvidas, G1 registrado, versões para rastrear mudanças.</td>
+</tr>
+<tr class="even">
+<td>M2-02 — Modelos consistentes</td>
+<td>BPMN revisado; UML nas visões estrutural, comportamental e de interação, com representação e vínculos às decisões/requisitos relevantes; explicar consistência e diferenças entre modelos.</td>
+</tr>
+<tr class="odd">
+<td>M2-03 — Design</td>
+<td>Arquitetura proporcional, interfaces/contratos quando aplicáveis, ADR com alternativas, justificativa de um padrão apropriado ou rejeição fundamentada, decisões sobre riscos de concorrência, identidade fictícia, autorização e persistência. Demonstrar viabilidade do ambiente sem exigir código de produto neste marco.</td>
+</tr>
+<tr class="even">
+<td>M2-04 — Plano verificável</td>
+<td>TASK/Issues, dependências, estimativa e ordem de incrementos, estratégia de teste positivo/negativo/limites e regressão, matriz REQ–AC–modelo/ADR–TASK–TEST planejado; registrar o que ainda não tem execução, sem inventar PR/TEST.</td>
+</tr>
+<tr class="odd">
+<td>M2-05 — Prontidão</td>
+<td>G2 e revisão-base identificados para as primeiras tarefas executáveis, responsáveis e revisão independente, ambiente de demonstração escolhido, setup verificado e estratégia para repetir verificações definida; trabalho subsequente passa G2 quando pronto.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Saída:</strong> plano aprovado e artefatos documentais integrados, capacidade de iniciar as tarefas G2 autorizadas no encontro 07. Objetivos: OA-02, OA-03, OA-04.</p>
+<h3 id="m3--mvp-encontros-0710">M3 — MVP (encontros 07–10)</h3>
+<p><strong>Entrada:</strong> intenção e tarefas autorizadas de M2. Concluir fatias executáveis do mesmo produto, em vez de subprojetos isolados. A ordem fina é decisão da equipe; a consulta e reserva constituem a primeira fatia planejada.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Critério público</th>
+<th>Evidência/verificação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M3-01 — CAP-01 e CAP-02</td>
+<td>Em ambiente sintético reproduzível, consultar disponibilidade, reservar horário livre e conferir resultado persistente; verificar pedido inválido e competição pelo mesmo horário sem duas reservas confirmadas.</td>
+</tr>
+<tr class="even">
+<td>M3-02 — CAP-03 e CAP-04</td>
+<td>Consultar/cancelar reserva elegível do próprio solicitante, inspecionar alteração da disponibilidade; consultar ocupação com papel responsável; verificar tentativa de consulta/operação não autorizada sem revelar informações ou alterar estado.</td>
+</tr>
+<tr class="odd">
+<td>M3-03 — Qualidade do produto</td>
+<td>Evidência de persistência após reinício, identidade fictícia e controle efetivo de papéis; testes de aceitação e regressão, níveis de teste proporcionais, casos positivos/negativos e limites reais ligados aos AC; descrever ambiente e limitações.</td>
+</tr>
+<tr class="even">
+<td>M3-04 — Integração colaborativa</td>
+<td>PRs e diffs vinculados à SPEC/TASK/TEST, aprovação da revisão exata por revisor independente, G3 e conferência pós-merge dos itens incluídos. Se houve uso de IA, registrar papel, verificações e limites, ou declarar execução manual.</td>
+</tr>
+<tr class="odd">
+<td>M3-05 — Feedback e rastreabilidade</td>
+<td>Demonstração executável da main, roteiro de execução com dados fictícios, matriz atualizada com resultados, dívida/risco priorizado e feedback do stakeholder. Distinguir protótipo exploratório do MVP integrado.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Saída:</strong> MVP completo no piso público, para ser evoluído sem trocar de produto. CI automatizada pode ser utilizada antes, mas a atividade de pipeline está programada no encontro 11. Objetivos: OA-04, OA-05, OA-07.</p>
+<h3 id="m4--release-candidate-encontros-1113">M4 — Release candidate (encontros 11–13)</h3>
+<p><strong>Entrada:</strong> M3 e feedback. A natureza exata de eventual mudança-surpresa não é pública; a atividade de evolução não exige antecipá-la.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Critério público</th>
+<th>Evidência/verificação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M4-01 — Integração contínua</td>
+<td>Pipeline do produto em ambiente autorizado com resultado real e vinculado a SHA, procedimento reproduzível de build/teste e plano de implantação; falhas e correções/limitações registradas, sem bypass.</td>
+</tr>
+<tr class="even">
+<td>M4-02 — Evolução funcional</td>
+<td>Uma mudança funcional delimitada, negociada e autorizada; CHG, impacto em requisitos/modelos/testes/backlog, G1, G2, implementação, revisão G3, pós-merge e regressão. Verificar diferença observável de comportamento e preservação do piso.</td>
+</tr>
+<tr class="odd">
+<td>M4-03 — Manutenção corretiva</td>
+<td>Um defeito do produto reproduzido em cenário autorizado e corrigido com BUG, referência ao esperado já aprovado, evidência antes/depois, revisão e teste de regressão; não trocar regra para mascarar falha. Na ausência de defeito identificado, solicitar ao professor atividade corretiva sintética controlada, sem divulgar gabarito ou mudança-surpresa.</td>
+</tr>
+<tr class="even">
+<td>M4-04 — Risco e segurança</td>
+<td>Revisão proporcional de integridade, autorização, privacidade, dependências e permissões de agentes/CI; priorização e tratamento documentados de riscos/impeditivos, testes aplicáveis e registro sanitizado. Não usar dados reais nem acesso de produção.</td>
+</tr>
+<tr class="odd">
+<td>M4-05 — Candidato integrado</td>
+<td>SHA/versão identificável de release candidate, CAP-01 a CAP-04 preservadas conforme intenção aprovada, resultados da mudança/correção e regressão, PRs/revisões, DoD pós-merge e rastreabilidade atualizada.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Saída:</strong> candidato à entrega em ambiente autorizado; se requisito obrigatório ou check exigido falhar, não declarar release candidate válido. Objetivos: OA-02, OA-05, OA-06, OA-07.</p>
+<h3 id="m5--release-final-encontros-1415">M5 — Release final (encontros 14–15)</h3>
+<p><strong>Entrada:</strong> candidato M4, riscos e feedback; foco em auditoria/entrega, não em novas funcionalidades grandes.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th>Critério público</th>
+<th>Evidência/verificação</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>M5-01 — Auditoria</td>
+<td>Conferir cobertura de CAP, REQ/AC, modelos/ADR, tarefas, PRs e TEST por revisão, com busca inversa, resultados e limitações; registrar e tratar lacunas impeditivas via processo aprovado.</td>
+</tr>
+<tr class="even">
+<td>M5-02 — Operação e reversão</td>
+<td>Instruções reproduzíveis de setup, preparação de dados sintéticos, execução, verificação e rollback/restauração; demonstração em ambiente autorizado sem produção real, registro da revisão e configuração sem segredos; confirmar retorno seguro planejado e exercitar quando autorizado.</td>
+</tr>
+<tr class="odd">
+<td>M5-03 — Release final</td>
+<td>Revisão integrada identificada e aprovada para entrega, verificações pertinentes executadas, comportamento demonstrável do MVP e evolução autorizada, regressão e pendências não impeditivas justificadas.</td>
+</tr>
+<tr class="even">
+<td>M5-04 — Defesa individual</td>
+<td>Cada participante explica requisito, modelo, decisão, tarefa/teste e contribuição real que consegue rastrear; identifica limitações, decisões de risco e como retomar sem depender de chat ou agente. Registrar apenas evidência apropriada no ambiente autorizado, sem notas/identidades no repo público da disciplina.</td>
+</tr>
+<tr class="odd">
+<td>M5-05 — Aprendizado</td>
+<td>Retrospectiva com feedback, escolhas, falhas e proposta de próxima evolução; comparar processo planejado/observado e registrar ações. Não prometer eficácia causal de SDD ou IA.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Saída:</strong> release final do mesmo produto, evidências, documentação e defesa técnica. Objetivos: OA-06, OA-07.</p>
+<h2 id="relação-com-o-cronograma">Relação com o cronograma</h2>
+<p>O quadro abaixo é mapeamento de execução do produto, não mudança de tema, duração ou conteúdo curricular. O <a href="../course/schedule.html">cronograma EDU-003</a> segue canônico; EDU-007 detalhará roteiros e distribuição física conforme oferta.</p>
+<div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">Encontro</th>
+<th>Foco aplicado ao mesmo projeto</th>
+<th>Evidência principal</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">01</td>
+<td>Entender problema e comparar processos</td>
+<td>Visão preliminar e justificativas</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">02</td>
+<td>Constituição, setup documental, fluxo e backlog</td>
+<td>Acordos, papéis, DoD e Issues</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">03</td>
+<td>Elicitar regras de reserva e modelar processo inicial</td>
+<td>SPEC inicial, AC, BPMN e M1</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">04</td>
+<td>Refinar BPMN e três visões UML</td>
+<td>Modelos coerentes e vínculos</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">05</td>
+<td>Decidir arquitetura, contratos e padrão</td>
+<td>ADR, decisões e riscos</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">06</td>
+<td>Planejar fatias do MVP, rastreabilidade e testes</td>
+<td>Backlog, G2 das primeiras tarefas e M2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">07</td>
+<td>Construir primeira fatia consulta/reserva</td>
+<td>Incremento executável revisável</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">08</td>
+<td>Verificar regras, negativas e limites</td>
+<td>Testes e evidências da fatia; validar decisões</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">09</td>
+<td>Evoluir as demais capacidades e integrar colaboração</td>
+<td>PRs/revisões, incremento acumulado</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td>Completar e conferir MVP</td>
+<td>CAP-01 a CAP-04, regressão e M3</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">11</td>
+<td>Automatizar integração e planejar implantação</td>
+<td>Pipeline e plano de ambiente autorizado</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">12</td>
+<td>Executar evolução e correção distintas</td>
+<td>CHG/BUG, aprovações, revisões e regressão</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">13</td>
+<td>Revisar risco, segurança e release candidate</td>
+<td>Testes, risco e M4</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">14</td>
+<td>Auditar, ensaiar entrega e reversão</td>
+<td>Matriz e instruções operacionais</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">15</td>
+<td>Demonstrar e defender trabalho</td>
+<td>Release final, defesa, retrospectiva e M5</td>
+</tr>
+</tbody>
+</table></div>
+<p>Os critérios detalham entregas públicas; não disponibilizam solução de arquitetura, modelos completos, regras-surpresa, respostas de defesa ou instrumentos avaliativos reservados.</p>
+</main>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/project/milestones.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>
