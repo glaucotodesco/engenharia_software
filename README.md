@@ -7,7 +7,7 @@ Fonte de verdade do material público da disciplina. A proposta integra fundamen
 ## Navegação
 
 - [Organização acadêmica e situação da ementa](course/README.md), [plano de ensino](course/teaching-plan.md) e [rastreabilidade curricular](course/curriculum-mapping.md)
-- [Cronograma dos 15 encontros](course/schedule.md) e [roteiros detalhados](lessons/README.md)
+- [Portal acadêmico (build e publicação)](portal/README.md), [cronograma dos 15 encontros](course/schedule.md) e [roteiros detalhados](lessons/README.md)
 - [Fundamentação teórica](theory/README.md) e [referências](references/README.md)
 - [Metodologia de desenvolvimento](methodology/README.md) e [modelo de referência acadêmico SDD/IA](methodology/reference-model.md), [processo de desenvolvimento obrigatório](methodology/development-lifecycle.md)
 - [Projeto semestral](project/README.md), [template de equipe](project/team-template.md), [enunciado público](project/brief.md) e [marcos](project/milestones.md)
