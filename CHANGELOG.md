@@ -1,5 +1,9 @@
 # Histórico de alterações
 
+## EDU-012 — Material didático dos 15 encontros (26/12/2026)
+
+- 15 conjuntos: roteiros preservados e complementados por leitura dos capítulos, demonstrações originais, laboratório do mesmo projeto, atividades e rubricas; sem solução, gabarito ou atividade avaliativa adicional.
+
 ## EDU-011 — Fundamentação e bibliografia (26/12/2026)
 
 - Dez capítulos reutilizáveis, objetivos, conceitos, exemplos originais, exercícios e limites; sete novas fontes verificadas (normas, guias e documentação), catálogo separado por natureza.

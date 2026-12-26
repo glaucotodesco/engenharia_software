@@ -1,6 +1,6 @@
 # Encontro 02 — Processos de software e governança
 
-**Planejamento EDU-007:** 2 aulas de sala + 3 de laboratório = 5 aulas; etapa M1. Aulas são unidades da carga de referência, não horas-relógio nem datas fixadas. Fundamentação ampliada, materiais completos e instrumentos avaliativos específicos serão desenvolvidos em EDU-011, EDU-012 e EDU-010, respectivamente.
+**Planejamento EDU-007:** 2 aulas de sala + 3 de laboratório = 5 aulas; etapa M1. Aulas são unidades da carga de referência, não horas-relógio nem datas fixadas. Material didático: [demonstração, laboratório e atividade](material.md). Fundamentação EDU-011 e rubricas EDU-010 integram este conjunto.
 
 **Vínculo curricular:** B-01, B-04, B-09 | OA-01, OA-04. Consulte [matriz curricular EDU-003](../../course/curriculum-mapping.md) e [plano de ensino](../../course/teaching-plan.md).
 
@@ -47,7 +47,7 @@ Os artefatos da saída incremental acima constituem a entrega deste encontro; pr
 
 **Critérios de verificação:** M1-02: repositório separado, identificação de revisão e responsabilidade, regras de privacidade e PR, evidência de revisão; primeira Issue só encerrada após DoD. Trabalho documental inicial usa DoR adaptada. Conferir [critérios públicos dos marcos](../../project/milestones.md); registrar revisão/caminho ou link, responsável, resultado observado, limitações e feedback. Evidência planejada não é executada.
 
-**Verificação individual formativa:** Cada participante localiza tarefa/revisão e explica quem pode autorizar o merge e por que agente não se autoaprova. Registrar evidência individual apenas em ambiente autorizado; pesos, notas, rubricas e instrumentos específicos ficam na EDU-010 ([diretrizes](../../assessment/README.md)).
+**Verificação individual formativa:** Cada participante localiza tarefa/revisão e explica quem pode autorizar o merge e por que agente não se autoaprova. Registrar evidência individual apenas em ambiente autorizado; pesos, níveis e instrumentos públicos constam na [avaliação EDU-010](../../assessment/README.md).
 
 ## Continuidade
 

@@ -1,6 +1,6 @@
 # Encontro 01 — Engenharia de Software na era da IA
 
-**Planejamento EDU-007:** 3 aulas de sala + 2 de laboratório = 5 aulas; etapa M1. Aulas são unidades da carga de referência, não horas-relógio nem datas fixadas. Fundamentação ampliada, materiais completos e instrumentos avaliativos específicos serão desenvolvidos em EDU-011, EDU-012 e EDU-010, respectivamente.
+**Planejamento EDU-007:** 3 aulas de sala + 2 de laboratório = 5 aulas; etapa M1. Aulas são unidades da carga de referência, não horas-relógio nem datas fixadas. Material didático: [demonstração, laboratório e atividade](material.md). Fundamentação EDU-011 e rubricas EDU-010 integram este conjunto.
 
 **Vínculo curricular:** B-01, B-09 | OA-01, OA-02. Consulte [matriz curricular EDU-003](../../course/curriculum-mapping.md) e [plano de ensino](../../course/teaching-plan.md).
 
@@ -47,7 +47,7 @@ Os artefatos da saída incremental acima constituem a entrega deste encontro; pr
 
 **Critérios de verificação:** M1-01: problema e escopo compatíveis com CAP; objetivos observáveis e hipótese separada de fato; justificativa de processo considera ao menos o risco e o feedback. Inspecionar a revisão documental quando integrada. Conferir [critérios públicos dos marcos](../../project/milestones.md); registrar revisão/caminho ou link, responsável, resultado observado, limitações e feedback. Evidência planejada não é executada.
 
-**Verificação individual formativa:** Cada integrante explica uma diferença entre processos e por que sua escolha é adequada ao problema, sem ler resposta pronta. Registrar evidência individual apenas em ambiente autorizado; pesos, notas, rubricas e instrumentos específicos ficam na EDU-010 ([diretrizes](../../assessment/README.md)).
+**Verificação individual formativa:** Cada integrante explica uma diferença entre processos e por que sua escolha é adequada ao problema, sem ler resposta pronta. Registrar evidência individual apenas em ambiente autorizado; pesos, níveis e instrumentos públicos constam na [avaliação EDU-010](../../assessment/README.md).
 
 ## Continuidade
 
