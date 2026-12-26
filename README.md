@@ -1,8 +1,8 @@
-# Engenharia de Software II — Fatec
+# Engenharia de Software II
 
 **Professor Dr. Glauco Todesco**
 
-Fonte de verdade do material público da disciplina. A proposta integra fundamentos da Engenharia de Software, aprendizagem baseada em projetos, desenvolvimento orientado por especificações (SDD) e agentes de IA independentes de fornecedor. Um mesmo projeto evolui ao longo de 15 encontros.
+Fonte de verdade do material público da disciplina, independente de instituição de ensino. A proposta integra fundamentos da Engenharia de Software, aprendizagem baseada em projetos, desenvolvimento orientado por especificações (SDD) e agentes de IA independentes de fornecedor. Um mesmo projeto evolui ao longo de 15 encontros.
 
 ## Navegação
 
@@ -19,7 +19,7 @@ Fonte de verdade do material público da disciplina. A proposta integra fundamen
 
 ## Estado do material
 
-A fundação EDU-001, a governança EDU-002, o plano de referência geral EDU-003, o modelo acadêmico EDU-004, o processo obrigatório EDU-005, o projeto de reservas de salas de estudo EDU-006 e os 15 roteiros da EDU-007 foram aprovados e integrados. A EDU-008 (PR #22) foi aprovada e integrada com 21 templates. A EDU-009 disponibiliza seis procedimentos de equipe, documentação de instalação e testes de validação textual. A EDU-010 apresenta instrumentos, rubricas e referência normativa geral. A EDU-011 reúne dez capítulos teóricos e bibliografia curada. A EDU-012 reúne os 15 conjuntos de aula, com leitura, demonstração, atividades, laboratório e critérios; propostas subsequentes só se tornam canônicas após aprovação e integração. A matriz reestruturada de ADS de 2026 foi selecionada pelo professor como referência geral de ADS regular, sem vinculação a unidade por enquanto, com 80 aulas no PPC consultado; PPC local, calendário e normas de avaliação deverão ser confirmados antes da oferta, e o projeto aprovado está em [EDU-006](project/README.md). A proposta curricular não representa homologação institucional. Nenhum destes documentos substitui normas institucionais.
+A fundação EDU-001, a governança EDU-002, o plano de referência geral EDU-003, o modelo acadêmico EDU-004, o processo obrigatório EDU-005, o projeto de reservas de salas de estudo EDU-006 e os 15 roteiros da EDU-007 foram aprovados e integrados. A EDU-008 (PR #22) foi aprovada e integrada com 21 templates. A EDU-009 disponibiliza seis procedimentos de equipe, documentação de instalação e testes de validação textual. A EDU-010 apresenta instrumentos, rubricas e orientações de adaptação às normas da oferta. A EDU-011 reúne dez capítulos teóricos e bibliografia curada. A EDU-012 reúne os 15 conjuntos de aula, com leitura, demonstração, atividades, laboratório e critérios; propostas subsequentes só se tornam canônicas após aprovação e integração. O núcleo didático é comum a diferentes instituições e preserva o planejamento de referência de 80 aulas; carga efetiva, matriz curricular, calendário e normas de avaliação devem ser confirmados em cada oferta. O projeto aprovado está em [EDU-006](project/README.md). A proposta curricular não representa homologação institucional. Nenhum destes documentos substitui normas institucionais.
 
 O repositório é público: não armazenar notas, dados pessoais de estudantes, credenciais ou material avaliativo reservado. O código e as evidências dos estudantes ficam nos repositórios próprios das equipes.
 

@@ -1,6 +1,6 @@
 # Modelo de referência acadêmico — SDD e agentes (EDU-004)
 
-**Escopo:** proposta didática para Engenharia de Software II, ADS regular, matriz reestruturada de 2026, conforme [EDU-003](../course/syllabus.md). Destina-se a um projeto incremental nos 15 encontros. Não é uma norma, metodologia cientificamente validada na Fatec nem prescrição de um produto de IA. Os procedimentos obrigatórios são detalhados na proposta EDU-005; formatos, adaptadores e rubricas serão definidos respectivamente em EDU-008, EDU-009 e EDU-010.
+**Escopo:** proposta didática para Engenharia de Software II, independente de instituição e modalidade, conforme [núcleo pedagógico](../course/syllabus.md). Destina-se a um projeto incremental nos 15 encontros. Não é uma norma, metodologia cientificamente validada em uma instituição específica nem prescrição de um produto de IA. Os procedimentos obrigatórios são detalhados na proposta EDU-005; formatos, adaptadores e rubricas serão definidos respectivamente em EDU-008, EDU-009 e EDU-010.
 
 **Objetivos:** explicar como especificações, modelos, decisões, implementação e evidências se relacionam; distinguir abordagens consolidadas de práticas emergentes; justificar a participação opcional de agentes e preservar a responsabilidade humana. Referências numeradas R04 estão no [catálogo EDU-004](../references/edu-004.md), que classifica natureza, acesso e limites de cada fonte.
 

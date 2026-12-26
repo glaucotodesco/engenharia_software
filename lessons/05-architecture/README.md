@@ -11,7 +11,7 @@
 
 ## Fundamentação e leitura orientada
 
-SWEBOK (R04-01), tópicos arquitetura e design; [bibliografia de Engenharia de Software do PPC B1/B2](../../course/syllabus.md#bibliografia-indicada-nos-ppcs) e [modelo EDU-004](../../methodology/reference-model.md) seção 3; B-05.
+SWEBOK (R04-01), tópicos arquitetura e design; [bibliografia de Engenharia de Software de referência](../../course/syllabus.md#bibliografia-de-referência) e [modelo EDU-004](../../methodology/reference-model.md) seção 3; B-05.
 
 Referências: R04-01, R04-02 no [catálogo EDU-004](../../references/edu-004.md); [fundamentação canônica](../../theory/README.md). Usar as fontes segundo natureza, nível de acesso e limitações registradas. Não confundir proposta didática com norma ou pesquisa de eficácia.
 

@@ -11,7 +11,7 @@
 
 ## Fundamentação e leitura orientada
 
-[Modelo EDU-004](../../methodology/reference-model.md), seções 1 e 2; [bibliografia de processos do PPC de referência](../../course/syllabus.md#bibliografia-indicada-nos-ppcs) (Pressman e Maxim; Sommerville), sem presumir leitura integral.
+[Modelo EDU-004](../../methodology/reference-model.md), seções 1 e 2; [bibliografia de processos de referência](../../course/syllabus.md#bibliografia-de-referência) (Pressman e Maxim; Sommerville), sem presumir leitura integral.
 
 Referências: R04-01, R04-03, R04-04, R04-06, R04-07 no [catálogo EDU-004](../../references/edu-004.md); [fundamentação canônica](../../theory/README.md). Usar as fontes segundo natureza, nível de acesso e limitações registradas. Não confundir proposta didática com norma ou pesquisa de eficácia.
 

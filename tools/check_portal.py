@@ -2,7 +2,19 @@
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
+import re
 import sys
+
+# A identidade comum não deve voltar a incorporar as instituições de origem.
+# Fragmentos mantêm os próprios identificadores fora do material corrente.
+INSTITUTION_MARKERS = re.compile(
+    r"fa(?:tec)|se(?:nai)|ceet(?:eps)|centro\s+paula\s+souza|\b(?:c[p]s|cge[s]g|ces[u])\b",
+    re.IGNORECASE,
+)
+
+
+def assert_neutral(text, path):
+    assert not INSTITUTION_MARKERS.search(text), f"Identidade institucional específica: {path}"
 
 
 class Page(HTMLParser):
@@ -42,7 +54,9 @@ def check(root):
     total = 0
     for file in root.rglob("*.html"):
         parsed = Page()
-        parsed.feed(file.read_text(encoding="utf-8"))
+        content = file.read_text(encoding="utf-8")
+        assert_neutral(content, file)
+        parsed.feed(content)
         assert parsed.lang == "pt-BR" and parsed.main == 1 and parsed.nav >= 1, file
         assert parsed.h1 >= 1 and "conteudo" in parsed.ids and not parsed.alt_missing and not parsed.scripts, file
         assert len(parsed.ids) == len(set(parsed.ids)), f"IDs duplicados {file}"

@@ -8,7 +8,7 @@
 - A revisão aprovada da main de cada repositório de equipe é fonte de verdade do produto: documentação de intenção e decisões, código e evidências relacionadas. Issue/PR registram proposta, execução e aprovação; chat de IA não substitui nenhum desses registros.
 - Adotar Git/GitHub como meio comum de colaboração. IA é opcional; agente/modelo/IDE, integração e ferramentas auxiliares são substituíveis. O [protocolo de agentes](agent-governance.md) e a opção manual usam os mesmos requisitos, gates e evidências.
 - Nenhuma entrega de implementação sem intenção revisada, tarefa autorizada, teste/inspeção, revisão humana independente e integração permitida. O nível de detalhe é proporcional à complexidade e ao risco. Não usar integração frequente como justificativa para contornar controles.
-- As regras obrigatórias são as deste processo após aprovação, não normas oficiais da Fatec, certificação, política de notas ou exigência de um fornecedor de IA. Validação do PPC local, calendário físico e avaliação continuam antes da aplicação à turma.
+- As regras obrigatórias são as deste processo após aprovação, não normas oficiais de uma instituição de ensino, certificação, política de notas ou exigência de um fornecedor de IA. Validação do currículo aplicável, calendário físico e avaliação continuam antes da aplicação à turma.
 
 ## 2. Preparação do repositório da equipe
 

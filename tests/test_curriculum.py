@@ -1,7 +1,10 @@
 """Regressão estrutural da baseline acadêmica EDU-015 (não prova aprendizagem)."""
 from pathlib import Path
 import re
+import subprocess
 import unittest
+
+from tools.check_portal import assert_neutral
 
 ROOT = Path(__file__).resolve().parents[1]
 MEETINGS = [f"{i:02}" for i in range(1, 16)]
@@ -55,6 +58,17 @@ class CurriculumTest(unittest.TestCase):
         self.assertEqual([(n, m) for m, n, *_ in rows], list(MILESTONES.items()))
         self.assertEqual([sum(int(x[i]) for x in rows) for i in (2, 3, 4)], [100, 60, 40])
         self.assertEqual(re.findall(r"^\| (CAP-\d{2}) \|", read("project/brief.md"), re.M), [f"CAP-{i:02}" for i in range(1, 5)])
+
+    def test_common_material_has_neutral_identity(self):
+        paths = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode().split("\0")
+        for path in filter(None, paths):
+            with self.subTest(path=path):
+                assert_neutral(path, path)
+                assert_neutral(read(path), path)
+        for marker in ("FA" + "TEC", "SE" + "NAI", "CEE" + "TEPS"):
+            with self.assertRaises(AssertionError):
+                assert_neutral(marker.lower(), "exemplo")
+        self.assertEqual(read("README.md").splitlines()[0], "# Engenharia de Software II")
 
     def test_catalogs(self):
         self.assertEqual(len(list((ROOT / "templates").glob("*.md"))) - 1, 21)

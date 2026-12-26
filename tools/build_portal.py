@@ -112,7 +112,7 @@ def build(root, dest, revision):
         result = f"""<!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{ESC(title)} | Engenharia de Software II</title><link rel="stylesheet" href="{ESC(relpath(page,'style.css'))}"></head>
-<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="{ESC(relpath(page,'index.html'))}">Engenharia de Software II — Fatec</a></p>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="{ESC(relpath(page,'index.html'))}">Engenharia de Software II</a></p>
 <nav aria-label="Navegação principal"><ul>{nav}</ul></nav></header><div class="layout"><main id="conteudo">{raw}</main>
 <footer>Material derivado da revisão <a href="{REPO}/commit/{revision}">{revision[:12]}</a>. <a href="{REPO}/blob/{revision}/{quote(path,safe='/')}">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>
 """

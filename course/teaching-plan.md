@@ -1,6 +1,6 @@
 # Plano de ensino — proposta EDU-003 para revisão docente
 
-**Disciplina:** Engenharia de Software II. **Curso:** CST em ADS regular (referência geral, sem vinculação a unidade ou turma por decisão docente). **Matriz de referência selecionada:** reestruturada de 2026, perfil B, 2º semestre no PPC de referência. **Carga de referência:** 80 aulas (40 sala + 40 laboratório); unidade, turma, código, versão local e calendário a confirmar no [registro institucional](syllabus.md#decisão-curricular--conf-edu-003-001). Não é um plano institucional aprovado. A duração e os pesos definitivos permanecem pendentes.
+**Disciplina:** Engenharia de Software II. **Escopo:** núcleo pedagógico comum, independente de instituição, curso, modalidade ou turma específica. **Carga de referência:** 80 aulas (40 sala + 40 laboratório), adaptável à carga oficial confirmada da oferta. Unidade, turma, etapa, currículo aplicável, duração e calendário a confirmar no [guia de oferta](syllabus.md#validação-por-oferta). Não é um plano institucional aprovado. Os pesos são uma proposta, não uma regra universal.
 
 ## Objetivo geral
 
@@ -18,11 +18,11 @@ Aplicar e justificar técnicas de engenharia de software e modelagem de sistemas
 | OA-06 | Planejar implantação autorizada, evoluir funcionalidades e reproduzir/corrigir defeitos com regressão e análise de impacto | Pipeline, plano de implantação/rollback, mudança versionada e teste de regressão |
 | OA-07 | Defender tecnicamente decisões, contribuição individual, qualidade, segurança e limites da IA, sem dependência de fornecedor | Demonstração, defesa individual, registros sanitizados e retrospectiva |
 
-A [matriz de rastreabilidade curricular](curriculum-mapping.md) vincula todos os objetivos à matriz de 2026 (perfil B) e aos 15 encontros. OA-01/03/04/05/06 asseguram cobertura de modelagem, processo, testes, implantação e manutenção; OA-02 utiliza a engenharia de requisitos como base para especificar o projeto e OA-07 é um complemento pedagógico. A matriz anterior é apenas referência histórica. Não substituir UML e BPMN pelo uso de uma ferramenta de IA.
+A [matriz de rastreabilidade curricular](curriculum-mapping.md) vincula todos os objetivos ao núcleo pedagógico (grupo B) e aos 15 encontros. OA-01/03/04/05/06 asseguram cobertura de modelagem, processo, testes, implantação e manutenção; OA-02 utiliza a engenharia de requisitos como base para especificar o projeto e OA-07 é um complemento pedagógico. O grupo A complementa a formação em requisitos. Não substituir UML e BPMN pelo uso de uma ferramenta de IA.
 
-### Competências do componente no PPC de referência
+### Competências propostas
 
-A seção 6.2.1 de B1 e B2 também associa o componente a três competências, aqui sintetizadas para demonstrar como o projeto as torna observáveis:
+O núcleo didático preserva três competências de referência, aqui sintetizadas para demonstrar como o projeto as torna observáveis:
 
 | Competência de referência (síntese) | Objetivos e evidências |
 |---|---|
@@ -43,22 +43,22 @@ A rastreabilidade não exige que o projeto implemente várias plataformas sem ju
 
 ## Organização das atividades
 
-O [cronograma de 15 encontros](schedule.md) agrupa os conteúdos e define entregas observáveis; os cinco [marcos](../project/milestones.md) permanecem nos encontros 3, 6, 10, 13 e 15. O plano não fixa pesos individuais, calendário, horários ou tecnologia. A EDU-007 propõe [roteiros detalhados](../lessons/README.md) e [regra de alocação física](delivery-planning.md) conforme projeto aprovado, EDU-012 produzirá o material, EDU-010 consolidará rubricas.
+O [cronograma de 15 encontros](schedule.md) agrupa os conteúdos e define entregas observáveis; os cinco [marcos](../project/milestones.md) permanecem nos encontros 3, 6, 10, 13 e 15. O plano não fixa calendário, horários ou tecnologia. Os [roteiros detalhados](../lessons/README.md), a [regra de alocação física](delivery-planning.md), os materiais da EDU-012 e as rubricas da EDU-010 compõem a referência.
 
 ## Avaliação proposta
 
 Avaliar aprendizagem individual e resultados de equipe. Prever pelo menos duas oportunidades de avaliação distinta, como verificação individual de conceitos/modelos e avaliação de artefatos incrementais com defesa individual; não transformar a quantidade de commits, linhas ou uso de IA em nota. Testes, modelos, matriz de rastreabilidade, revisões e defesa são evidências de competência. Os cinco marcos são checkpoints formativos, não uma fórmula de média.
 
-A forma de aferição deve ser aprovada pela coordenação e divulgada no início do período letivo. A referência institucional de frequência é 75% (Regimento, art. 44); aferir nas atividades programadas, não por commits ou presença em chat/agente. Consultar o regulamento consolidado vigente e calendário da unidade para média, recuperação, exames, prazos e registro; fontes N1–N3 no [registro](syllabus.md). Não transportar prazos específicos de 2026 para a oferta futura. [Diretrizes de avaliação](../assessment/README.md) e EDU-010 discutirão pesos, rubricas, instrumentos e regras definitivas.
+A forma de aferição deve ser definida conforme as regras da oferta e divulgada no início do período letivo. Frequência é apurada nas atividades programadas, não por commits ou presença em chat/agente. Confirmar escala, média, frequência, recuperação, exames se aplicáveis, prazos e registro com a instituição. As [diretrizes de avaliação](../assessment/README.md) apresentam a proposta pedagógica; o [checklist institucional](../assessment/institutional-rules.md) orienta a adaptação.
 
 ## Bibliografia e recursos
 
-Usar como ponto de partida as referências do PPC de 2026 selecionado como base [registradas na ementa](syllabus.md#bibliografia-indicada-nos-ppcs). A unidade deve confirmar bibliografia aplicável e disponibilidade; referências científicas e técnicas complementares de SDD e agentes serão curadas na EDU-011. Repositório GitHub, ferramenta de modelagem, ambiente de desenvolvimento e testes e opção manual para agentes; não impor assinatura paga. Implantação somente em ambientes autorizados.
+Usar como ponto de partida a [bibliografia de referência](syllabus.md#bibliografia-de-referência). A instituição deve confirmar bibliografia aplicável e disponibilidade; referências científicas e técnicas complementares de SDD e agentes estão no [catálogo](../references/README.md). Repositório GitHub, ferramenta de modelagem, ambiente de desenvolvimento e testes e opção manual para agentes; não impor assinatura paga. Implantação somente em ambientes autorizados.
 
 ## Pendências de homologação
 
-- Matriz de 2026 e escopo geral de ADS regular confirmados pelo professor (CONF-EDU-003-001 e CONF-EDU-003-002). Antes da oferta real, confirmar unidade/turma, versão do PPC local, código, semestre e carga efetiva.
-- Antes da oferta real, aprovação do calendário e alocação das 80 aulas, duração de cada aula e laboratório; cronograma físico deve ser compatível com 15 encontros pedagógicos.
+- Antes da oferta real, confirmar instituição, curso, modalidade, unidade/turma, currículo ou plano de curso vigente, código (quando aplicável), etapa e carga efetiva.
+- Antes da oferta real, aprovação do calendário e alocação da carga oficial, comparada ao planejamento de 80 aulas, duração de cada aula e laboratório; cronograma físico deve ser compatível com 15 encontros pedagógicos.
 - Confirmação das normas e bibliografia da oferta; domínio e perfil tecnológico de referência aprovados na EDU-006, stack justificável pelas equipes.
 - Revisão e aprovação docente da versão exata do PR; aprovação institucional do plano de ensino conforme procedimento da unidade (distinta do aceite GitHub).
 
