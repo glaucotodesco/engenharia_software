@@ -1,8 +1,12 @@
 # Histórico de alterações
 
+## EDU-015 — Auditoria e versão acadêmica v1.0.0 (26/12/2026)
+
+- Checklist, achados e limites; testes de regressão curricular, atualização editorial e notas de versão. Versão destinada à referência geral; confira publicação e SHA na [Issue #14](https://github.com/glaucotodesco/engenharia_software/issues/14).
+
 ## EDU-014 — Portal acadêmico estático (26/12/2026)
 
-- Gerador Pandoc/Python a partir do Markdown canônico, navegação, links, CSS responsivo, check estrutural e workflow de verificação documental. Publicação depende de habilitação autorizada e URL verificada.
+- Gerador Pandoc/Python a partir do Markdown canônico, navegação, links, CSS responsivo, check estrutural e workflow de verificação documental. Publicação autorizada e [URL pública](https://glaucotodesco.github.io/engenharia_software/) verificada; evidências na [Issue #13](https://github.com/glaucotodesco/engenharia_software/issues/13).
 
 ## EDU-013 — Template de equipes (26/12/2026)
 
@@ -82,4 +86,4 @@
 - Estrutura acadêmica, 15 roteiros iniciais, cinco marcos, instruções canônicas e templates básicos.
 - [PR #15](https://github.com/glaucotodesco/engenharia_software/pull/15), merge [8750c0c](https://github.com/glaucotodesco/engenharia_software/commit/8750c0ca907fc79222f64f86b186b7b37004b6b9).
 
-Não há release acadêmica publicada.
+As notas de versão e a publicação são acompanhadas em [EDU-015](governance/edu-015-audit.md).

@@ -26,4 +26,4 @@ O destino deve ser novo e ter pai existente. Não instala IA, não cria conta/re
 
 ## Piloto
 
-O piloto é um produto de demonstração fictício (catálogo de materiais), não reservas de salas. O teste de bootstrap, validação, deriva e fluxo Git/revisão/merge será registrado no PR EDU-013; não inventar aprovação independente humana ou afirmar configuração de proteção institucional. O template é publicado na main da disciplina após integração autorizada, não marcado automaticamente como repositório GitHub Template nem criado em outra organização.
+O piloto é um produto de demonstração fictício (catálogo de materiais), não reservas de salas. O teste de bootstrap, validação, deriva e fluxo Git/revisão/merge foi registrado no [PR EDU-013](https://github.com/glaucotodesco/engenharia_software/pull/27); não inventar aprovação independente humana ou afirmar configuração de proteção institucional. O template é publicado na main da disciplina após integração autorizada, não marcado automaticamente como repositório GitHub Template nem criado em outra organização.

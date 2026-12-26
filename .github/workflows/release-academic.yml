@@ -1,0 +1,43 @@
+name: Publicação acadêmica v1.0.0
+on:
+  create:
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: academic-release-v1-0-0
+  cancel-in-progress: false
+jobs:
+  release:
+    if: >-
+      github.repository == 'glaucotodesco/engenharia_software' &&
+      github.ref == 'refs/heads/release/v1.0.0' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event.ref_type == 'branch' && github.event.ref == 'release/v1.0.0'))
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      actions: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Conferir SHA autorizado, CI, portal e exclusividade
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GH_REPO/git/ref/heads/main" --jq .object.sha)" = "$GITHUB_SHA"
+          test "$(gh api "repos/$GH_REPO/git/ref/heads/release/v1.0.0" --jq .object.sha)" = "$GITHUB_SHA"
+          count="$(gh api "repos/$GH_REPO/actions/workflows/docs.yml/runs?head_sha=$GITHUB_SHA&event=push&status=success" --jq '[.workflow_runs[] | select(.head_branch == "main" and .conclusion == "success")] | length')"
+          test "$count" -ge 1
+          curl --fail --silent --show-error --max-time 30 https://glaucotodesco.github.io/engenharia_software/ > "$RUNNER_TEMP/portal.html"
+          grep -Fq "https://github.com/$GH_REPO/commit/$GITHUB_SHA" "$RUNNER_TEMP/portal.html"
+          test "$(gh api "repos/$GH_REPO/git/matching-refs/tags/v1.0.0" --jq '[.[] | select(.ref == "refs/tags/v1.0.0")] | length')" = 0
+          gh api "repos/$GH_REPO/contents/governance/releases/v1.0.0.md?ref=$GITHUB_SHA" --jq .content | base64 --decode > "$RUNNER_TEMP/release.md"
+          test -s "$RUNNER_TEMP/release.md"
+      - name: Criar release acadêmica e tag sem sobrescrever
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release create v1.0.0 --repo "$GH_REPO" --target "$GITHUB_SHA" --title "Engenharia de Software II — v1.0.0" --notes-file "$RUNNER_TEMP/release.md"
+          test "$(gh api "repos/$GH_REPO/git/ref/tags/v1.0.0" --jq .object.sha)" = "$GITHUB_SHA"
+          test "$(gh release view v1.0.0 --repo "$GH_REPO" --json isDraft --jq .isDraft)" = false

@@ -29,7 +29,7 @@ python3 tools/skill_bundle.py --verify /caminho/autorizado/skills
 python3 -m unittest discover -s tests -v
 ```
 
-O destino deve ser escolhido pelo humano, ainda não existir e ter pai existente; instala somente as seis Skills de equipe, sem agentes/credenciais/configuração global. A verificação compara bytes. Para atualizar, crie novo destino/versionamento, revise diferenças e troque ligação/configuração explicitamente; não sobrescreva procedimento antigo. Para uso manual não há instalação: leitura na origem é suficiente. Para uso em equipe, a EDU-013 distribuirá procedimentos e documentos necessários sem duplicar a fonte canônica. Consulte [protocolo do agente](../methodology/agent-governance.md) e [limites](../governance/instruction-governance.md). Não afirmar que uma ferramenta de fornecedor carregou os arquivos até testar a versão real.
+O destino deve ser escolhido pelo humano, ainda não existir e ter pai existente; instala somente as seis Skills de equipe, sem agentes/credenciais/configuração global. A verificação compara bytes. Para atualizar, crie novo destino/versionamento, revise diferenças e troque ligação/configuração explicitamente; não sobrescreva procedimento antigo. Para uso manual não há instalação: leitura na origem é suficiente. Para uso em equipe, a EDU-013 distribui procedimentos e documentos necessários sem duplicar a fonte canônica. Consulte [protocolo do agente](../methodology/agent-governance.md) e [limites](../governance/instruction-governance.md). Não afirmar que uma ferramenta de fornecedor carregou os arquivos até testar a versão real.
 
 ## Ensaios de mesa
 
