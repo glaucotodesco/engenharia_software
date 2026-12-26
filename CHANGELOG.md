@@ -1,5 +1,9 @@
 # Histórico de alterações
 
+## EDU-014 — Portal acadêmico estático (26/12/2026)
+
+- Gerador Pandoc/Python a partir do Markdown canônico, navegação, links, CSS responsivo, check estrutural e workflow de verificação documental. Publicação depende de habilitação autorizada e URL verificada.
+
 ## EDU-013 — Template de equipes (26/12/2026)
 
 - Gerador versionado por SHA, manifesto de referência, organização neutra, instruções canônicas da equipe, modelo de PR e check estrutural; sem código da solução.
