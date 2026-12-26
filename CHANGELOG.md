@@ -1,5 +1,10 @@
 # Histórico de alterações
 
+## EDU-010 — Modelo de avaliação (26/12/2026)
+
+- Rubricas coletivas de 24 critérios de marco e individuais de três dimensões por marco; duas notas, 60/40, pesos comuns e recomposição.
+- Regras gerais do Regulamento CEETEPS 106 consolidado com 117 verificadas; condições locais de aplicação ainda pendentes.
+
 ## EDU-009 — Skills portáveis (26/12/2026)
 
 - Seis procedimentos com entradas, passos, saídas, oráculos e limites; invocação explícita, cópia e verificação por Python; preservação dos quatro adaptadores.
