@@ -10,7 +10,7 @@ Fonte de verdade do material público da disciplina. A proposta integra fundamen
 - [Cronograma dos 15 encontros](course/schedule.md) e [roteiros detalhados](lessons/README.md)
 - [Fundamentação teórica](theory/README.md) e [referências](references/README.md)
 - [Metodologia de desenvolvimento](methodology/README.md) e [modelo de referência acadêmico SDD/IA](methodology/reference-model.md), [processo de desenvolvimento obrigatório](methodology/development-lifecycle.md)
-- [Projeto semestral](project/README.md), [enunciado público](project/brief.md) e [marcos](project/milestones.md)
+- [Projeto semestral](project/README.md), [template de equipe](project/team-template.md), [enunciado público](project/brief.md) e [marcos](project/milestones.md)
 - [Templates](templates/README.md), [Agent Skills](skills/README.md) e [exemplos](examples/README.md)
 - [Avaliação](assessment/README.md) e [política de uso de IA](course/ai-usage-policy.md)
 - [Governança editorial](governance/editorial-policy.md), [governança de instruções](governance/instruction-governance.md), [manutenção dos adaptadores](governance/adapter-maintenance.md), [arquitetura do conteúdo](governance/content-architecture.md) e [roadmap](governance/roadmap.md)

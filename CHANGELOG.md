@@ -1,5 +1,9 @@
 # Histórico de alterações
 
+## EDU-013 — Template de equipes (26/12/2026)
+
+- Gerador versionado por SHA, manifesto de referência, organização neutra, instruções canônicas da equipe, modelo de PR e check estrutural; sem código da solução.
+
 ## EDU-012 — Material didático dos 15 encontros (26/12/2026)
 
 - 15 conjuntos: roteiros preservados e complementados por leitura dos capítulos, demonstrações originais, laboratório do mesmo projeto, atividades e rubricas; sem solução, gabarito ou atividade avaliativa adicional.
