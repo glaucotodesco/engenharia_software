@@ -1,13 +1,8 @@
-# Referências — catálogo inicial e plano de curadoria
+# Referências bibliográficas
 
-- [Catálogo de referências verificadas EDU-004](edu-004.md) — fundamentos, literatura acadêmica publicada, preprints e documentação técnica; inclui nível de acesso e limites.
-- [Referenciais de modelagem EDU-007](edu-007.md) — páginas oficiais OMG para BPMN e UML; versões e limites de consulta.
-- [Registro institucional da ementa EDU-003](../course/syllabus.md) — fontes curriculares e institucionais, em documento canônico próprio.
+- [Literatura acadêmica publicada e preprints](edu-004.md#literatura-acadêmica-publicada): Boehm, revisões de ABP/capstone, SDD, SWE-bench; [pesquisa emergente](edu-004.md#pesquisa-emergente--preprints) separada. Identificadores, acesso e limitações no catálogo R04.
+- [Normas, corpos de conhecimento e referenciais profissionais](edu-004.md#corpos-de-conhecimento-normas-e-referenciais-profissionais), [modelagem OMG](edu-007.md) e [complemento EDU-011](edu-011.md): ISO/IEC/IEEE 12207:2026, ISO/IEC 25010:2023, NIST SSDF; distinguir fonte normativa de guia voluntário/artigo profissional.
+- [Documentação técnica de ferramentas](edu-004.md#documentação-técnica--exemplificação-não-evidência-de-eficácia) e [complemento de Git, Actions e OWASP](edu-011.md#documentação-técnica): exemplos, não prova de eficácia.
+- [Ementa oficial de referência](../course/syllabus.md) e [regras gerais de avaliação](../assessment/institutional-rules.md), escopo institucional e condições locais.
 
-A lista a seguir é o plano de expansão da curadoria para EDU-011, não uma lista adicional de obras já conferidas.
-
-- **Livros e artigos:** fundamentos de Engenharia de Software, requisitos, testes, arquitetura, aprendizagem baseada em projetos e pesquisa sobre IA no desenvolvimento.
-- **Normas e corpos de conhecimento:** identificar edições aplicáveis de SWEBOK, ISO/IEC/IEEE 12207, ISO/IEC/IEEE 29148 e ISO/IEC 25010; não reproduzir texto protegido.
-- **Documentação técnica:** avaliar fontes oficiais de Git, GitHub, SDD (por exemplo, Spec Kit e OpenSpec), Agent Skills e MCP. São referências de funcionamento de ferramentas, não prova de eficácia pedagógica.
-
-Para cada referência registrar autor/instituição, título, edição/ano, DOI ou URL verificável quando houver, data de consulta e conceitos sustentados. Manter a fonte canônica em catálogo (BibTeX proposto) após validação. Não criar DOI, citações ou referências inexistentes.
+A curadoria registra fontes verificáveis, recorte e data de consulta, sem inventar acesso integral, DOI ou edição. Catálogo Markdown é fonte única; capítulos usam IDs, não cópias de bibliografia. Não houve revisão sistemática nem resultado experimental desta disciplina.
