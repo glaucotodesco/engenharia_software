@@ -1,11 +1,17 @@
 # Histórico de alterações
 
-## EDU-008 — Proposta para revisão (26/12/2026)
+## EDU-009 — Skills portáveis (26/12/2026)
+
+- Seis procedimentos com entradas, passos, saídas, oráculos e limites; invocação explícita, cópia e verificação por Python; preservação dos quatro adaptadores.
+- 12 testes unitários locais e instalação/verificação em diretório temporário; não comprova execução por fornecedor.
+- Integração subordinada à autorização excepcional registrada no PR #22.
+
+## EDU-008 — Aprovada e integrada (26/12/2026)
 
 - Catálogo de 21 templates Markdown preenchíveis, incluindo 20 modelos de trabalho das equipes e um roteiro editorial; instruções, IDs estáveis, critérios verificáveis, papéis e referências aos gates canônicos.
 - Visão, requisitos, BPMN/UML, arquitetura, ADR, contratos, tarefas, testes/execuções, matriz, mudanças/defeitos/exceções, PR, acordo, transferência, riscos, entrega, marcos, auditoria e retrospectiva.
 - Mapeamento aos 15 encontros e exemplo integrado em inventário de sementes, sem solução do projeto, resultados fictícios apresentados como reais, rubricas ou mudanças-surpresa.
-- Aprovação docente da revisão exata pendente (Issue #7); automação do repositório de equipe e adaptadores continuam em EDU-009/013.
+- Aprovação docente explícita e merge [PR #22](https://github.com/glaucotodesco/engenharia_software/pull/22); conferência dos 28 arquivos da main.
 
 ## EDU-007 — Roteiros aprovados e integrados (23/12/2026)
 
