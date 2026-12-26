@@ -1,6 +1,6 @@
 # Encontro 14 — Auditoria e entrega de software
 
-**Planejamento EDU-007:** 2 aulas de sala + 3 de laboratório = 5 aulas; etapa M5. Aulas são unidades da carga de referência, não horas-relógio nem datas fixadas. Fundamentação ampliada, materiais completos e instrumentos avaliativos específicos serão desenvolvidos em EDU-011, EDU-012 e EDU-010, respectivamente.
+**Planejamento EDU-007:** 2 aulas de sala + 3 de laboratório = 5 aulas; etapa M5. Aulas são unidades da carga de referência, não horas-relógio nem datas fixadas. Material didático: [demonstração, laboratório e atividade](material.md). Fundamentação EDU-011 e rubricas EDU-010 integram este conjunto.
 
 **Vínculo curricular:** B-04, B-07 | OA-06, OA-07. Consulte [matriz curricular EDU-003](../../course/curriculum-mapping.md) e [plano de ensino](../../course/teaching-plan.md).
 
@@ -47,7 +47,7 @@ Os artefatos da saída incremental acima constituem a entrega deste encontro; pr
 
 **Critérios de verificação:** M5-01 e M5-02: trilhas rastreáveis, revisão testada, execução reproduzível, resultado real e limitações do rollback, tratamento de lacunas; G3 e DoD verificáveis para qualquer correção. Conferir [critérios públicos dos marcos](../../project/milestones.md); registrar revisão/caminho ou link, responsável, resultado observado, limitações e feedback. Evidência planejada não é executada.
 
-**Verificação individual formativa:** Encontrar um teste partindo de requisito e retornar do PR ao critério; explicar como recuperar ambiente sem usar segredo ou chat privado. Registrar evidência individual apenas em ambiente autorizado; pesos, notas, rubricas e instrumentos específicos ficam na EDU-010 ([diretrizes](../../assessment/README.md)).
+**Verificação individual formativa:** Encontrar um teste partindo de requisito e retornar do PR ao critério; explicar como recuperar ambiente sem usar segredo ou chat privado. Registrar evidência individual apenas em ambiente autorizado; pesos, níveis e instrumentos públicos constam na [avaliação EDU-010](../../assessment/README.md).
 
 ## Continuidade
 

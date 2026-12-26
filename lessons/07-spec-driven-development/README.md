@@ -1,6 +1,6 @@
 # Encontro 07 — Desenvolvimento orientado por especificações
 
-**Planejamento EDU-007:** 3 aulas de sala + 2 de laboratório = 5 aulas; etapa M3. Aulas são unidades da carga de referência, não horas-relógio nem datas fixadas. Fundamentação ampliada, materiais completos e instrumentos avaliativos específicos serão desenvolvidos em EDU-011, EDU-012 e EDU-010, respectivamente.
+**Planejamento EDU-007:** 3 aulas de sala + 2 de laboratório = 5 aulas; etapa M3. Aulas são unidades da carga de referência, não horas-relógio nem datas fixadas. Material didático: [demonstração, laboratório e atividade](material.md). Fundamentação EDU-011 e rubricas EDU-010 integram este conjunto.
 
 **Vínculo curricular:** B-01, B-04 | OA-04, OA-05. Consulte [matriz curricular EDU-003](../../course/curriculum-mapping.md) e [plano de ensino](../../course/teaching-plan.md).
 
@@ -47,7 +47,7 @@ Os artefatos da saída incremental acima constituem a entrega deste encontro; pr
 
 **Critérios de verificação:** Contribui para M3-01, M3-04 e M3-05: rastreabilidade entre tarefa, critério e alteração, execução real na revisão registrada, escopo restrito e distinção explícita de protótipo/incremento. A fatia será completada no 08. Conferir [critérios públicos dos marcos](../../project/milestones.md); registrar revisão/caminho ou link, responsável, resultado observado, limitações e feedback. Evidência planejada não é executada.
 
-**Verificação individual formativa:** Localizar SPEC e TASK e explicar uma alteração que atende ao critério, o teste executado e o limite da demonstração. Registrar evidência individual apenas em ambiente autorizado; pesos, notas, rubricas e instrumentos específicos ficam na EDU-010 ([diretrizes](../../assessment/README.md)).
+**Verificação individual formativa:** Localizar SPEC e TASK e explicar uma alteração que atende ao critério, o teste executado e o limite da demonstração. Registrar evidência individual apenas em ambiente autorizado; pesos, níveis e instrumentos públicos constam na [avaliação EDU-010](../../assessment/README.md).
 
 ## Continuidade
 
