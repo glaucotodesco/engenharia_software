@@ -1,9 +1,10 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Auditoria de encerramento — EDU-015 | Engenharia de Software II</title><link rel="stylesheet" href="../style.css"></head>
-<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II — Fatec</a></p>
+<body><a class="skip" href="#conteudo">Ir para conteúdo</a><header><p class="site-title"><a href="../index.html">Engenharia de Software II</a></p>
 <nav aria-label="Navegação principal"><ul><li><a href="../index.html">Início</a></li><li><a href="../lessons/index.html">Encontros</a></li><li><a href="../theory/index.html">Teoria</a></li><li><a href="../project/index.html">Projeto</a></li><li><a href="../methodology/index.html">Metodologia</a></li><li><a href="../assessment/index.html">Avaliação</a></li><li><a href="../templates/index.html">Templates</a></li><li><a href="../skills/index.html">Skills</a></li><li><a href="../references/index.html">Referências</a></li></ul></nav></header><div class="layout"><main id="conteudo"><h1 id="auditoria-de-encerramento--edu-015">Auditoria de encerramento — EDU-015</h1>
 <p><strong>Data de referência:</strong> 26/12/2026. <strong>Issue:</strong> <a href="https://github.com/glaucotodesco/engenharia_software/issues/14">#14</a>. <strong>Baseline examinada:</strong> <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc66691a24f5763433709ec8563f78d28</a> (EDU-014). 136 arquivos rastreados, comparados por hash com a árvore remota. Escopo: material público e processo editorial, não o produto de estudante. Auditoria assistida por IA, não revisão humana independente.</p>
+<p>Este relatório registra resultados da auditoria original, não uma nova auditoria de uma oferta. Na EDU-016, o texto corrente passou a ter identidade neutra; as fontes institucionais originais permanecem acessíveis na revisão histórica, sem alteração das evidências.</p>
 <h2 id="checklist-preenchido">Checklist preenchido</h2>
 <div class="table-container" tabindex="0" role="region" aria-label="Tabela com rolagem"><table>
 <thead>
@@ -22,7 +23,7 @@
 <tr class="even">
 <td>Identificação curricular</td>
 <td>Conforme na referência geral</td>
-<td><a href="../course/syllabus.html">Ementa</a>: B1/B2, registro das fontes oficiais consultadas em EDU-003, perfil B selecionado, perfil A histórico. Não revalida a vigência local ou o PPC de uma turma.</td>
+<td>Registro original de fontes oficiais consultadas em EDU-003, preservado na baseline histórica indicada acima. A <a href="../course/syllabus.html">ementa pedagógica comum</a> mantém o núcleo de conteúdos e requisitos de apoio; não comprova equivalência à oferta de uma turma.</td>
 </tr>
 <tr class="odd">
 <td>Cobertura curricular</td>
@@ -47,7 +48,7 @@
 <tr class="odd">
 <td>Avaliação</td>
 <td>Conforme na referência geral</td>
-<td><a href="../assessment/index.html">Avaliação</a>, 24 critérios coletivos iguais aos marcos, 5 × 3 dimensões individuais; pesos 100% dentro de cada instrumento e 60%/40% na média; <a href="../assessment/institutional-rules.html">regras institucionais registradas</a>. Não equivale a lançamento prático ou validação local atual.</td>
+<td><a href="../assessment/index.html">Avaliação</a>, 24 critérios coletivos iguais aos marcos, 5 × 3 dimensões individuais; pesos 100% dentro de cada instrumento e 60%/40% na média; consultas institucionais registradas na baseline histórica; <a href="../assessment/institutional-rules.html">orientação atual de adaptação</a>. Não equivale a lançamento prático ou validação local atual.</td>
 </tr>
 <tr class="even">
 <td>Referências</td>
@@ -82,7 +83,7 @@
 <tr class="even">
 <td>Oferta local</td>
 <td>Condição futura</td>
-<td><a href="https://github.com/glaucotodesco/engenharia_software/issues/31">Issue 31</a>: PPC/calendário/regras locais, licença, ensaio com agentes e acessibilidade. Não é bloqueio da referência geral autorizada.</td>
+<td><a href="https://github.com/glaucotodesco/engenharia_software/issues/31">Issue 31</a>: currículo/calendário/regras locais, licença, ensaio com agentes e acessibilidade. Não é bloqueio da referência geral autorizada.</td>
 </tr>
 <tr class="odd">
 <td>Release acadêmica</td>
@@ -100,6 +101,6 @@
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/check_portal.py ../auditoria-portal</span></code></pre></div>
 <p>Os novos testes comparam IDs por encontro, carga e marcos entre as fontes e rubricas, quatro CAP e catálogos. A CI adiciona build duplo determinístico. Números e conclusão efetivos da revisão candidata e integrada devem constar no PR e Issue, inclusive falha/não execução. A revisão estrutural não comprova eficácia pedagógica, qualidade da execução de todas as equipes, atualização permanente de links externos ou conformidade institucional. Não foram identificados impeditivos acadêmicos críticos para a referência geral no escopo examinado; a publicação da release exige confirmação tecnológica real e não é dispensada.</p>
 <h2 id="procedimento-de-publicação-v100">Procedimento de publicação v1.0.0</h2>
-<p>O professor autorizou a publicação. A automação versionada <a href="https://github.com/glaucotodesco/engenharia_software/blob/c3d62397788abfae0f9c8feb3fbc40fe5e6b795e/.github/workflows/release-academic.yml">release-academic.yml</a> é específica desta versão, sem execução de código de PR e sem segredos personalizados: somente o evento de criação da branch <code>release/v1.0.0</code> (ou execução manual nessa branch), no repositório e SHA válidos, após CI main bem-sucedida e URL do portal com esse SHA. A permissão de escrita de conteúdo é limitada ao job de release, necessária para criar a tag/release, sem alterar proteção ou main. Inexistência de tag/release concorrente exigida; não sobrescrever as existentes. Verificar release publicada (não draft), tag e SHA pelo GitHub. Para futuras versões, propor novo procedimento/autorização por PR. Falha ou indisponibilidade: registrar, manter Issue aberta e solicitar publicação autorizada em vez de simular sucesso.</p>
+<p>O professor autorizou a publicação. A automação versionada <a href="https://github.com/glaucotodesco/engenharia_software/blob/515bd800beca7cb72a5730302d9ba47206da8251/.github/workflows/release-academic.yml">release-academic.yml</a> é específica desta versão, sem execução de código de PR e sem segredos personalizados: somente o evento de criação da branch <code>release/v1.0.0</code> (ou execução manual nessa branch), no repositório e SHA válidos, após CI main bem-sucedida e URL do portal com esse SHA. A permissão de escrita de conteúdo é limitada ao job de release, necessária para criar a tag/release, sem alterar proteção ou main. Inexistência de tag/release concorrente exigida; não sobrescrever as existentes. Verificar release publicada (não draft), tag e SHA pelo GitHub. Para futuras versões, propor novo procedimento/autorização por PR. Falha ou indisponibilidade: registrar, manter Issue aberta e solicitar publicação autorizada em vez de simular sucesso.</p>
 </main>
-<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/c3d62397788abfae0f9c8feb3fbc40fe5e6b795e">c3d62397788a</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/c3d62397788abfae0f9c8feb3fbc40fe5e6b795e/governance/edu-015-audit.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/515bd800beca7cb72a5730302d9ba47206da8251">515bd800beca</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/515bd800beca7cb72a5730302d9ba47206da8251/governance/edu-015-audit.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>
