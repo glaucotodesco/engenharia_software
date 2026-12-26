@@ -1,6 +1,6 @@
 # Projeto semestral — Reservas de salas de estudo (EDU-006)
 
-**Projeto aprovado na EDU-006 ([PR #20](https://github.com/glaucotodesco/engenharia_software/pull/20)):** cada equipe desenvolverá sua própria implementação de um sistema de reservas de salas de estudo em uma instituição acadêmica fictícia. É um único produto, com evolução verificável ao longo dos 15 encontros. Não representa sistema oficial da Fatec nem demanda institucional constatada.
+**Projeto aprovado na EDU-006 ([PR #20](https://github.com/glaucotodesco/engenharia_software/pull/20)):** cada equipe desenvolverá sua própria implementação de um sistema de reservas de salas de estudo em uma instituição acadêmica fictícia. É um único produto, com evolução verificável ao longo dos 15 encontros. Não representa sistema oficial de qualquer instituição de ensino nem demanda institucional constatada.
 
 ## Documentos do projeto
 

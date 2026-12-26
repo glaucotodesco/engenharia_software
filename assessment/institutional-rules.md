@@ -1,11 +1,19 @@
-# Regras institucionais consultadas — EDU-010
+# Validação das regras de avaliação por oferta
 
-Consulta em 26/12/2026. Referência geral de ADS regular (sem unidade, turma ou semestre de oferta designado); este registro não homologa o plano.
+O modelo de avaliação pedagógica desta disciplina é comum a diferentes instituições. Os instrumentos, rubricas, níveis e pesos de referência são descritos em [avaliação](README.md). A nota institucional e os critérios de aprovação são definidos pelos documentos oficiais vigentes de cada oferta; não há escala, arredondamento, frequência mínima, média mínima, fórmula de recuperação ou exame universal neste repositório.
 
-| Fonte oficial | Local consultado | Implicação para a proposta |
-|---|---|---|
-| [CGESG — Regulamento, Regimento e Diretrizes](https://cgesg.cps.sp.gov.br/normas-e-diretrizes/regulamento-regimento-diretrizes/) e [Deliberação CEETEPS 106 de 13/11/2025, republicação de 15/01/2026](https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/195/2026/03/Deliberacao-CEETEPS-106_2026-01-15-Regulamento-Geral-Cursos-Fatecs-REP.pdf) | art. 4, §2, p. 2; arts. 33–35, pp. 14–15 | Frequência mínima de 75% nas atividades presenciais/síncronas; nota de 0 a 10, uma casa decimal, média mínima 6; pelo menos duas notas; instrumentos e recomposição no plano de ensino. |
-| [Regulamento consolidado com Deliberação 117 de 18/06/2026 — Fatec São José dos Campos](https://sjc.fatec.sp.gov.br/downloads/arquivos/regulamento_geral_fatecs.pdf) | p. 1 identificação; art. 4 p. 2; arts. 33–35 pp. 16–17; art. 38 p. 17 | Confirma esses parâmetros gerais, direito de acesso ao instrumento corrigido e processo de revisão; exame final para reprovação por nota com frequência mínima e período próprio. |
-| [Instrução CGESG 18, de 03/12/2026 — DOE de 04/12](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/instrucao-cgesg-n-18-de-3-de-dezembro-de-2026-2026120311161792142217017) e [Instrução CGESG 19, de 03/12/2026](https://doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/instrucao-cgesg-n-19-de-3-de-dezembro-de-2026-2026120311161792142334673) | identificação e objeto consultados | Atos de exame/encerramento específicos; não extrapolar calendário, elegibilidade adicional ou fórmula do exame a futura oferta. |
+## Checklist para preparação docente
 
-A síntese é própria, não reprodução normativa integral. NE e NI, pesos e níveis são desenho pedagógico da disciplina, não exigência oficial. A aprovação de conteúdo no GitHub não é aprovação do plano institucional. Antes de aplicar, conferir versão consolidada vigente e instruções de exame da oferta; confirmar PPC, calendário, política de recuperação, acessibilidade, prazos de devolutiva/revisão, lançamento e regras locais com coordenação. Não equiparar exame final a recuperação durante semestre, não presumir faixa de média para elegibilidade nem algoritmo de registro sem documento vigente aplicável. O professor mantém registros no sistema autorizado, sem notas no GitHub público.
+| Item | Conferência antes da oferta |
+|---|---|
+| Currículo e calendário | Identificar curso, modalidade, unidade, plano vigente, etapas e prazos oficiais. |
+| Instrumentos e pesos | Confirmar número de instrumentos, pesos, critérios de avaliação individual e coletiva, rubricas e regras de divulgação. |
+| Escala e registro | Confirmar escala, conversão de níveis, precisão, arredondamento, média e sistema de lançamento autorizado. |
+| Frequência | Confirmar critérios e forma de apuração de presença, faltas e reposições segundo a oferta; não inferir frequência por commits ou uso de IA. |
+| Recomposição e recuperação | Confirmar condições, oportunidades, prazos e forma de reavaliação ou substituição de resultados. |
+| Exame final, quando previsto | Confirmar se existe, elegibilidade, calendário, procedimento, cálculo e critérios de aprovação; não presumir sua existência. |
+| Acessibilidade, devolutiva e revisão | Confirmar adaptações, canais de devolutiva, acesso aos resultados e procedimento de revisão ou contestação aplicável. |
+
+Registrar a fonte oficial, versão/data, seção, decisão docente/coordenação e forma de aplicação no ambiente autorizado. Caso o modelo pedagógico conflite com a norma aplicável, ajustar a oferta mediante aprovação, sem alterar silenciosamente critérios já divulgados. Não publicar notas, identidades, frequência individual ou instrumentos reservados no repositório público.
+
+Os registros históricos de consulta da EDU-010 permanecem na [revisão original](https://github.com/glaucotodesco/engenharia_software/pull/24). Não são regras automaticamente aplicáveis a outra oferta. A aprovação de alterações no GitHub não é homologação institucional.

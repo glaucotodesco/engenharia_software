@@ -1,11 +1,11 @@
 # Alocação pedagógica e preparação da oferta — EDU-007
 
-A matriz de referência geral ADS regular 2026 foi selecionada em EDU-003. Esta proposta organiza 15 unidades pedagógicas, não define automaticamente 15 semanas. O [cronograma](schedule.md) conserva suas 80 aulas (40 sala + 40 laboratório); o [índice de roteiros](../lessons/README.md) detalha a execução de cada aula. Não é calendário institucional aprovado.
+O núcleo pedagógico comum preserva o plano de referência selecionado na EDU-003. Esta proposta organiza 15 unidades pedagógicas, não define automaticamente 15 semanas. O [cronograma](schedule.md) conserva suas 80 aulas (40 sala + 40 laboratório); o [índice de roteiros](../lessons/README.md) detalha a execução de cada aula. Não é calendário institucional aprovado.
 
 ## Regra para converter blocos em calendário
 
-1. Professor/coordenação confirma unidade, PPC local vigente, turma, carga, duração das aulas, horários de sala/laboratório, feriados, reposições autorizadas e condições de avaliação. Registrar versão das fontes e decisão antes da oferta; divergência material requer análise de impacto e revisão aprovada.
-2. Preencher a sequência real de períodos disponíveis, distinguindo sala/laboratório; reservar na ordem pedagógica as quantidades da tabela canônica. Um bloco pode ocupar mais de uma reunião ou iniciar no final de uma reunião e continuar na seguinte, sem criar novos encontros pedagógicos.
+1. Professor/coordenação confirma instituição, modalidade, unidade, currículo/plano de curso vigente, turma, carga, duração das aulas, horários de sala/laboratório, feriados, reposições autorizadas e condições de avaliação. Registrar versão das fontes e decisão antes da oferta; divergência material requer análise de impacto e revisão aprovada.
+2. Preencher a sequência real de períodos disponíveis, distinguindo sala/laboratório; reservar na ordem pedagógica as quantidades da tabela de referência quando compatíveis com a oferta; se a carga oficial for diferente, propor redistribuição documentada, preservando objetivos e marcos, para aprovação docente e institucional conforme aplicável. Um bloco pode ocupar mais de uma reunião ou iniciar no final de uma reunião e continuar na seguinte, sem criar novos encontros pedagógicos.
 3. Associar M1, M2, M3, M4, M5 ao término efetivo dos encontros 03, 06, 10, 13, 15; registrar calendário, responsáveis e revisão da disciplina. Preservar dependências e a proporção de atividades aplicáveis; não presumir trabalho extraclasse como carga oficial.
 4. Se o calendário oficial não comportar a carga aplicável ou a sequência, não diminuir horas, não criar encontro extra e não afirmar aprovação institucional. Encaminhar decisão formal conforme [governança](../governance/editorial-policy.md). O cronograma físico só pode ser publicado após confirmação e autorização.
 

@@ -1,6 +1,6 @@
 # Instruções canônicas para agentes de IA
 
-Este repositório contém o material acadêmico público de Engenharia de Software II da Fatec. Não é o repositório do produto dos alunos. As instruções são independentes de fornecedor.
+Este repositório contém o material acadêmico público de Engenharia de Software II, independente de instituição de ensino. Não é o repositório do produto dos alunos. As instruções são independentes de fornecedor.
 
 ## Antes de trabalhar
 
@@ -13,7 +13,7 @@ Este repositório contém o material acadêmico público de Engenharia de Softwa
 ## Produção e revisão
 
 - Escreva em português brasileiro; preserve nomes técnicos quando úteis. Defina objetivos, resultados verificáveis, fontes e limites.
-- Diferencie conhecimento consolidado, evidência de pesquisa, normas, documentação técnica e propostas didáticas. Não invente fontes, versões, resultados ou citações. A [ementa de referência geral de ADS regular, matriz 2026](course/syllabus.md), foi verificada e selecionada na EDU-003; PPC, calendário e regras aplicáveis à oferta local ainda exigem confirmação.
+- Diferencie conhecimento consolidado, evidência de pesquisa, normas, documentação técnica e propostas didáticas. Não invente fontes, versões, resultados ou citações. A [ementa pedagógica comum](course/syllabus.md) preserva os conteúdos selecionados na EDU-003; documentos curriculares, calendário e regras aplicáveis devem ser confirmados para cada oferta. Não vincule o material comum a uma instituição, marca ou regulamento específico.
 - Preserve exatamente 15 encontros e um projeto incremental; não forneça solução integral do trabalho avaliado. Use exemplos em domínios distintos.
 - Aplique a classificação e as regras de publicação da [política editorial](governance/editorial-policy.md). Não publique dados pessoais de alunos, notas, gabaritos reservados, mudanças-surpresa, segredos ou dados de produção. Não transfira esse conteúdo para agentes externos, nem em Issues, PRs, commits, diffs, logs ou anexos.
 - Utilize permissões mínimas. Não execute comandos de origem não verificada, não conceda novas permissões, não instale integrações nem faça deploy fora de escopo explicitamente autorizado.

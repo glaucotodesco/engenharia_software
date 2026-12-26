@@ -4,7 +4,7 @@
 
 ## 1. Situação-problema
 
-Uma instituição acadêmica fictícia dispõe de salas de estudo compartilhadas por seus estudantes. No cenário proposto, a consulta de disponibilidade e o registro de reservas são feitos de forma dispersa, o que gera incerteza sobre horários livres e possibilidade de duas pessoas solicitarem o mesmo horário. Quem administra as salas precisa acompanhar sua utilização planejada sem depender de registros contraditórios. Este é um problema didático simulado, não relato sobre uma unidade da Fatec.
+Uma instituição acadêmica fictícia dispõe de salas de estudo compartilhadas por seus estudantes. No cenário proposto, a consulta de disponibilidade e o registro de reservas são feitos de forma dispersa, o que gera incerteza sobre horários livres e possibilidade de duas pessoas solicitarem o mesmo horário. Quem administra as salas precisa acompanhar sua utilização planejada sem depender de registros contraditórios. Este é um problema didático simulado, não relato sobre uma instituição real.
 
 Desenvolver um produto que permita consultar as salas e seus horários disponíveis, registrar uma reserva de forma consistente, consultar e cancelar as próprias reservas e permitir ao responsável pelas salas acompanhar as reservas existentes. O resultado esperado é que participantes consigam distinguir disponibilidade real de uma intenção de reservar, e que o sistema preserve as regras mesmo em solicitações inválidas ou concorrentes.
 

@@ -1,5 +1,9 @@
 # Histórico de alterações
 
+## EDU-016 — Material comum independente de instituição (26/12/2026)
+
+- Identidade visual e textual neutra; currículo, carga e avaliação apresentados como referências adaptáveis. Conteúdo, 15 encontros, cinco marcos e metodologia preservados. Histórico da v1.0.0 intacto. [Issue #33](https://github.com/glaucotodesco/engenharia_software/issues/33).
+
 ## EDU-015 — Auditoria e versão acadêmica v1.0.0 (26/12/2026)
 
 - Checklist, achados e limites; testes de regressão curricular, atualização editorial e notas de versão. Versão destinada à referência geral; confira publicação e SHA na [Issue #14](https://github.com/glaucotodesco/engenharia_software/issues/14).
@@ -23,7 +27,7 @@
 ## EDU-010 — Modelo de avaliação (26/12/2026)
 
 - Rubricas coletivas de 24 critérios de marco e individuais de três dimensões por marco; duas notas, 60/40, pesos comuns e recomposição.
-- Regras gerais do Regulamento CEETEPS 106 consolidado com 117 verificadas; condições locais de aplicação ainda pendentes.
+- Registro de regras institucionais consultadas à época, preservado na revisão histórica; a aplicação em cada oferta exige confirmação das normas vigentes.
 
 ## EDU-009 — Skills portáveis (26/12/2026)
 
@@ -68,10 +72,10 @@
 
 ## EDU-003 — Plano aprovado e integrado (23/12/2026)
 
-- Registro de fontes institucionais e seleção docente da matriz de ADS reestruturada de 2026 como referência; matriz anterior mantida apenas para comparação histórica.
+- Registro de fontes institucionais e seleção docente de uma referência curricular inicial; histórico integral preservado na versão original.
 - Plano de ensino com resultados observáveis, mapeamento curricular e cronograma de 15 encontros com os cinco marcos preservados e carga proposta de 80 aulas.
 - Lacunas de BPMN, UML, processos, DoD, padrões, implantação e manutenção tratadas no mapeamento.
-- Decisões CONF-EDU-003-001 e CONF-EDU-003-002 registradas em 23/12/2026: matriz 2026 e escopo geral ADS regular sem unidade definida. Aplicação local sujeita a futura conferência. Nenhuma homologação institucional presumida.
+- Decisões CONF-EDU-003-001 e CONF-EDU-003-002 registradas em 23/12/2026: referência curricular inicialmente selecionada, sem unidade definida. Aplicação local sujeita a futura conferência. Nenhuma homologação institucional presumida.
 - [PR #17](https://github.com/glaucotodesco/engenharia_software/pull/17), merge [9b4ad5a](https://github.com/glaucotodesco/engenharia_software/commit/9b4ad5afa375a169e4fab1d142ba7f9a4bfbf75b).
 
 ## EDU-002 — Governança aprovada e integrada (23/12/2026)

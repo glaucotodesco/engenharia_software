@@ -1,8 +1,8 @@
 # Matriz de rastreabilidade curricular — EDU-003
 
-Cobertura da matriz reestruturada de 2026 selecionada pelo professor (perfil B em [syllabus.md](syllabus.md)). Os IDs B-01 a B-09 são internos; A-01 a A-08 são exclusivamente referências históricas e identificam competências de requisitos que podem apoiar o projeto. Os objetivos OA são resultados didáticos propostos em [teaching-plan.md](teaching-plan.md). A tabela não altera o calendário institucional nem comprova o PPC local da turma.
+Cobertura dos nove conteúdos do núcleo pedagógico comum (grupo B em [syllabus.md](syllabus.md)). Os IDs B-01 a B-09 são internos; A-01 a A-08 identificam conteúdos de requisitos que apoiam o projeto. Os objetivos OA são resultados didáticos propostos em [teaching-plan.md](teaching-plan.md). A tabela não altera o calendário institucional nem comprova equivalência ao currículo de uma oferta específica.
 
-| Encontro | Perfil A (comparação histórica) | Perfil B (referência curricular de 2026) | Objetivos | Evidência observável no projeto |
+| Encontro | Grupo A (requisitos de apoio) | Grupo B (núcleo pedagógico) | Objetivos | Evidência observável no projeto |
 |---:|---|---|---|---|
 | 01 | A-01, A-03, A-04 | B-01, B-09 | OA-01, OA-02 | Visão, situação de negócio, stakeholders e comparação de processos; justificar estratégia incremental |
 | 02 | A-03, A-08 | B-01, B-04, B-09 | OA-01, OA-04 | Constituição, backlog, política de mudanças e DoD; ciclo ágil, espiral e prototipagem comparados |
@@ -29,13 +29,13 @@ Cobertura da matriz reestruturada de 2026 selecionada pelo professor (perfil B e
 | DoD e padrões de projeto não especificados em todos os roteiros | DoD (02, 06, 10, 14); seleção ou rejeição fundamentada de padrão (05) |
 | Implantação poderia se limitar a pipeline | Plano/ambiente de implantação (11); demonstração, instruções e reversão (14) |
 | Evolução e manutenção corretiva podiam se confundir | Dois fluxos verificáveis no 12: solicitação funcional e defeito reproduzido/corrigido com regressão |
-| Matriz anterior exige foco forte em requisitos | Contexto, necessidades, elicitação, tipos, rastreabilidade e gestão explícitas; arquitetura e entrega como aplicação dos requisitos, não substituição |
-| SDD, agentes, GitHub, CI/CD e segurança | Extensões didáticas verificáveis; não são tratadas como unidades obrigatórias expressas nas referências |
+| Engenharia de requisitos como base transversal | Contexto, necessidades, elicitação, tipos, rastreabilidade e gestão explícitas; arquitetura e entrega como aplicação dos requisitos, não substituição |
+| SDD, agentes, GitHub, CI/CD e segurança | Escolhas didáticas verificáveis; a obrigatoriedade institucional depende do currículo da oferta |
 | 15 encontros não definem carga de 80 aulas | Distribuição condicional em [cronograma](schedule.md); aprovação da unidade e calendário obrigatórias |
 
 ## Critérios de verificação
 
-- Todo ID de conteúdo/objetivo do perfil B aparece no mapeamento, com objetivo e evidência (9/9). Os oito IDs A permanecem somente para rastreabilidade histórica; não são uma segunda exigência curricular. A matriz é proposta de cobertura, não prova de ensino concluído.
+- Todo ID de conteúdo/objetivo do grupo B aparece no mapeamento, com objetivo e evidência (9/9). Os oito IDs A apoiam a engenharia de requisitos; não são uma segunda exigência curricular. A matriz é proposta de cobertura, não prova de ensino concluído.
 - Preservar os 15 encontros, o mesmo produto e cinco marcos (3, 6, 10, 13, 15). Não congelar requisitos: alterações com análise e validação.
-- EDU-007 e EDU-012 refletem a matriz B nos roteiros, materiais e atividades detalhadas, com adaptação se houver divergência local confirmada; não criar aulas adicionais ou mudar o domínio do projeto silenciosamente.
+- EDU-007 e EDU-012 refletem o grupo B nos roteiros, materiais e atividades detalhadas, com adaptação se houver divergência local confirmada; não criar aulas adicionais ou mudar o domínio do projeto silenciosamente.
 - Priorizar a modelagem nas três visões da UML, BPMN, processo de desenvolvimento, documentação/DoD e padrões/arquitetura, sem reduzir testes, implantação e evolução/manutenção. Requisitos apoiam as especificações do projeto sem substituir esses conhecimentos. Revisar tempo específico e bibliografia ao confirmar a oferta local.

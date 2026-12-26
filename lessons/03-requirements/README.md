@@ -11,7 +11,7 @@
 
 ## Fundamentação e leitura orientada
 
-[Modelo EDU-004](../../methodology/reference-model.md), seções 1, 3 e 4; [bibliografia de requisitos do PPC](../../course/syllabus.md#bibliografia-indicada-nos-ppcs) e B-03 (BPMN). R04-02 foi consultada pelo escopo público, não usar cláusulas não lidas. Também consultar [R07-01 — BPMN 2.0.2](../../references/edu-007.md).
+[Modelo EDU-004](../../methodology/reference-model.md), seções 1, 3 e 4; [bibliografia de requisitos de referência](../../course/syllabus.md#bibliografia-de-referência) e B-03 (BPMN). R04-02 foi consultada pelo escopo público, não usar cláusulas não lidas. Também consultar [R07-01 — BPMN 2.0.2](../../references/edu-007.md).
 
 Referências: R04-01, R04-02 no [catálogo EDU-004](../../references/edu-004.md); [fundamentação canônica](../../theory/README.md). Usar as fontes segundo natureza, nível de acesso e limitações registradas. Não confundir proposta didática com norma ou pesquisa de eficácia.
 

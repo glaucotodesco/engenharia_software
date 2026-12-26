@@ -11,7 +11,7 @@
 
 ## Fundamentação e leitura orientada
 
-B-02 e B-03 no registro EDU-003; Bezerra, Princípios de análise e projeto de sistema com UML, na [bibliografia indicada no PPC](../../course/syllabus.md#bibliografia-indicada-nos-ppcs); [modelo EDU-004](../../methodology/reference-model.md) seção 1. A referência bibliográfica não implica leitura integral. Consultar [R07-01 e R07-02 — BPMN 2.0.2 e UML 2.5.1](../../references/edu-007.md).
+B-02 e B-03 no registro EDU-003; Bezerra, Princípios de análise e projeto de sistema com UML, na [bibliografia de referência](../../course/syllabus.md#bibliografia-de-referência); [modelo EDU-004](../../methodology/reference-model.md) seção 1. A referência bibliográfica não implica leitura integral. Consultar [R07-01 e R07-02 — BPMN 2.0.2 e UML 2.5.1](../../references/edu-007.md).
 
 Referências: R04-01, R04-02 no [catálogo EDU-004](../../references/edu-004.md); [fundamentação canônica](../../theory/README.md). Usar as fontes segundo natureza, nível de acesso e limitações registradas. Não confundir proposta didática com norma ou pesquisa de eficácia.
 

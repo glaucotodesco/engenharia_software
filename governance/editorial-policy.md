@@ -1,6 +1,6 @@
 # Política editorial — proposta consolidada (EDU-002)
 
-**Escopo:** material público da disciplina, produzido e mantido no repositório. Esta política é submetida à aprovação docente e não declara conformidade institucional. A ementa e as regras institucionais aplicáveis ainda serão verificadas em EDU-003.
+**Escopo:** material público da disciplina, produzido e mantido no repositório. Esta política é submetida à aprovação docente e não declara conformidade institucional. O núcleo pedagógico comum foi consolidado a partir da EDU-003; a ementa oficial e as regras institucionais aplicáveis devem ser confirmadas em cada oferta. Não incluir marcas ou regras específicas no conteúdo comum.
 
 ## Responsabilidades e autoridade
 
