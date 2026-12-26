@@ -1,11 +1,18 @@
 # Histórico de alterações
 
-## EDU-007 — Proposta para revisão (23/12/2026)
+## EDU-008 — Proposta para revisão (26/12/2026)
+
+- Catálogo de 21 templates Markdown preenchíveis, incluindo 20 modelos de trabalho das equipes e um roteiro editorial; instruções, IDs estáveis, critérios verificáveis, papéis e referências aos gates canônicos.
+- Visão, requisitos, BPMN/UML, arquitetura, ADR, contratos, tarefas, testes/execuções, matriz, mudanças/defeitos/exceções, PR, acordo, transferência, riscos, entrega, marcos, auditoria e retrospectiva.
+- Mapeamento aos 15 encontros e exemplo integrado em inventário de sementes, sem solução do projeto, resultados fictícios apresentados como reais, rubricas ou mudanças-surpresa.
+- Aprovação docente da revisão exata pendente (Issue #7); automação do repositório de equipe e adaptadores continuam em EDU-009/013.
+
+## EDU-007 — Roteiros aprovados e integrados (23/12/2026)
 
 - Detalhamento dos 15 encontros com objetivos observáveis, vínculos curriculares, leitura orientada, demonstração em domínio distinto, alocação das 80 aulas, laboratório, incremento, artefatos, critérios e verificação individual formativa.
 - Preservação do projeto, das quatro CAP, cinco marcos, 24 critérios públicos e gates EDU-005; regra de alocação física condicionada à oferta.
 - Referências técnicas OMG de BPMN e UML com níveis de acesso e limites registrados.
-- Sem material completo, código, gabaritos, datas inventadas ou rubricas; aprovação docente pendente (Issue #6).
+- Sem material completo, código, gabaritos, datas inventadas ou rubricas. [PR #21](https://github.com/glaucotodesco/engenharia_software/pull/21), merge [02c0f95](https://github.com/glaucotodesco/engenharia_software/commit/02c0f95849c38cf78781da7eb2c1ff1043d6f793).
 
 ## EDU-006 — Projeto aprovado e integrado (23/12/2026)
 
