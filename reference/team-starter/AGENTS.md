@@ -1,0 +1,7 @@
+# Instruções canônicas do produto — equipe
+
+Fonte de verdade: revisão aprovada da main do **produto**, não chat. Antes de atuar, leia README.md, SOURCE.json, política de IA em reference/course/ai-usage-policy.md, processo em reference/methodology/development-lifecycle.md, gates em reference/methodology/definition-of-done.md e conflitos em reference/governance/instruction-governance.md. A referência é snapshot canônico da disciplina, não se edita para mudar regras.
+
+Leia Issue/TASK, SPEC/AC, G1/G2 e SHA-base. As Skills de equipe encontram-se em reference/skills/README.md; ao ler instruções que citam metodologia, templates ou políticas, resolva esses caminhos sob reference/, e AGENTS.md da **equipe** na raiz. Abra explicitamente a Skill escolhida, sem depender de autodetecção. Para instalação opcional, consulte o catálogo da disciplina e configure destino autorizado; operação manual é equivalente.
+
+Atue apenas no escopo e com permissões mínimas. Dados fictícios; não exponha segredos, notas ou material reservado. Alteração de intenção/política requer decisão humana; não invente teste nem aprovação. Proponha diff e testes, registre referências, resultados reais e uso ou não de IA; solicite revisor humano independente. G3 e pós-merge são obrigatórios; sem autorização não integre nem publique. Ausência de recurso, conflito ou falha bloqueante deve ser registrada. Nenhum agente é autoridade de aceitação.

@@ -15,3 +15,5 @@ O professor aprovou o enunciado e as condições da revisão EDU-006. As equipes
 Aplicar o [processo obrigatório EDU-005](../methodology/development-lifecycle.md), os [gates G1–G3](../methodology/definition-of-done.md), a [política de IA](../course/ai-usage-policy.md) e o [cronograma](../course/schedule.md). O uso de IA é opcional; a responsabilidade é humana. As evidências e o código ficam nos repositórios autorizados das equipes, não neste repositório público da disciplina.
 
 Dados sintéticos exclusivamente; nenhuma solução, gabarito ou mudança-surpresa será publicada neste repositório. Os [roteiros detalhados](../lessons/README.md) são submetidos à aprovação na EDU-007, os formatos em EDU-008, os instrumentos avaliativos na EDU-010 e o template na EDU-013. Não confundir o aceite desta proposta com aprovação institucional de calendário, ementa ou avaliação.
+
+- [Template versionado para equipes e inicialização](team-template.md).
