@@ -1,5 +1,9 @@
 # Histórico de alterações
 
+## EDU-011 — Fundamentação e bibliografia (26/12/2026)
+
+- Dez capítulos reutilizáveis, objetivos, conceitos, exemplos originais, exercícios e limites; sete novas fontes verificadas (normas, guias e documentação), catálogo separado por natureza.
+
 ## EDU-010 — Modelo de avaliação (26/12/2026)
 
 - Rubricas coletivas de 24 critérios de marco e individuais de três dimensões por marco; duas notas, 60/40, pesos comuns e recomposição.
