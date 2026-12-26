@@ -20,3 +20,7 @@ Cada EDU é uma unidade de trabalho com dependências e critérios de aceitaçã
 | EDU-015 | Auditar e versionar a disciplina | EDU-010, EDU-012, EDU-013, EDU-014 | [Issue 14](https://github.com/glaucotodesco/engenharia_software/issues/14) |
 
 Fluxo: proposta → implementação em branch → PR com evidências → aprovação docente → integração autorizada. Replanejamento deve ser registrado nas Issues e refletido aqui. Nenhuma tarefa se considera concluída apenas por ter sido cadastrada.
+
+## Decisão excepcional de integração — 26/12/2026
+
+No [PR #22](https://github.com/glaucotodesco/engenharia_software/pull/22), foi registrada a aprovação explícita de EDU-008 e autorização docente para integrar EDU-009 a EDU-015 **após validação de cada uma**. Para este lote somente, registrar critério, revisão candidata, evidências efetivas, limitações, autorização e verificação pós-merge em cada PR/Issue. Essa decisão não equivale a revisão humana independente de cada revisão futura, nem a homologação institucional, dispensa de gates técnicos ou autorização permanente para merges. Não autoriza publicar material reservado ou alterar regras de proteção. Decisões distintas (configuração/publicação externa e condições locais de oferta) permanecem sujeitas à autorização competente.
