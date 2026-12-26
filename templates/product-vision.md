@@ -1,16 +1,37 @@
-# Visão do produto — modelo
+# VISION-[nnn] — [nome do produto]
+
+> Modelo preenchível. Substitua os campos entre colchetes; use referências à revisão canônica da disciplina e ao repositório da equipe. Não marque como realizado o que foi apenas planejado. Consulte o [guia de templates](README.md) e os [gates EDU-005](../methodology/definition-of-done.md). Não inclua dados reservados.
+
+- ID: `VISION-[nnn]`
+- Revisão/commit: [SHA, versão ou pendente até integração]
+- Issue/TASK associada: [link real]
+- Responsável humano: [papel/identificador autorizado]
+- Fonte do enunciado: [link e revisão]
+- Estado da revisão: [proposta / revisada / integrada]
 
 ## Problema e contexto
-Descreva a necessidade, quem é afetado e evidências disponíveis. Separe fatos de hipóteses.
+- Necessidade: [problema, pessoas afetadas e consequência]
+- Fonte/evidência: [enunciado, elicitação autorizada, referência]
+- Hipóteses ainda não validadas: [lista e decisão pendente]
 
 ## Stakeholders e objetivos
-Identifique envolvidos e resultados esperados; explicite como avaliar sucesso.
+
+| Stakeholder/papel | Necessidade | Resultado observável | Quem valida |
+|---|---|---|---|
+| [papel] | [necessidade] | [mudança observável e como conferir] | [autoridade] |
 
 ## Escopo e não escopo
-Liste capacidades do produto mínimo, exclusões e restrições.
+- Capacidades públicas a atender: [CAP e link ao enunciado]
+- Fronteira do produto mínimo: [resultados; não decisões de implementação]
+- Exclusões e restrições: [não escopo, ambiente, dados, acesso, qualidade]
 
-## Riscos, hipóteses e decisões pendentes
-Registre incertezas, impacto e responsável por validá-las.
+## Riscos e questões
+| Questão/risco | Impacto | Responsável | Evidência ou decisão esperada |
+|---|---|---|---|
+| [hipótese] | [impacto] | [papel] | [como validar] |
 
-## Revisão
-Informe versão, responsáveis, Issue associada e situação de aprovação. Não avance requisitos dependentes sem autorização.
+## Verificação e revisão
+- [ ] Problema, metas e fronteira coerentes com o enunciado aprovado.
+- [ ] Objetivos observáveis e stakeholders autorizados identificados; hipóteses separadas de fatos.
+- Decisão do stakeholder/responsável: [parecer, data, revisão e referência verificável; pendente se não existe].
+- Próximo passo: [SPEC e solicitação de elicitação/G1; não liberar código só com visão].

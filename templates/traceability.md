@@ -1,9 +1,22 @@
-# Matriz de rastreabilidade — modelo
+# Matriz de rastreabilidade — [produto/incremento]
 
-Preencha uma linha por relação entre requisito e critério de aceitação. Use identificadores estáveis e links verificáveis; atualize após mudanças.
+> Modelo preenchível. Substitua os campos entre colchetes; use referências à revisão canônica da disciplina e ao repositório da equipe. Não marque como realizado o que foi apenas planejado. Consulte o [guia de templates](README.md) e os [gates EDU-005](../methodology/definition-of-done.md). Não inclua dados reservados.
 
-| Requisito (REQ) | Critério (AC) | Tarefa/Issue | Teste | PR/commit | Evidência de execução | Situação |
-|---|---|---|---|---|---|---|
-| REQ-[ID] | AC-[ID] | TASK-[ID] / link | TEST-[ID] | link quando existente | link a execução real | pendente |
+- Versão da matriz e baseline: [SHA/revisão SPEC e main]
+- Marco/INC: [ID ou versão]; responsável humano: [papel]; Issue/PR: [link]
 
-Antes da entrega, identifique requisitos sem cobertura, testes sem requisito, falhas de validação e alterações sem aprovação. Não marque um item validado sem evidência.
+Uma linha por vínculo REQ–AC–TASK–TEST (repetir linhas para múltiplas relações); manter identidade dos IDs, caminho/link resolvível e revisão. Não confundir cobertura planejada com execução ou aprovação.
+
+| CAP / fonte | SPEC@rev / REQ | AC | MODEL/ARCH/ADR/CTR quando pertinente | TASK / Issue | PR / SHA candidato/integrado | TEST / RUN / SHA testado | Estado do teste / evidência | Decisão / INC / marco |
+|---|---|---|---|---|---|---|---|---|
+| [CAP-ID ou fonte] | [SPEC@rev / REQ-ID] | [AC-ID] | [IDs/rev/NA justificada] | [TASK-ID/link] | [link/SHA ou pendente] | [TEST-ID/RUN-ID ou planejado] | NAO_EXECUTADO / [link ou pendente] | [decisão ou pendente] |
+
+## Lacunas e manutenção
+| Lacuna / ID afetado | Tipo | Impacto | Responsável / ação | Decisão e referência |
+|---|---|---|---|---|
+| [ID] | [sem cobertura/sem origem/falha/revisão inválida] | [impacto] | [ação] | [pendente ou link] |
+
+- [ ] Busca direta e inversa possíveis: CAP → REQ/AC → tarefa/PR → TEST/execução → decisão/incremento e volta.
+- [ ] Cada AC tem TEST ou inspeção planejada; resultados reais por SHA; nenhuma evidência antiga prova automaticamente revisão nova.
+- [ ] CHG/BUG e critérios substituídos conservam histórico; atualizar matriz após integração, antes do fechamento.
+- Revisão e decisão: [autoridade humana, data, SHA examinado, limitações e referência]. Contagem de vínculos não comprova qualidade.

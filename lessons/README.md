@@ -1,6 +1,6 @@
 # Os 15 encontros
 
-Roteiros de planejamento detalhados na EDU-007, submetidos à aprovação docente; ainda não são aulas completas. Cada encontro contribui para o mesmo [projeto de reservas de salas](../project/brief.md), com objetivo observável, leitura orientada, demonstração em domínio distinto, alocação de sala/laboratório, entrada, saída, critério e verificação individual formativa. Material didático completo será desenvolvido na EDU-012; fundamentação ampliada na EDU-011.
+Roteiros de planejamento detalhados e aprovados na EDU-007 ([PR #21](https://github.com/glaucotodesco/engenharia_software/pull/21)); ainda não são aulas completas. Cada encontro contribui para o mesmo [projeto de reservas de salas](../project/brief.md), com objetivo observável, leitura orientada, demonstração em domínio distinto, alocação de sala/laboratório, entrada, saída, critério e verificação individual formativa. Material didático completo será desenvolvido na EDU-012; fundamentação ampliada na EDU-011.
 
 - [01 — Engenharia de Software na era da IA](01-introduction/README.md)
 - [02 — Processos de software e governança](02-process-and-governance/README.md)
@@ -18,4 +18,4 @@ Roteiros de planejamento detalhados na EDU-007, submetidos à aprovação docent
 - [14 — Auditoria e entrega de software](14-audit-and-release/README.md)
 - [15 — Apresentação e defesa técnica](15-final-presentation/README.md)
 
-O [template de encontro](../templates/lesson.md) orienta a produção de cada conjunto didático. O [cronograma](../course/schedule.md) consolida a sequência.
+O [catálogo de templates](../templates/README.md) relaciona artefatos aos encontros; o [template de encontro](../templates/lesson.md) orienta a produção de cada conjunto didático. O [cronograma](../course/schedule.md) consolida a sequência.
