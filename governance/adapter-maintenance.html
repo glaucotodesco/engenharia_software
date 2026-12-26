@@ -21,22 +21,22 @@
 </tr>
 <tr class="even">
 <td>Claude Code</td>
-<td><a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/CLAUDE.md">CLAUDE.md</a></td>
+<td><a href="https://github.com/glaucotodesco/engenharia_software/blob/c3d62397788abfae0f9c8feb3fbc40fe5e6b795e/CLAUDE.md">CLAUDE.md</a></td>
 <td>Adaptador de encaminhamento</td>
 </tr>
 <tr class="odd">
 <td>Gemini CLI</td>
-<td><a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/GEMINI.md">GEMINI.md</a></td>
+<td><a href="https://github.com/glaucotodesco/engenharia_software/blob/c3d62397788abfae0f9c8feb3fbc40fe5e6b795e/GEMINI.md">GEMINI.md</a></td>
 <td>Adaptador de encaminhamento</td>
 </tr>
 <tr class="even">
 <td>GitHub Copilot</td>
-<td><a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/.github/copilot-instructions.md">copilot-instructions.md</a></td>
+<td><a href="https://github.com/glaucotodesco/engenharia_software/blob/c3d62397788abfae0f9c8feb3fbc40fe5e6b795e/.github/copilot-instructions.md">copilot-instructions.md</a></td>
 <td>Adaptador de encaminhamento</td>
 </tr>
 <tr class="odd">
 <td>Cursor</td>
-<td><a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/.cursor/rules/course-governance.mdc">course-governance.mdc</a></td>
+<td><a href="https://github.com/glaucotodesco/engenharia_software/blob/c3d62397788abfae0f9c8feb3fbc40fe5e6b795e/.cursor/rules/course-governance.mdc">course-governance.mdc</a></td>
 <td>Adaptador de encaminhamento com metadados de regra</td>
 </tr>
 <tr class="even">
@@ -56,8 +56,8 @@
 <div class="sourceCode" id="cb1"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/agent_adapters.py <span class="at">--write</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/agent_adapters.py <span class="at">--check</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> <span class="at">-m</span> unittest discover <span class="at">-s</span> tests <span class="at">-p</span> <span class="st">&#39;test_agent_adapters.py&#39;</span> <span class="at">-v</span></span></code></pre></div>
-<p><code>--write</code> é intencional e regrava exclusivamente os quatro caminhos de adaptador previstos pelo gerador; não modifica AGENTS.md. <code>--check</code> é somente leitura e retorna código de saída diferente de zero se a entrada canônica estiver ausente/vazia, ou se algum adaptador estiver ausente, ilegível ou divergir do conteúdo esperado. Uma mudança apenas na política canônica não precisa alterar o texto do adaptador: é o ponteiro que deve permanecer canônico. Os quatro caminhos usam UTF-8 e LF, com atributos Git específicos em <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/.gitattributes">.gitattributes</a>, para reduzir divergências de checkout entre sistemas. 4. Revisar o diff e registrar comandos, resultados e limitações no PR; checar links e privacidade. Em caso de alteração de convenção por fornecedor, conferir documentação oficial aplicável, incorporar a referência e atualizar gerador, testes e adaptador conjuntamente. 5. Obter aprovação docente da versão exata e integrar conforme <a href="../CONTRIBUTING.html">CONTRIBUTING.md</a>.</p>
+<p><code>--write</code> é intencional e regrava exclusivamente os quatro caminhos de adaptador previstos pelo gerador; não modifica AGENTS.md. <code>--check</code> é somente leitura e retorna código de saída diferente de zero se a entrada canônica estiver ausente/vazia, ou se algum adaptador estiver ausente, ilegível ou divergir do conteúdo esperado. Uma mudança apenas na política canônica não precisa alterar o texto do adaptador: é o ponteiro que deve permanecer canônico. Os quatro caminhos usam UTF-8 e LF, com atributos Git específicos em <a href="https://github.com/glaucotodesco/engenharia_software/blob/c3d62397788abfae0f9c8feb3fbc40fe5e6b795e/.gitattributes">.gitattributes</a>, para reduzir divergências de checkout entre sistemas. 4. Revisar o diff e registrar comandos, resultados e limitações no PR; checar links e privacidade. Em caso de alteração de convenção por fornecedor, conferir documentação oficial aplicável, incorporar a referência e atualizar gerador, testes e adaptador conjuntamente. 5. Obter aprovação docente da versão exata e integrar conforme <a href="../CONTRIBUTING.html">CONTRIBUTING.md</a>.</p>
 <h2 id="o-que-a-verificação-prova-e-o-que-não-prova">O que a verificação prova (e o que não prova)</h2>
-<p>O <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/tools/agent_adapters.py">gerador/validador</a> garante igualdade textual exata, inventário explícito e referência uniforme a AGENTS.md. Os <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/tests/test_agent_adapters.py">testes</a> exercitam caso positivo, divergência, ausência, proteção da fonte e sincronização. É uma verificação local, não um controle obrigatório do GitHub. Não prova descoberta automática por fornecedor, execução de Skills nem obediência a instruções; esses comportamentos exigem experimentos no ambiente real, registrados sem material reservado. Automação de CI e integrações de agentes ficam para etapas posteriores.</p>
+<p>O <a href="https://github.com/glaucotodesco/engenharia_software/blob/c3d62397788abfae0f9c8feb3fbc40fe5e6b795e/tools/agent_adapters.py">gerador/validador</a> garante igualdade textual exata, inventário explícito e referência uniforme a AGENTS.md. Os <a href="https://github.com/glaucotodesco/engenharia_software/blob/c3d62397788abfae0f9c8feb3fbc40fe5e6b795e/tests/test_agent_adapters.py">testes</a> exercitam caso positivo, divergência, ausência, proteção da fonte e sincronização. É uma verificação local, não um controle obrigatório do GitHub. Não prova descoberta automática por fornecedor, execução de Skills nem obediência a instruções; esses comportamentos exigem experimentos no ambiente real, registrados sem material reservado. Automação de CI e integrações de agentes ficam para etapas posteriores.</p>
 </main>
-<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/27718c4bc66691a24f5763433709ec8563f78d28">27718c4bc666</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/27718c4bc66691a24f5763433709ec8563f78d28/governance/adapter-maintenance.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>
+<footer>Material derivado da revisão <a href="https://github.com/glaucotodesco/engenharia_software/commit/c3d62397788abfae0f9c8feb3fbc40fe5e6b795e">c3d62397788a</a>. <a href="https://github.com/glaucotodesco/engenharia_software/blob/c3d62397788abfae0f9c8feb3fbc40fe5e6b795e/governance/adapter-maintenance.md">Markdown canônico no GitHub</a>. Planejamento de referência; confirmar oferta local.</footer></div></body></html>
