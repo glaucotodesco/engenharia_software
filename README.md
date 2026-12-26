@@ -7,13 +7,14 @@ Fonte de verdade do material público da disciplina. A proposta integra fundamen
 ## Navegação
 
 - [Organização acadêmica e situação da ementa](course/README.md), [plano de ensino](course/teaching-plan.md) e [rastreabilidade curricular](course/curriculum-mapping.md)
-- [Portal acadêmico (build e publicação)](portal/README.md), [cronograma dos 15 encontros](course/schedule.md) e [roteiros detalhados](lessons/README.md)
+- [Portal acadêmico publicado](https://glaucotodesco.github.io/engenharia_software/) ([build e publicação](portal/README.md)), [cronograma dos 15 encontros](course/schedule.md) e [roteiros detalhados](lessons/README.md)
 - [Fundamentação teórica](theory/README.md) e [referências](references/README.md)
 - [Metodologia de desenvolvimento](methodology/README.md) e [modelo de referência acadêmico SDD/IA](methodology/reference-model.md), [processo de desenvolvimento obrigatório](methodology/development-lifecycle.md)
 - [Projeto semestral](project/README.md), [template de equipe](project/team-template.md), [enunciado público](project/brief.md) e [marcos](project/milestones.md)
 - [Templates](templates/README.md), [Agent Skills](skills/README.md) e [exemplos](examples/README.md)
 - [Avaliação](assessment/README.md) e [política de uso de IA](course/ai-usage-policy.md)
 - [Governança editorial](governance/editorial-policy.md), [governança de instruções](governance/instruction-governance.md), [manutenção dos adaptadores](governance/adapter-maintenance.md), [arquitetura do conteúdo](governance/content-architecture.md) e [roadmap](governance/roadmap.md)
+- [Auditoria EDU-015](governance/edu-015-audit.md) e [notas da versão acadêmica v1.0.0](governance/releases/v1.0.0.md)
 - [Como contribuir](CONTRIBUTING.md) e [instruções para agentes](AGENTS.md)
 
 ## Estado do material
@@ -22,4 +23,4 @@ A fundação EDU-001, a governança EDU-002, o plano de referência geral EDU-00
 
 O repositório é público: não armazenar notas, dados pessoais de estudantes, credenciais ou material avaliativo reservado. O código e as evidências dos estudantes ficam nos repositórios próprios das equipes.
 
-O material em Markdown é canônico; apresentações, PDFs e um eventual portal são derivados de versões aprovadas. A licença de redistribuição ainda deve ser escolhida pelo professor; a visibilidade pública não implica autorização ampla de reutilização.
+A EDU-013 disponibiliza o gerador de repositório de equipe; a EDU-014 publicou o portal. A EDU-015 registra auditoria e notas da primeira versão acadêmica de referência, com publicação da release rastreada na [Issue #14](https://github.com/glaucotodesco/engenharia_software/issues/14). O material em Markdown é canônico; apresentações, PDFs e o portal são derivados de versões aprovadas. A licença de redistribuição ainda deve ser escolhida pelo professor; a visibilidade pública não implica autorização ampla de reutilização.

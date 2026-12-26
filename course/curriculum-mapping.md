@@ -37,5 +37,5 @@ Cobertura da matriz reestruturada de 2026 selecionada pelo professor (perfil B e
 
 - Todo ID de conteúdo/objetivo do perfil B aparece no mapeamento, com objetivo e evidência (9/9). Os oito IDs A permanecem somente para rastreabilidade histórica; não são uma segunda exigência curricular. A matriz é proposta de cobertura, não prova de ensino concluído.
 - Preservar os 15 encontros, o mesmo produto e cinco marcos (3, 6, 10, 13, 15). Não congelar requisitos: alterações com análise e validação.
-- Na EDU-007 e EDU-012, refletir a matriz B nos roteiros, materiais e atividades detalhadas, com adaptação se houver divergência local confirmada; não criar aulas adicionais ou mudar o domínio do projeto silenciosamente.
+- EDU-007 e EDU-012 refletem a matriz B nos roteiros, materiais e atividades detalhadas, com adaptação se houver divergência local confirmada; não criar aulas adicionais ou mudar o domínio do projeto silenciosamente.
 - Priorizar a modelagem nas três visões da UML, BPMN, processo de desenvolvimento, documentação/DoD e padrões/arquitetura, sem reduzir testes, implantação e evolução/manutenção. Requisitos apoiam as especificações do projeto sem substituir esses conhecimentos. Revisar tempo específico e bibliografia ao confirmar a oferta local.

@@ -1,6 +1,6 @@
 # Marcos do projeto — critérios públicos de acompanhamento (EDU-006)
 
-Os cinco marcos abaixo especializam os checkpoints já aprovados no [cronograma de 15 encontros](../course/schedule.md) para o projeto de [reservas de salas de estudo](brief.md). Não são novos encontros, uma fórmula de nota ou cinco projetos distintos. Cada equipe mantém o mesmo produto e repositório, preserva histórico e reaproveita os artefatos aprovados. Os pesos, instrumentos e consequências acadêmicas pertencem à EDU-010.
+Os cinco marcos abaixo especializam os checkpoints já aprovados no [cronograma de 15 encontros](../course/schedule.md) para o projeto de [reservas de salas de estudo](brief.md). Não são novos encontros, uma fórmula de nota ou cinco projetos distintos. Cada equipe mantém o mesmo produto e repositório, preserva histórico e reaproveita os artefatos aprovados. Os pesos e instrumentos de referência estão na [EDU-010](../assessment/README.md); sua aplicação depende da oferta.
 
 ## Regras comuns de passagem
 
@@ -91,7 +91,7 @@ Os cinco marcos abaixo especializam os checkpoints já aprovados no [cronograma 
 
 ## Relação com o cronograma
 
-O quadro abaixo é mapeamento de execução do produto, não mudança de tema, duração ou conteúdo curricular. O [cronograma EDU-003](../course/schedule.md) segue canônico; EDU-007 detalhará roteiros e distribuição física conforme oferta.
+O quadro abaixo é mapeamento de execução do produto, não mudança de tema, duração ou conteúdo curricular. O [cronograma EDU-003](../course/schedule.md) segue canônico; EDU-007 detalha roteiros e planejamento da distribuição física, condicionada à oferta.
 
 | Encontro | Foco aplicado ao mesmo projeto | Evidência principal |
 |---:|---|---|
